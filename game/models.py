@@ -10,6 +10,10 @@ from .validators import validate_nationalities, validate_roles
 class Team(models.Model):
     name = models.CharField("nome", max_length=255, unique=True)
     photo_url = models.URLField("URL da foto", max_length=4096, blank=True)
+    eligible_for_logo_mode = models.BooleanField(
+        "participa do modo de logos",
+        default=False,
+    )
 
     class Meta:
         verbose_name = "equipe"

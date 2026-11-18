@@ -44,11 +44,14 @@ def logo_path(team):
     return Path(settings.TEAM_LOGO_DIR) / f"{digest}.png"
 
 
-# Só participam equipes com foto cadastrada e o arquivo local já baixado.
+# Só participam equipes habilitadas, com foto cadastrada e arquivo local já baixado.
 def eligible_teams(queryset=None):
     if queryset is None:
         queryset = Team.objects.all()
-    return [team for team in queryset.exclude(photo_url="").order_by("pk") if logo_path(team).is_file()]
+    return [
+        team for team in queryset.filter(eligible_for_logo_mode=True).exclude(photo_url="").order_by("pk")
+        if logo_path(team).is_file()
+    ]
 
 
 def blur_index(attempts, solved=False):
@@ -104,8 +107,8 @@ def ensure_logo_challenge(date=None):
     if not candidates:
         logger.error("Desafio de logo indisponível em %s: nenhuma equipe elegível", date)
         raise NoEligibleTeams(
-            "Nenhuma equipe elegível (com foto e arquivo local) respeita o bloqueio de sete dias; "
-            "rode fetch_team_logos e revise o histórico."
+            "Nenhuma equipe habilitada para o modo de logos, com foto e arquivo local, "
+            "respeita o bloqueio de sete dias; revise a flag no cadastro, os logos e o histórico."
         )
 
     import secrets

@@ -21,5 +21,7 @@ class PlayerAdmin(admin.ModelAdmin):
 
 @admin.register(Team)
 class TeamAdmin(admin.ModelAdmin):
-    list_display = ("name", "photo_url")
+    list_display = ("name", "photo_url", "eligible_for_logo_mode")
+    list_filter = ("eligible_for_logo_mode",)
+    list_editable = ("eligible_for_logo_mode",)
     search_fields = ("name",)

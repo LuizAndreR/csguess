@@ -282,6 +282,13 @@ class ClassicAPITests(TestCase):
             content_type="application/json",
         )
 
+    def test_disabled_logo_team_remains_available_in_classic(self):
+        Team.objects.filter(pk=self.other.team_id).update(eligible_for_logo_mode=False)
+        self.client.get(reverse("game:classic"))
+        suggestions = self.client.get(reverse("game:player-search"), {"q": self.other.nick}).json()
+        self.assertEqual(suggestions["players"][0]["id"], self.other.pk)
+        self.assertEqual(self.guess(self.other.pk).status_code, 201)
+
     def test_get_initializes_cookie_and_hides_secret(self):
         response = self.client.get(reverse("game:classic"))
         self.assertEqual(response.status_code, 200)
@@ -421,6 +428,11 @@ class ClassicAPITests(TestCase):
 
 
 class TeamTests(TestCase):
+    def test_new_team_starts_disabled_for_logo_mode(self):
+        team = Team.objects.create(name="Novo time")
+        team.refresh_from_db()
+        self.assertFalse(team.eligible_for_logo_mode)
+
     def test_player_without_team_reads_no_team(self):
         p = make_player(1, team_name=None)
         self.assertIsNone(p.team)
@@ -564,10 +576,10 @@ class LogoSettingsMixin:
         self.addCleanup(override.disable)
         self._Image, self._Draw = Image, ImageDraw
 
-    def make_team(self, name, logo=True, photo=None):
+    def make_team(self, name, logo=True, photo=None, eligible=True):
         if photo is None:
             photo = f"https://liquipedia.net/commons/images/x/xx/{quote(name)}_darkmode.png"
-        team = Team.objects.create(name=name, photo_url=photo)
+        team = Team.objects.create(name=name, photo_url=photo, eligible_for_logo_mode=eligible)
         if logo:
             image = self._Image.new("RGBA", (300, 200), (0, 0, 0, 0))
             draw = self._Draw.Draw(image)
@@ -617,6 +629,24 @@ class LogoRenderTests(LogoSettingsMixin, TestCase):
 
 
 class LogoChallengeTests(LogoSettingsMixin, TestCase):
+    def test_disabled_teams_are_excluded_even_with_photo_and_file(self):
+        disabled = self.make_team("Desabilitado", eligible=False)
+        self.assertEqual(eligible_teams(Team.objects.filter(pk=disabled.pk)), [])
+        with self.assertRaises(NoEligibleTeams):
+            ensure_logo_challenge()
+        self.assertEqual(TeamChallenge.objects.count(), 0)
+        enabled = self.make_team("Habilitado")
+        self.assertEqual(ensure_logo_challenge().secret_team, enabled)
+
+    def test_disabling_team_does_not_replace_existing_challenge(self):
+        team = self.make_team("Original")
+        challenge = ensure_logo_challenge()
+        team.eligible_for_logo_mode = False
+        team.save()
+        self.assertEqual(ensure_logo_challenge().pk, challenge.pk)
+        challenge.refresh_from_db()
+        self.assertEqual(challenge.secret_team_id, team.pk)
+
     def test_only_teams_with_photo_and_file_are_eligible(self):
         ok = self.make_team("Ok")
         self.make_team("SemArquivo", logo=False)
@@ -672,6 +702,16 @@ class LogoChallengeTests(LogoSettingsMixin, TestCase):
 
 
 class LogoAPITests(LogoSettingsMixin, TestCase):
+    def test_disabled_team_is_excluded_from_search_and_guesses(self):
+        disabled = self.others[0]
+        disabled.eligible_for_logo_mode = False
+        disabled.save()
+        self.client.get(reverse("game:logo"))
+        suggestions = self.client.get(reverse("game:team-search"), {"q": disabled.name}).json()
+        self.assertEqual(suggestions["teams"], [])
+        response = self.guess(disabled.pk)
+        self.assertEqual(response.json()["error"]["code"], "invalid_team")
+
     SECRET = "Equipe Segredo"
 
     def setUp(self):
