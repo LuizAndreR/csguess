@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import Player, Team
+from .models import Player, PlayerTeamHistory, Team
 
 
 @admin.register(Player)
@@ -25,3 +25,17 @@ class TeamAdmin(admin.ModelAdmin):
     list_filter = ("eligible_for_logo_mode",)
     list_editable = ("eligible_for_logo_mode",)
     search_fields = ("name",)
+
+
+@admin.register(PlayerTeamHistory)
+class PlayerTeamHistoryAdmin(admin.ModelAdmin):
+    list_display = ("player", "team", "period", "is_current", "condition_original", "source")
+    list_filter = ("is_current", "source")
+    search_fields = ("player__nick", "team__name", "source_entry_id")
+    list_select_related = ("player", "team")
+    autocomplete_fields = ("player", "team")
+    ordering = ("player_id", "start_year", "start_month", "pk")
+
+    @admin.display(description="Período")
+    def period(self, obj):
+        return obj.period_display

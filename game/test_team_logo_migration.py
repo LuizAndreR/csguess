@@ -16,7 +16,8 @@ class TeamLogoEligibilityMigrationTests(TransactionTestCase):
     def test_existing_records_are_preserved_and_only_existing_teams_enabled(self):
         latest = "0012_team_eligible_for_logo_mode"
         old_apps = self.migrate_to("0011_teamchallenge")
-        self.addCleanup(self.migrate_to, latest)
+        current = MigrationExecutor(connection).loader.graph.leaf_nodes("game")[0][1]
+        self.addCleanup(self.migrate_to, current)
         team = old_apps.get_model("game", "Team").objects.create(
             name="Equipe existente", photo_url="https://example.com/logo.png",
         )

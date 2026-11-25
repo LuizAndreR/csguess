@@ -3,11 +3,12 @@ from datetime import date
 from django.core.management.base import BaseCommand, CommandError
 
 from game.logo import NoEligibleTeams, ensure_logo_challenge
+from game.history import NoHistoryCandidates, ensure_history_challenge
 from game.services import NoEligiblePlayers, ensure_daily_challenge, local_date
 
 
 class Command(BaseCommand):
-    help = "Garante os desafios diários (Clássico e Logo) sem substituir os existentes."
+    help = "Garante os desafios diários (Clássico, Logo e Histórico) sem substituir os existentes."
 
     def add_arguments(self, parser):
         parser.add_argument(
@@ -32,6 +33,12 @@ class Command(BaseCommand):
             self.stdout.write(self.style.SUCCESS(f"Logo {challenge.date}: {challenge.public_id}"))
         except NoEligibleTeams as exc:
             errors.append(f"Logo: {exc}")
+
+        try:
+            challenge = ensure_history_challenge(day)
+            self.stdout.write(self.style.SUCCESS(f"Histórico {challenge.date}: {challenge.public_id}"))
+        except NoHistoryCandidates as exc:
+            errors.append(f"Histórico: {exc}")
 
         if errors:
             raise CommandError(" | ".join(errors))

@@ -688,11 +688,18 @@ class LogoChallengeTests(LogoSettingsMixin, TestCase):
         with self.assertRaises(ProtectedError):
             team.delete()
 
-    def test_command_creates_both_challenges(self):
-        make_player(1)
-        self.make_team("FURIA")
+    def test_command_creates_all_three_challenges(self):
+        player = make_player(1)
+        team = self.make_team("FURIA")
+        from .models import PlayerTeamHistory
+        PlayerTeamHistory.objects.create(
+            player=player, team=team, start_year=2020, start_month=1,
+            is_current=True, source="test", source_entry_id="daily-command",
+        )
         call_command("ensure_daily_challenge")
         self.assertEqual((DailyChallenge.objects.count(), TeamChallenge.objects.count()), (1, 1))
+        from .models import HistoryChallenge
+        self.assertEqual(HistoryChallenge.objects.count(), 1)
 
     def test_command_creates_classic_even_if_logo_fails_but_exits_with_error(self):
         make_player(1)

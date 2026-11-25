@@ -1,0 +1,87 @@
+{% extends "game/base.html" %}
+{% load static %}
+{% block title %}CSGuess — Histórico{% endblock %}
+{% block body_class %}history-page{% endblock %}
+{% block scripts %}
+<link rel="stylesheet" href="{% static 'game/css/history.css' %}?v=1">
+<script src="{% static 'game/js/history.js' %}?v=2" defer></script>
+{% endblock %}
+{% block content %}
+<main class="parts history-mode" id="main"
+  data-state-url="{% url 'game:history' %}"
+  data-search-url="{% url 'game:history-player-search' %}"
+  data-guess-url="{% url 'game:history-guesses' %}"
+  data-hint-url="{% url 'game:history-hints' %}"
+  data-team-fallback="{% static 'game/img/team-shield.svg' %}"
+  data-player-fallback="{% static 'game/img/player-silhouette.svg' %}"
+  data-flag-base="{% static 'game/img/flags/' %}">
+  <section class="hero block" aria-labelledby="game-title">
+    <span class="eyebrow" id="challenge-label">DESAFIO DIÁRIO · HISTÓRICO</span>
+    <h1 id="game-title">Quem fez essa trajetória?</h1>
+    <p class="sub">Reconheça o jogador pelos times que marcaram sua carreira.</p>
+    <div class="mode">HISTÓRICO</div>
+  </section>
+
+  <section class="history-hints block" aria-label="Dicas opcionais">
+    <div class="hint-cards">
+      <button type="button" class="history-hint" id="nationalities-button" aria-describedby="nationalities-status" aria-controls="nationalities-value" aria-expanded="false" disabled>
+        <strong>Nacionalidade</strong><span id="nationalities-status">Desbloqueia após 5 erros</span>
+      </button>
+      <button type="button" class="history-hint" id="current_team-button" aria-describedby="current_team-status" aria-controls="current_team-value" aria-expanded="false" disabled>
+        <strong>Time atual</strong><span id="current_team-status">Desbloqueia após 10 erros</span>
+      </button>
+    </div>
+    <div class="hint-values" aria-live="polite">
+      <p id="nationalities-value" hidden></p>
+      <p id="current_team-value" hidden></p>
+    </div>
+  </section>
+
+  <section class="searchblock block" aria-label="Escolha sua tentativa">
+    <form id="guess-form" class="searchline">
+      {% csrf_token %}
+      <label class="sr-only" for="player-search">Buscar jogador por nick ou nome</label>
+      <input id="player-search" type="text" placeholder="Digite o nick do jogador…" autocomplete="off" maxlength="100" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions" aria-describedby="search-feedback" disabled>
+      <button id="guess-submit" type="submit" disabled>Enviar ↵</button>
+    </form>
+    <ul id="suggestions" class="suggestions" role="listbox" aria-label="Jogadores encontrados" hidden></ul>
+    <p id="search-feedback" class="feedback" role="status" aria-live="polite">Busque pelo nick ou nome e selecione um jogador.</p>
+  </section>
+
+  <div class="history-status block">
+    <p id="game-message" class="game-message" role="status" aria-live="polite">Carregando o desafio…</p>
+    <button id="retry-load" type="button" hidden>Tentar novamente</button>
+  </div>
+
+  <section class="history-board block" aria-labelledby="trajectory-title" aria-busy="true">
+    <div class="history-heading"><h2 id="trajectory-title">Uma carreira. Quem é o jogador?</h2><span id="passage-count"></span></div>
+    <ol id="history-list" class="trajectory"></ol>
+    <p class="trajectory-note">Leia da esquerda para a direita, do mais antigo ao mais recente.</p>
+  </section>
+
+  <section class="history-attempts block" aria-labelledby="attempts-title">
+    <div class="history-heading"><h2 id="attempts-title">Suas tentativas</h2><span id="attempt-count">0 tentativas</span></div>
+    <ol id="guesses" class="history-guesses" reversed></ol>
+    <p id="empty-board" class="empty-board">Escolha um jogador para começar.</p>
+  </section>
+
+  <section id="victory" class="victory block" aria-labelledby="victory-title" hidden>
+    <h2 id="victory-title">Na mira, em cheio!</h2><p id="victory-summary"></p>
+  </section>
+  <footer class="footer block">
+    <span>Próximo desafio em</span><strong id="countdown" role="timer" aria-label="Tempo até o próximo desafio">--:--:--</strong>
+    <span>Feito para quem vive Counter-Strike.</span>
+  </footer>
+  <noscript><p class="game-message">Ative o JavaScript para buscar jogadores e enviar tentativas.</p></noscript>
+</main>
+{% endblock %}
+{% block dialogs %}
+<dialog id="help-dialog" aria-labelledby="help-title">
+  <div class="dialog-heading"><h2 id="help-title">Como jogar</h2><button id="help-close" type="button" aria-label="Fechar ajuda">×</button></div>
+  <p>Descubra o jogador pelos times de sua carreira. Cada card representa uma passagem, incluindo períodos no banco e empréstimos.</p>
+  <p>Busque por nick ou nome, use ↑ e ↓ para navegar nas sugestões e Enter para selecionar. Envie a tentativa com o botão Enviar ou Enter. Escape fecha as sugestões.</p>
+  <p>Após 5 erros, você pode solicitar a nacionalidade; após 10, o time atual. Clique na dica para revelar. As tentativas e dicas reveladas ficam neste navegador.</p>
+  <p>O desafio muda à meia-noite de America/Fortaleza. Você tem tentativas ilimitadas.</p>
+  <p class="credits">Logos e marcas pertencem às respectivas equipes. Bandeiras de flag-icons, licença MIT.</p>
+</dialog>
+{% endblock %}

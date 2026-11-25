@@ -1,4 +1,4 @@
-"""Progresso do clássico guardado somente no cookie do navegador."""
+"""Progresso dos modos em cookies assinados separados no navegador."""
 from django.core import signing
 
 COOKIE_NAME = "csguess_classic_progress"
@@ -6,7 +6,7 @@ COOKIE_SALT = "game.classic.progress.v1"
 COOKIE_MAX_AGE = 14 * 24 * 60 * 60
 
 
-def read_progress(request, challenge, cookie=COOKIE_NAME, salt=COOKIE_SALT):
+def _read_data(request, challenge, cookie, salt):
     value = request.COOKIES.get(cookie)
     if not value:
         return None
@@ -25,13 +25,27 @@ def read_progress(request, challenge, cookie=COOKIE_NAME, salt=COOKIE_SALT):
     if len(players) != len(set(players)):
         return None
 
-    return players
+    return progress
 
 
-def write_progress(response, request, challenge, players, cookie=COOKIE_NAME, salt=COOKIE_SALT):
+def read_progress(request, challenge, cookie=COOKIE_NAME, salt=COOKIE_SALT):
+    data = _read_data(request, challenge, cookie, salt)
+    return data["players"] if data is not None else None
+
+
+def read_revealed_hints(request, challenge, cookie, salt):
+    data = _read_data(request, challenge, cookie, salt)
+    hints = data.get("revealed_hints", []) if data else []
+    return hints if isinstance(hints, list) and all(h in ("nationalities", "current_team") for h in hints) else []
+
+
+def write_progress(response, request, challenge, players, cookie=COOKIE_NAME, salt=COOKIE_SALT, revealed_hints=None):
     # O cookie contém apenas o desafio público e os IDs já tentados, nunca a resposta.
+    data = {"challenge": str(challenge.public_id), "players": players}
+    if revealed_hints is not None:
+        data["revealed_hints"] = revealed_hints
     value = signing.dumps(
-        {"challenge": str(challenge.public_id), "players": players},
+        data,
         salt=salt,
         compress=True
     )

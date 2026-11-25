@@ -1,6 +1,7 @@
 import uuid
 
 from django.core.exceptions import ValidationError
+from django.core.validators import MinValueValidator, MaxValueValidator
 from django.db import models
 
 from .normalization import NO_TEAM
@@ -144,8 +145,134 @@ class Player(models.Model):
         return super().save(*args, **kwargs)
 
 
+class PlayerTeamHistory(models.Model):
+    player = models.ForeignKey(
+        Player, verbose_name="jogador", on_delete=models.PROTECT,
+        related_name="team_history",
+    )
+    team = models.ForeignKey(
+        Team, verbose_name="equipe", on_delete=models.PROTECT,
+        related_name="player_history",
+    )
+    start_year = models.PositiveSmallIntegerField(
+        "ano inicial", validators=[MinValueValidator(1), MaxValueValidator(32767)],
+    )
+    start_month = models.PositiveSmallIntegerField(
+        "mês inicial", validators=[MinValueValidator(1), MaxValueValidator(12)],
+    )
+    end_year = models.PositiveSmallIntegerField(
+        "ano final", null=True, blank=True,
+        validators=[MinValueValidator(1), MaxValueValidator(32767)],
+    )
+    end_month = models.PositiveSmallIntegerField(
+        "mês final", null=True, blank=True,
+        validators=[MinValueValidator(1), MaxValueValidator(12)],
+    )
+    is_current = models.BooleanField("passagem atual", default=False)
+    condition_original = models.CharField(
+        "marcação original", max_length=50, null=True, blank=True,
+    )
+    source = models.CharField("fonte", max_length=150)
+    source_entry_id = models.TextField("identificador da passagem na fonte")
+
+    class Meta:
+        verbose_name = "histórico de equipe do jogador"
+        verbose_name_plural = "históricos de equipes dos jogadores"
+        constraints = [
+            models.CheckConstraint(
+                condition=models.Q(start_year__range=(1, 32767)),
+                name="history_start_year_valid",
+            ),
+            models.CheckConstraint(
+                condition=models.Q(start_month__range=(1, 12)),
+                name="history_start_month_valid",
+            ),
+            models.CheckConstraint(
+                condition=models.Q(end_year__isnull=True) | models.Q(end_year__range=(1, 32767)),
+                name="history_end_year_valid",
+            ),
+            models.CheckConstraint(
+                condition=models.Q(end_month__isnull=True) | models.Q(end_month__range=(1, 12)),
+                name="history_end_month_valid",
+            ),
+            models.CheckConstraint(
+                condition=(models.Q(end_year__isnull=True, end_month__isnull=True)
+                           | models.Q(end_year__isnull=False, end_month__isnull=False)),
+                name="history_end_complete",
+            ),
+            models.CheckConstraint(
+                condition=(models.Q(is_current=True, end_year__isnull=True, end_month__isnull=True)
+                           | models.Q(is_current=False, end_year__isnull=False, end_month__isnull=False)),
+                name="history_current_matches_end",
+            ),
+            models.CheckConstraint(
+                condition=(models.Q(end_year__isnull=True)
+                           | models.Q(end_year__gt=models.F("start_year"))
+                           | models.Q(end_year=models.F("start_year"), end_month__gte=models.F("start_month"))),
+                name="history_period_valid",
+            ),
+            models.CheckConstraint(
+                condition=(~models.Q(source__regex=r"^\s*$")
+                           & ~models.Q(source_entry_id__regex=r"^\s*$")),
+                name="history_source_required",
+            ),
+            models.CheckConstraint(
+                condition=(models.Q(condition_original__isnull=True)
+                           | ~models.Q(condition_original__regex=r"^\s*$")),
+                name="history_condition_not_blank",
+            ),
+            models.UniqueConstraint(
+                fields=["source", "source_entry_id"], name="history_source_entry_unique",
+            ),
+        ]
+
+    def clean(self):
+        super().clean()
+        if isinstance(self.condition_original, str) and not self.condition_original.strip():
+            self.condition_original = None
+        errors = {}
+        for field in ("source", "source_entry_id"):
+            value = getattr(self, field)
+            if isinstance(value, str) and value and not value.strip():
+                errors[field] = "Informe um identificador não vazio."
+        has_year, has_month = self.end_year is not None, self.end_month is not None
+        if has_year != has_month:
+            errors["end_year" if not has_year else "end_month"] = "Preencha ano e mês finais juntos."
+        if self.is_current and (has_year or has_month):
+            errors["is_current"] = "Uma passagem atual deve ficar sem fim."
+        elif not self.is_current and not (has_year and has_month):
+            errors["is_current"] = "Uma passagem encerrada exige ano e mês finais."
+        period = (self.start_year, self.start_month, self.end_year, self.end_month)
+        if all(isinstance(value, int) for value in period):
+            if (self.end_year, self.end_month) < (self.start_year, self.start_month):
+                errors["end_year"] = "O período final não pode ser anterior ao inicial."
+        if errors:
+            raise ValidationError(errors)
+
+    @property
+    def period_display(self):
+        start = f"{self.start_month:02d}/{self.start_year}"
+        end = "Present" if self.is_current else f"{self.end_month:02d}/{self.end_year}"
+        return f"{start} – {end}"
+
+    def save(self, *args, **kwargs):
+        # clean() e os validadores verificam os valores; o banco garante as constraints,
+        # inclusive unicidade e escritas em lote, sem consultá-las novamente no save.
+        self.full_clean(validate_constraints=False)
+        return super().save(*args, **kwargs)
+
+
 # Um desafio por data: referência ao jogador e cópia fixa da resposta daquele dia.
 class DailyChallenge(models.Model):
+    date = models.DateField(unique=True)
+    public_id = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)
+    secret_player = models.ForeignKey(Player, on_delete=models.PROTECT)
+    secret_snapshot = models.JSONField()
+    created_at = models.DateTimeField(auto_now_add=True)
+
+
+# O Histórico tem sorteios e janela de repetição próprios, independentes do Clássico.
+class HistoryChallenge(models.Model):
     date = models.DateField(unique=True)
     public_id = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)
     secret_player = models.ForeignKey(Player, on_delete=models.PROTECT)
