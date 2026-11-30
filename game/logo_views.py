@@ -1,10 +1,12 @@
 """API e página do modo Logo. O progresso fica em cookie assinado próprio."""
 from django.http import HttpResponse, JsonResponse
+from django.conf import settings
 from django.shortcuts import render
 from django.views.decorators.csrf import ensure_csrf_cookie
 
 from .logo import (
-    COOKIE_NAME, COOKIE_SALT, attempts_to_next_level, blur_index, eligible_teams, render_logo,
+    COOKIE_NAME, COOKIE_SALT, NoEligibleTeams, attempts_to_next_level, blur_index,
+    eligible_teams, ensure_logo_challenge, render_logo,
 )
 from .models import TeamChallenge
 from .normalization import search_key
@@ -20,6 +22,11 @@ def page(request):
 
 def current_challenge():
     challenge = TeamChallenge.objects.select_related("secret_team").filter(date=local_date()).first()
+    if not challenge and settings.GENERATE_CHALLENGES_ON_DEMAND:
+        try:
+            challenge = ensure_logo_challenge()
+        except NoEligibleTeams:
+            pass
     if not challenge:
         raise APIError(
             "challenge_unavailable",

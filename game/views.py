@@ -1,4 +1,5 @@
 from django.shortcuts import render
+from django.conf import settings
 from datetime import date
 from functools import wraps
 import json
@@ -13,7 +14,8 @@ from django.utils.cache import patch_vary_headers
 from .models import DailyChallenge, Player
 from .progress import read_progress, write_progress
 from .normalization import search_key
-from .services import available_hints, compare, eligible_players, local_date, next_rollover
+from .services import (NoEligiblePlayers, available_hints, compare, eligible_players,
+                       ensure_daily_challenge, local_date, next_rollover)
 
 
 def health(request):
@@ -79,9 +81,14 @@ def endpoint(method):
     return decorate
 
 
-# Consulta o desafio pronto. A criação acontece apenas no comando diário.
+# Em servidores com cron, consulta o desafio pronto; no Render, cria sob demanda.
 def current_challenge():
     challenge = DailyChallenge.objects.filter(date=local_date()).first()
+    if not challenge and settings.GENERATE_CHALLENGES_ON_DEMAND:
+        try:
+            challenge = ensure_daily_challenge()
+        except NoEligiblePlayers:
+            pass
     if not challenge:
         raise APIError(
             "challenge_unavailable",

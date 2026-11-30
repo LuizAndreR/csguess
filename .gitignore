@@ -227,3 +227,4 @@ game_player_*.csv
 
 # Logos baixados por fetch_team_logos (gerados, de terceiros)
 game/team_logos/
+backups/

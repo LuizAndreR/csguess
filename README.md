@@ -1,9 +1,10 @@
 # CSGuess
 
-Jogo diário de adivinhação sobre Counter-Strike, com dois modos:
+Jogo diário de adivinhação sobre Counter-Strike, com três modos:
 
 - **Clássico:** descubra o jogador comparando nacionalidade, time, funções e outras características. Dicas opcionais são liberadas após 10 e 15 erros.
 - **Logo:** descubra a equipe pelo escudo desfocado, que fica mais nítido a cada 10 tentativas.
+- **Histórico:** descubra o jogador pelas equipes em que passou.
 
 Os desafios mudam à meia-noite de **America/Fortaleza**. O progresso de cada modo fica em cookies assinados no navegador; limpar os cookies apaga suas tentativas.
 
@@ -78,6 +79,8 @@ Os dados do PostgreSQL e os PNGs dos logos ficam em volumes persistentes. `docke
 ## Detalhes técnicos
 
 Consulte [docs/tecnico.md](docs/tecnico.md) para regras dos desafios, formato da importação, rotas da API e configuração do banco.
+
+Para publicar o Django no Render gratuito com PostgreSQL no Neon, siga [deploy/README.md](deploy/README.md). O arquivo `render.yaml` configura um único serviço para as páginas e a API.
 
 ## Tecnologias
 

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: csguess
+    runtime: python
+    plan: free
+    buildCommand: sh deploy/render-build.sh
+    startCommand: sh deploy/render-start.sh
+    healthCheckPath: /health/
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "False"
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_URL_DIRECT
+        sync: false

@@ -17,3 +17,5 @@ staticfiles
 node_modules
 attachments
 game/team_logos
+backups
+reports
