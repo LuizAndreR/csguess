@@ -8,11 +8,10 @@ No [Neon](https://console.neon.tech/), crie um projeto PostgreSQL 17. Escolha um
 
 ## 2. Levar os dados locais para o Neon
 
-O banco novo começa vazio. Migrations criam tabelas, mas não cadastram jogadores. Com Docker Desktop e o PostgreSQL local ligados, na raiz do projeto exporte os dados atuais; o comando abaixo consulta o banco local configurado no `.env` (sem `DATABASE_URL` exportada no terminal):
+O banco novo começa vazio. Migrations criam tabelas, mas não cadastram jogadores. Os dados tratados estão em `data/`, separados por tabela. Para atualizar o snapshot a partir do PostgreSQL local, com Docker Desktop ligado e sem `DATABASE_URL` exportada no terminal:
 
 ```bash
-mkdir -p backups
-.venv/bin/python manage.py dumpdata game.Team game.Player game.PlayerTeamHistory --indent 2 --output backups/neon-initial-data.json
+.venv/bin/python manage.py export_game_data --output data
 ```
 
 Em um subshell, informe a conexão **direta** sem colocá-la no histórico do terminal. O processo cria as tabelas e só importa se as três tabelas do jogo estiverem vazias. Não use este procedimento para atualizar um banco já em uso.
@@ -33,7 +32,7 @@ if not connection.settings_dict['HOST'].endswith('.neon.tech'):
 with transaction.atomic():
     if any(model.objects.exists() for model in (Team, Player, PlayerTeamHistory)):
         raise RuntimeError('Banco já contém dados; importação interrompida.')
-    call_command('loaddata', 'backups/neon-initial-data.json')
+    call_command('loaddata', 'data/teams/data.json', 'data/players/data.json', 'data/player_team_history/data.json')
 print('Dados importados:', Team.objects.count(), Player.objects.count(), PlayerTeamHistory.objects.count())
 PY
   [ "$?" -eq 0 ] || exit 1
@@ -41,7 +40,7 @@ PY
 )
 ```
 
-Isso preserva IDs, relacionamentos, URLs e flags do cadastro local. Não transfere desafios de teste, sessões ou usuários do Admin. Guarde o JSON localmente; não o publique no repositório. Para importar futuramente em banco preenchido, faça backup e planeje a atualização separadamente.
+Isso preserva IDs, relacionamentos, URLs e flags do snapshot. Não transfere desafios de teste, sessões ou usuários do Admin. Os JSONs de `data/` podem ser versionados; credenciais e backups completos ficam fora do Git. Para importar futuramente em banco preenchido, faça backup e planeje a atualização separadamente.
 
 ## 3. Criar o serviço no Render
 

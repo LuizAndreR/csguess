@@ -10,10 +10,10 @@ from django.core.management import call_command, CommandError
 from django.test import Client, TestCase, TransactionTestCase
 from django.urls import reverse
 
-from .history import (COOKIE_NAME, NoHistoryCandidates, ensure_history_challenge,
+from ..history import (COOKIE_NAME, NoHistoryCandidates, ensure_history_challenge,
                       public_passage, team_abbreviation, valid_passages)
-from .models import DailyChallenge, HistoryChallenge, Player, PlayerTeamHistory, Team
-from .services import ensure_daily_challenge, local_date
+from ..models import DailyChallenge, HistoryChallenge, Player, PlayerTeamHistory, Team
+from ..services import ensure_daily_challenge, local_date
 
 
 def player(n=1, **values):
@@ -214,7 +214,7 @@ class HistoryAPITests(TestCase):
 
     def test_winning_attempt_is_not_an_error_and_foreign_salt_is_rejected(self):
         from django.core import signing
-        from .progress import COOKIE_SALT as CLASSIC_SALT
+        from ..progress import COOKIE_SALT as CLASSIC_SALT
         state = self.state().json()
         self.client.cookies[COOKIE_NAME] = signing.dumps(
             {"challenge": state["challenge_id"], "players": [p.pk for p in self.others[:10]]},

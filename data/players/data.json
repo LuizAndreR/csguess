@@ -1,0 +1,4787 @@
+[
+  {
+    "model": "game.player",
+    "pk": 193,
+    "fields": {
+      "nick": "ropz",
+      "name": "Robin Kool",
+      "nationalities": [
+        "EE"
+      ],
+      "career_status": "active",
+      "team": 1,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/f4/Ropz_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "105051",
+      "source_url": "https://liquipedia.net/counterstrike/Ropz",
+      "source_collected_at": "2026-11-05T22:18:55.259Z",
+      "created_at": "2026-11-05T22:43:18.719Z",
+      "updated_at": "2026-11-06T00:12:36.045Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 194,
+    "fields": {
+      "nick": "aliStair",
+      "name": "Alistair Johnston",
+      "nationalities": [
+        "AU"
+      ],
+      "career_status": "active",
+      "team": 2,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/1/19/AliStair_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "111183",
+      "source_url": "https://liquipedia.net/counterstrike/AliStair",
+      "source_collected_at": "2026-11-05T22:18:55.290Z",
+      "created_at": "2026-11-05T22:43:18.724Z",
+      "updated_at": "2026-11-06T00:12:36.049Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 195,
+    "fields": {
+      "nick": "INS",
+      "name": "Joshua Potter",
+      "nationalities": [
+        "AU"
+      ],
+      "career_status": "active",
+      "team": 2,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2014 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/60/INS_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "116976",
+      "source_url": "https://liquipedia.net/counterstrike/INS",
+      "source_collected_at": "2026-11-05T22:18:55.296Z",
+      "created_at": "2026-11-05T22:43:18.729Z",
+      "updated_at": "2026-11-06T00:12:36.055Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 196,
+    "fields": {
+      "nick": "stavn",
+      "name": "Martin Lund",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 3,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/7/76/Stavn_at_CCT_Season_3_Global_Finals.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "122634",
+      "source_url": "https://liquipedia.net/counterstrike/Stavn",
+      "source_collected_at": "2026-11-05T22:18:55.301Z",
+      "created_at": "2026-11-05T22:43:18.733Z",
+      "updated_at": "2026-11-06T00:12:36.059Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 197,
+    "fields": {
+      "nick": "ZywOo",
+      "name": "Mathieu Herbaut",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "active",
+      "team": 1,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/2b/ZywOo_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "122916",
+      "source_url": "https://liquipedia.net/counterstrike/ZywOo",
+      "source_collected_at": "2026-11-05T22:18:55.311Z",
+      "created_at": "2026-11-05T22:43:18.737Z",
+      "updated_at": "2026-11-06T00:12:36.064Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 198,
+    "fields": {
+      "nick": "dupreeh",
+      "name": "Peter Rothmann Rasmussen",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2012 – 2024",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/4/4f/Dupreeh_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "1318",
+      "source_url": "https://liquipedia.net/counterstrike/Dupreeh",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.741Z",
+      "updated_at": "2026-11-13T12:52:04.097Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 199,
+    "fields": {
+      "nick": "AdreN",
+      "name": "Däuren Qystaubaev",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": 4,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2005 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/f4/AdreN_aug-2025_playerphoto.png",
+      "source": "liquipedia:counterstrike",
+      "source_id": "135",
+      "source_url": "https://liquipedia.net/counterstrike/AdreN_%28Kazakh_player%29",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.746Z",
+      "updated_at": "2026-11-06T11:44:52.585Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 200,
+    "fields": {
+      "nick": "JT",
+      "name": "Ioannis Theodosiou",
+      "nationalities": [
+        "ZA",
+        "PT"
+      ],
+      "career_status": "active",
+      "team": 5,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/1/13/JT_at_BLAST_Bounty_Summer_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "153471",
+      "source_url": "https://liquipedia.net/counterstrike/JT",
+      "source_collected_at": "2026-11-05T22:18:55.348Z",
+      "created_at": "2026-11-05T22:43:18.751Z",
+      "updated_at": "2026-11-06T00:12:36.082Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 201,
+    "fields": {
+      "nick": "Boombl4",
+      "name": "Kirill Sergeyevich Mikhaylov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 6,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/0/03/Boombl4_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "154336",
+      "source_url": "https://liquipedia.net/counterstrike/Boombl4",
+      "source_collected_at": "2026-11-05T22:18:55.372Z",
+      "created_at": "2026-11-05T22:43:18.755Z",
+      "updated_at": "2026-11-06T00:12:36.087Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 202,
+    "fields": {
+      "nick": "Jerry",
+      "name": "Andrey Mekhryakov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2016 – 2024",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/50/Jerry_at_BLAST_Open_Spring_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "154342",
+      "source_url": "https://liquipedia.net/counterstrike/Jerry",
+      "source_collected_at": "2026-11-05T22:18:55.382Z",
+      "created_at": "2026-11-05T22:43:18.760Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 203,
+    "fields": {
+      "nick": "Qikert",
+      "name": "Aleksei Golubev",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2015 – 2026",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/8/87/Qikert_at_PGL_Masters_Bucharest_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "154348",
+      "source_url": "https://liquipedia.net/counterstrike/Qikert",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.764Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 204,
+    "fields": {
+      "nick": "Jame",
+      "name": "Dzhami Ali",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 7,
+      "roles": [
+        "awp",
+        "igl"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/3/32/Jame_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "154354",
+      "source_url": "https://liquipedia.net/counterstrike/Jame",
+      "source_collected_at": "2026-11-05T22:18:55.394Z",
+      "created_at": "2026-11-05T22:43:18.768Z",
+      "updated_at": "2026-11-06T00:12:36.103Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 205,
+    "fields": {
+      "nick": "Brollan",
+      "name": "Ludvig William Brolin",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 8,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/c2/Brollan_at_Stake_Ranked_Episode_3.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "156669",
+      "source_url": "https://liquipedia.net/counterstrike/Brollan",
+      "source_collected_at": "2026-11-05T22:18:55.407Z",
+      "created_at": "2026-11-05T22:43:18.773Z",
+      "updated_at": "2026-11-06T00:12:36.107Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 206,
+    "fields": {
+      "nick": "arT",
+      "name": "Andrei Felipe Piovezan Machado",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 9,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/ab/ArT_at_IEM_Rio_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "158268",
+      "source_url": "https://liquipedia.net/counterstrike/ArT",
+      "source_collected_at": "2026-11-05T22:18:55.415Z",
+      "created_at": "2026-11-05T22:43:18.777Z",
+      "updated_at": "2026-11-06T00:12:36.111Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 207,
+    "fields": {
+      "nick": "YEKINDAR",
+      "name": "Mareks Gaļinskis",
+      "nationalities": [
+        "LV"
+      ],
+      "career_status": "active",
+      "team": 10,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/50/YEKINDAR_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "159606",
+      "source_url": "https://liquipedia.net/counterstrike/YEKINDAR",
+      "source_collected_at": "2026-11-05T22:18:55.425Z",
+      "created_at": "2026-11-05T22:43:18.782Z",
+      "updated_at": "2026-11-06T00:12:36.115Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 208,
+    "fields": {
+      "nick": "yuurih",
+      "name": "Yuri Gomes dos Santos Boian",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 10,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/1/17/Yuurih_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "168887",
+      "source_url": "https://liquipedia.net/counterstrike/Yuurih",
+      "source_collected_at": "2026-11-05T22:18:55.441Z",
+      "created_at": "2026-11-05T22:43:18.787Z",
+      "updated_at": "2026-11-06T00:12:36.119Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 209,
+    "fields": {
+      "nick": "EliGE",
+      "name": "Jonathan David Jablonowski",
+      "nationalities": [
+        "US"
+      ],
+      "career_status": "active",
+      "team": 5,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2014 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/63/EliGE_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "1733",
+      "source_url": "https://liquipedia.net/counterstrike/EliGE",
+      "source_collected_at": "2026-11-05T22:18:31.886Z",
+      "created_at": "2026-11-05T22:43:18.792Z",
+      "updated_at": "2026-11-06T00:12:36.124Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 210,
+    "fields": {
+      "nick": "meyern",
+      "name": "Ignacio Naim Meyer",
+      "nationalities": [
+        "AR"
+      ],
+      "career_status": "active",
+      "team": 11,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/55/Meyern_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "179476",
+      "source_url": "https://liquipedia.net/counterstrike/Meyern",
+      "source_collected_at": "2026-11-05T22:18:55.448Z",
+      "created_at": "2026-11-05T22:43:18.797Z",
+      "updated_at": "2026-11-06T00:12:36.130Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 211,
+    "fields": {
+      "nick": "Ax1Le",
+      "name": "Sergey Aleksandrovich Rykhtorov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 12,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/a9/Ax1Le_at_ESL_Pro_League_S24.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "181018",
+      "source_url": "https://liquipedia.net/counterstrike/Ax1Le",
+      "source_collected_at": "2026-11-05T22:18:55.455Z",
+      "created_at": "2026-11-05T22:43:18.801Z",
+      "updated_at": "2026-11-06T00:12:36.134Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 212,
+    "fields": {
+      "nick": "KSCERATO",
+      "name": "Kaike Silva Cerato",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 10,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2013 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/ef/KSCERATO_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "181301",
+      "source_url": "https://liquipedia.net/counterstrike/KSCERATO",
+      "source_collected_at": "2026-11-05T22:18:55.464Z",
+      "created_at": "2026-11-05T22:43:18.804Z",
+      "updated_at": "2026-11-06T00:12:36.138Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 213,
+    "fields": {
+      "nick": "GeT_RiGhT",
+      "name": "Christopher Alesund",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2003 – 2021",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/4/4b/GeT_RiGhT_%40_PGL_Major_Stockholm_2021.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "1886",
+      "source_url": "https://liquipedia.net/counterstrike/GeT_RiGhT",
+      "source_collected_at": "2026-11-05T22:18:31.907Z",
+      "created_at": "2026-11-05T22:43:18.808Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 214,
+    "fields": {
+      "nick": "max",
+      "name": "Maximiliano Gonzalez",
+      "nationalities": [
+        "UY"
+      ],
+      "career_status": "active",
+      "team": 11,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/e4/Max_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "189335",
+      "source_url": "https://liquipedia.net/counterstrike/Max",
+      "source_collected_at": "2026-11-05T22:18:55.475Z",
+      "created_at": "2026-11-05T22:43:18.812Z",
+      "updated_at": "2026-11-06T00:12:36.146Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 215,
+    "fields": {
+      "nick": "apEX",
+      "name": "Dan Madesclaire",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "active",
+      "team": 1,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2009 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/b/b7/ApEX_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19085",
+      "source_url": "https://liquipedia.net/counterstrike/ApEX",
+      "source_collected_at": "2026-11-05T22:18:32.025Z",
+      "created_at": "2026-11-05T22:43:18.819Z",
+      "updated_at": "2026-11-05T22:43:18.819Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 216,
+    "fields": {
+      "nick": "Happy",
+      "name": "Vincent Cervoni Schopenhauer",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2007 – 2020",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/5/5f/Happy_%40_ESL_Championnat_National_Winter_2019.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19107",
+      "source_url": "https://liquipedia.net/counterstrike/Happy",
+      "source_collected_at": "2026-11-05T22:18:32.054Z",
+      "created_at": "2026-11-05T22:43:18.825Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 217,
+    "fields": {
+      "nick": "kioShiMa",
+      "name": "Fabien Fiey",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2011 – 2021",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/d/d3/KioShiMa_ESL_One_NY_2019.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19116",
+      "source_url": "https://liquipedia.net/counterstrike/KioShiMa",
+      "source_collected_at": "2026-11-05T22:18:32.068Z",
+      "created_at": "2026-11-05T22:43:18.829Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 218,
+    "fields": {
+      "nick": "mou",
+      "name": "Rüstem Telepov",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2009 – 2024",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/c/c4/Mou_at_Roman_Imperium_Cup_V.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19204",
+      "source_url": "https://liquipedia.net/counterstrike/Mou",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.833Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 219,
+    "fields": {
+      "nick": "autimatic",
+      "name": "Timothy Ta",
+      "nationalities": [
+        "US"
+      ],
+      "career_status": "active",
+      "team": 13,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2012 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/ff/Autimatic_at_ESL_Pro_League_S18.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19444",
+      "source_url": "https://liquipedia.net/counterstrike/Autimatic",
+      "source_collected_at": "2026-11-05T22:18:32.081Z",
+      "created_at": "2026-11-05T22:43:18.836Z",
+      "updated_at": "2026-11-06T00:39:28.283Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 220,
+    "fields": {
+      "nick": "byali",
+      "name": "Paweł Mateusz Bieliński",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "active",
+      "team": 14,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2013 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/f0/Byali_at_Bets_Masters_S1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19450",
+      "source_url": "https://liquipedia.net/counterstrike/Byali",
+      "source_collected_at": "2026-11-05T22:18:32.089Z",
+      "created_at": "2026-11-05T22:43:18.839Z",
+      "updated_at": "2026-11-06T00:12:36.166Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 221,
+    "fields": {
+      "nick": "dev1ce",
+      "name": "Nicolai Hvilshøj Reedtz",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 15,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2009 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/0/05/Dev1ce_at_Roman_Imperium_Cup_V.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19460",
+      "source_url": "https://liquipedia.net/counterstrike/Dev1ce",
+      "source_collected_at": "2026-11-05T22:18:32.101Z",
+      "created_at": "2026-11-05T22:43:18.844Z",
+      "updated_at": "2026-11-06T00:39:28.283Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 222,
+    "fields": {
+      "nick": "Dosia",
+      "name": "Mikhail Stolyarov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2007 – 2024",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/b/b4/Dosia_at_PGL_Major_Krakow_2017.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19462",
+      "source_url": "https://liquipedia.net/counterstrike/Dosia",
+      "source_collected_at": "2026-11-05T22:18:32.140Z",
+      "created_at": "2026-11-05T22:43:18.848Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 223,
+    "fields": {
+      "nick": "RUSH",
+      "name": "William Thomas Wierzba",
+      "nationalities": [
+        "US"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2013 – 2025",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/5/5e/RUSH_%40_PGL_Major_Antwerp_2022_Americas_RMR.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19516",
+      "source_url": "https://liquipedia.net/counterstrike/RUSH",
+      "source_collected_at": "2026-11-05T22:18:32.163Z",
+      "created_at": "2026-11-05T22:43:18.852Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 224,
+    "fields": {
+      "nick": "s1mple",
+      "name": "Oleksandr Olehovych Kostyliev",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 16,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2013 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/d/d8/S1mple_at_IEM_Krak%C3%B3w_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19517",
+      "source_url": "https://liquipedia.net/counterstrike/S1mple",
+      "source_collected_at": "2026-11-05T22:18:32.172Z",
+      "created_at": "2026-11-05T22:43:18.856Z",
+      "updated_at": "2026-11-06T00:12:36.181Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 225,
+    "fields": {
+      "nick": "znajder",
+      "name": "Andreas Lindberg",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2009 – 2021",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/8/8b/Znajder_%40_SS_S2.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19524",
+      "source_url": "https://liquipedia.net/counterstrike/Znajder",
+      "source_collected_at": "2026-11-05T22:18:32.233Z",
+      "created_at": "2026-11-05T22:43:18.861Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 226,
+    "fields": {
+      "nick": "Xyp9x",
+      "name": "Andreas Højsleth",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2011 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/8/85/Xyp9x_at_BLAST_Open_Spring_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19537",
+      "source_url": "https://liquipedia.net/counterstrike/Xyp9x",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.865Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 227,
+    "fields": {
+      "nick": "Xizt",
+      "name": "Stig Richard Landström",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2008 – 2021",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/4/43/Xizt_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19540",
+      "source_url": "https://liquipedia.net/counterstrike/Xizt",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.869Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 228,
+    "fields": {
+      "nick": "XANTARES",
+      "name": "İsmailсan Dörtkardeş",
+      "nationalities": [
+        "TR"
+      ],
+      "career_status": "active",
+      "team": 17,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2013 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/d/d5/XANTARES_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19544",
+      "source_url": "https://liquipedia.net/counterstrike/XANTARES",
+      "source_collected_at": "2026-11-05T22:18:39.376Z",
+      "created_at": "2026-11-05T22:43:18.874Z",
+      "updated_at": "2026-11-06T00:12:36.197Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 229,
+    "fields": {
+      "nick": "tarik",
+      "name": "Tarik Celik",
+      "nationalities": [
+        "US"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2014 – 2021",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/7/74/Tarik_%40_IEM_Katowice_2020.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19579",
+      "source_url": "https://liquipedia.net/counterstrike/Tarik",
+      "source_collected_at": "2026-11-05T22:18:39.387Z",
+      "created_at": "2026-11-05T22:43:18.878Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 230,
+    "fields": {
+      "nick": "TaZ",
+      "name": "Wiktor Jerzy Wojtas",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2001 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/d/d0/TaZ_at_IEM_Atlanta_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19581",
+      "source_url": "https://liquipedia.net/counterstrike/TaZ",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.884Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 231,
+    "fields": {
+      "nick": "KRIMZ",
+      "name": "Lars Freddy Johansson",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 18,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2012 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/3/3f/KRIMZ_at_PGL_Masters_Bucharest_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19642",
+      "source_url": "https://liquipedia.net/counterstrike/KRIMZ",
+      "source_collected_at": "2026-11-05T22:18:39.416Z",
+      "created_at": "2026-11-05T22:43:18.888Z",
+      "updated_at": "2026-11-06T00:12:36.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 232,
+    "fields": {
+      "nick": "karrigan",
+      "name": "Finn Andersen",
+      "nationalities": [
+        "DK",
+        "DE"
+      ],
+      "career_status": "active",
+      "team": 19,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2006 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/e/e7/Karrigan_at_PGL_Astana_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19646",
+      "source_url": "https://liquipedia.net/counterstrike/Karrigan",
+      "source_collected_at": "2026-11-05T22:18:39.432Z",
+      "created_at": "2026-11-05T22:43:18.892Z",
+      "updated_at": "2026-11-06T00:12:36.211Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 233,
+    "fields": {
+      "nick": "kennyS",
+      "name": "Kenny Schrub",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2011 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/0/0e/KennyS_at_BLAST_Paris_Major_2023_EU_RMR.jpeg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19647",
+      "source_url": "https://liquipedia.net/counterstrike/KennyS",
+      "source_collected_at": "2026-11-05T22:18:39.479Z",
+      "created_at": "2026-11-05T22:43:18.896Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 234,
+    "fields": {
+      "nick": "Kjaerbye",
+      "name": "Markus Kjærbye",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2014 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/d/d5/Kjaerbye_at_PGL_Major_Copenhagen_2024.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19653",
+      "source_url": "https://liquipedia.net/counterstrike/Kjaerbye",
+      "source_collected_at": "2026-11-05T22:18:39.492Z",
+      "created_at": "2026-11-05T22:43:18.901Z",
+      "updated_at": "2026-11-13T12:52:04.111Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 235,
+    "fields": {
+      "nick": "NBK-",
+      "name": "Nathan Jordan Schmitt",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2009 – 2026",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/b/b5/NBK-_at_Esports_World_Cup_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19681",
+      "source_url": "https://liquipedia.net/counterstrike/NBK-",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.905Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 236,
+    "fields": {
+      "nick": "NiKo",
+      "name": "Nikola Kovač",
+      "nationalities": [
+        "BA"
+      ],
+      "career_status": "active",
+      "team": 19,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2009 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/1/19/NiKo_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19689",
+      "source_url": "https://liquipedia.net/counterstrike/NiKo",
+      "source_collected_at": "2026-11-05T22:18:39.524Z",
+      "created_at": "2026-11-05T22:43:18.909Z",
+      "updated_at": "2026-11-06T00:12:36.224Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 237,
+    "fields": {
+      "nick": "olofmeister",
+      "name": "Olof Markus Kajbjer Gustafsson",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2010 – 2021",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/5/54/Olofmeister_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19695",
+      "source_url": "https://liquipedia.net/counterstrike/Olofmeister",
+      "source_collected_at": "2026-11-05T22:18:39.582Z",
+      "created_at": "2026-11-05T22:43:18.914Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 238,
+    "fields": {
+      "nick": "pashaBiceps",
+      "name": "Jarosław Jarząbkowski",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2004 – 2019",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/6/6b/PashaBiceps_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19698",
+      "source_url": "https://liquipedia.net/counterstrike/PashaBiceps",
+      "source_collected_at": "2026-11-05T22:18:39.605Z",
+      "created_at": "2026-11-05T22:43:18.918Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 239,
+    "fields": {
+      "nick": "friberg",
+      "name": "Adam Friberg",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2007 – 2022",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/21/Friberg_at_Antwerp_Major_2022_EU_RMR.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19865",
+      "source_url": "https://liquipedia.net/counterstrike/Friberg",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.922Z",
+      "updated_at": "2026-11-13T12:52:04.101Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 240,
+    "fields": {
+      "nick": "gla1ve",
+      "name": "Lukas Egholm Rossander",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2010 – 2025",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/a/a5/Gla1ve_at_Roman_Imperium_Cup_V.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19867",
+      "source_url": "https://liquipedia.net/counterstrike/Gla1ve",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.926Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 241,
+    "fields": {
+      "nick": "pronax",
+      "name": "Markus Wallstén",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2007 – 2019",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/7/70/Pronax_%40_CPH_Games_2017.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19875",
+      "source_url": "https://liquipedia.net/counterstrike/Pronax",
+      "source_collected_at": "2026-11-05T22:18:39.652Z",
+      "created_at": "2026-11-05T22:43:18.929Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 242,
+    "fields": {
+      "nick": "shox",
+      "name": "Richard Papillon",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2006 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/3/3f/Shox_at_La_Coupe_2023.jpeg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19888",
+      "source_url": "https://liquipedia.net/counterstrike/Shox",
+      "source_collected_at": "2026-11-05T22:18:39.660Z",
+      "created_at": "2026-11-05T22:43:18.933Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 243,
+    "fields": {
+      "nick": "SmithZz",
+      "name": "Edouard Dubourdeaux",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2005 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/3/3f/SmithZz_ESL_One_Cologne_2018.png",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19894",
+      "source_url": "https://liquipedia.net/counterstrike/SmithZz",
+      "source_collected_at": "2026-11-05T22:18:39.688Z",
+      "created_at": "2026-11-05T22:43:18.936Z",
+      "updated_at": "2026-11-13T12:52:04.119Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 244,
+    "fields": {
+      "nick": "Snax",
+      "name": "Janusz Andrzej Pogorzelski",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "active",
+      "team": 21,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2010 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/3/37/Snax_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19896",
+      "source_url": "https://liquipedia.net/counterstrike/Snax",
+      "source_collected_at": "2026-11-05T22:18:39.697Z",
+      "created_at": "2026-11-05T22:43:18.939Z",
+      "updated_at": "2026-11-06T00:12:36.246Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 245,
+    "fields": {
+      "nick": "FalleN",
+      "name": "Gabriel Toledo de Alcântara Sguario",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 10,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2003 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/1/14/FalleN_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19918",
+      "source_url": "https://liquipedia.net/counterstrike/FalleN",
+      "source_collected_at": "2026-11-05T22:18:39.715Z",
+      "created_at": "2026-11-05T22:43:18.942Z",
+      "updated_at": "2026-11-06T00:12:36.250Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 246,
+    "fields": {
+      "nick": "fer",
+      "name": "Fernando Alvarenga",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2011 – 2022",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/4/48/Fer_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19920",
+      "source_url": "https://liquipedia.net/counterstrike/Fer",
+      "source_collected_at": "2026-11-05T22:18:47.372Z",
+      "created_at": "2026-11-05T22:43:18.945Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 247,
+    "fields": {
+      "nick": "Fifflaren",
+      "name": "Robin Johansson",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "awp",
+        "igl"
+      ],
+      "years_active": "2005 – 2014",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/fc/Fifflaren_%40_CSS6.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19921",
+      "source_url": "https://liquipedia.net/counterstrike/Fifflaren",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.948Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 248,
+    "fields": {
+      "nick": "flusha",
+      "name": "Robin Rönnquist",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2009 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/fb/EYEBALLERS_flusha_2022.png",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19924",
+      "source_url": "https://liquipedia.net/counterstrike/Flusha",
+      "source_collected_at": "2026-11-05T22:18:47.389Z",
+      "created_at": "2026-11-05T22:43:18.951Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 249,
+    "fields": {
+      "nick": "fnx",
+      "name": "Lincoln Lau",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2004 – 2022",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/a/ad/Fnx_%40_PGL_Antwerp_2022_AME_RMR.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19926",
+      "source_url": "https://liquipedia.net/counterstrike/Fnx",
+      "source_collected_at": "2026-11-05T22:18:47.399Z",
+      "created_at": "2026-11-05T22:43:18.954Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 250,
+    "fields": {
+      "nick": "f0rest",
+      "name": "Patrik Lindberg",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2003 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/5/5c/F0rest_at_IEM_Dallas_2023.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "19934",
+      "source_url": "https://liquipedia.net/counterstrike/F0rest",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:18.957Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 251,
+    "fields": {
+      "nick": "NertZ",
+      "name": "Guy Iluz",
+      "nationalities": [
+        "IL"
+      ],
+      "career_status": "active",
+      "team": 22,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/b4/NertZ_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "206114",
+      "source_url": "https://liquipedia.net/counterstrike/NertZ",
+      "source_collected_at": "2026-11-05T22:19:03.323Z",
+      "created_at": "2026-11-05T22:43:18.961Z",
+      "updated_at": "2026-11-06T00:12:36.270Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 252,
+    "fields": {
+      "nick": "JW",
+      "name": "Jesper Wecksell",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 18,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2009 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/3/3a/JW_at_Roman_Imperium_Cup_VI.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "2122",
+      "source_url": "https://liquipedia.net/counterstrike/JW",
+      "source_collected_at": "2026-11-05T22:18:31.945Z",
+      "created_at": "2026-11-05T22:43:18.965Z",
+      "updated_at": "2026-11-06T00:12:36.273Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 253,
+    "fields": {
+      "nick": "sjuush",
+      "name": "Rasmus Beck",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 3,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/52/Sjuush_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "214117",
+      "source_url": "https://liquipedia.net/counterstrike/Sjuush",
+      "source_collected_at": "2026-11-05T22:19:03.331Z",
+      "created_at": "2026-11-05T22:43:18.968Z",
+      "updated_at": "2026-11-06T00:12:36.276Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 254,
+    "fields": {
+      "nick": "FL1T",
+      "name": "Evgeniy Lebedev",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 7,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/a/ab/FL1T_at_Esports_World_Cup_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "217755",
+      "source_url": "https://liquipedia.net/counterstrike/FL1T",
+      "source_collected_at": "2026-11-05T22:19:03.341Z",
+      "created_at": "2026-11-05T22:43:18.972Z",
+      "updated_at": "2026-11-06T00:12:36.278Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 255,
+    "fields": {
+      "nick": "n0rb3r7",
+      "name": "David Danielyan",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 23,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/6/6c/N0rb3r7_at_Roman_Imperium_Cup_V.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "219416",
+      "source_url": "https://liquipedia.net/counterstrike/N0rb3r7",
+      "source_collected_at": "2026-11-05T22:19:03.347Z",
+      "created_at": "2026-11-05T22:43:18.976Z",
+      "updated_at": "2026-11-06T00:12:36.281Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 256,
+    "fields": {
+      "nick": "malbsMd",
+      "name": "Mario Alberto Samayoa Díaz",
+      "nationalities": [
+        "GT"
+      ],
+      "career_status": "active",
+      "team": 5,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/d/d4/MalbsMd_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "219734",
+      "source_url": "https://liquipedia.net/counterstrike/MalbsMd",
+      "source_collected_at": "2026-11-05T22:19:03.363Z",
+      "created_at": "2026-11-05T22:43:18.982Z",
+      "updated_at": "2026-11-06T00:12:36.284Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 257,
+    "fields": {
+      "nick": "dgt",
+      "name": "Franco Manuel Garcia Cabrera",
+      "nationalities": [
+        "UY"
+      ],
+      "career_status": "active",
+      "team": 11,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/4/4c/Dgt_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "223624",
+      "source_url": "https://liquipedia.net/counterstrike/Dgt",
+      "source_collected_at": "2026-11-05T22:19:03.378Z",
+      "created_at": "2026-11-05T22:43:18.988Z",
+      "updated_at": "2026-11-06T00:12:36.288Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 258,
+    "fields": {
+      "nick": "Perfecto",
+      "name": "Ilya Igorevich Zalutskiy",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2018 – 2026",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/f5/Perfecto_oct-2025_playerphoto.png",
+      "source": "liquipedia:counterstrike",
+      "source_id": "228999",
+      "source_url": "https://liquipedia.net/counterstrike/Perfecto",
+      "source_collected_at": "2026-11-05T22:19:03.394Z",
+      "created_at": "2026-11-05T22:43:18.995Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 259,
+    "fields": {
+      "nick": "rain",
+      "name": "Håvard Liset Nygaard",
+      "nationalities": [
+        "NO"
+      ],
+      "career_status": "active",
+      "team": 15,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2013 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/b/bb/Rain_at_Roman_Imperium_Cup_V.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "23703",
+      "source_url": "https://liquipedia.net/counterstrike/Rain",
+      "source_collected_at": "2026-11-05T22:18:47.424Z",
+      "created_at": "2026-11-05T22:43:19.009Z",
+      "updated_at": "2026-11-06T00:12:36.295Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 260,
+    "fields": {
+      "nick": "Skadoodle",
+      "name": "Tyler Latham",
+      "nationalities": [
+        "US"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2012 – 2025",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/b/b6/Skadoodle_at_BLAST_Austin_Major_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "23811",
+      "source_url": "https://liquipedia.net/counterstrike/Skadoodle",
+      "source_collected_at": "2026-11-05T22:18:47.445Z",
+      "created_at": "2026-11-05T22:43:19.023Z",
+      "updated_at": "2026-11-13T12:52:04.115Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 261,
+    "fields": {
+      "nick": "broky",
+      "name": "Helvijs Saukants",
+      "nationalities": [
+        "LV"
+      ],
+      "career_status": "active",
+      "team": 24,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/c/cb/Broky_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "242298",
+      "source_url": "https://liquipedia.net/counterstrike/Broky",
+      "source_collected_at": "2026-11-05T22:19:03.407Z",
+      "created_at": "2026-11-05T22:43:19.032Z",
+      "updated_at": "2026-11-06T00:12:36.303Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 262,
+    "fields": {
+      "nick": "NAF",
+      "name": "Keith Jordan Markovic",
+      "nationalities": [
+        "CA"
+      ],
+      "career_status": "active",
+      "team": 5,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2013 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/62/NAF_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "2560",
+      "source_url": "https://liquipedia.net/counterstrike/NAF",
+      "source_collected_at": "2026-11-05T22:18:31.964Z",
+      "created_at": "2026-11-05T22:43:19.039Z",
+      "updated_at": "2026-11-06T00:12:36.306Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 263,
+    "fields": {
+      "nick": "NEO",
+      "name": "Filip Borys Kubski",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2000 – 2023",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/b/be/NEO_at_BLAST_Bounty_Summer_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "2565",
+      "source_url": "https://liquipedia.net/counterstrike/NEO",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:19.047Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 264,
+    "fields": {
+      "nick": "TeSeS",
+      "name": "René Stensig Madsen",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 19,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/f/fe/TeSeS_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "257106",
+      "source_url": "https://liquipedia.net/counterstrike/TeSeS",
+      "source_collected_at": "2026-11-05T22:19:03.419Z",
+      "created_at": "2026-11-05T22:43:19.057Z",
+      "updated_at": "2026-11-06T00:12:36.313Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 265,
+    "fields": {
+      "nick": "jks",
+      "name": "Justin Kyle Savage",
+      "nationalities": [
+        "AU"
+      ],
+      "career_status": "active",
+      "team": 2,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2010 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/e9/Jks_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "26477",
+      "source_url": "https://liquipedia.net/counterstrike/Jks",
+      "source_collected_at": "2026-11-05T22:18:47.452Z",
+      "created_at": "2026-11-05T22:43:19.065Z",
+      "updated_at": "2026-11-06T00:12:36.316Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 266,
+    "fields": {
+      "nick": "nafany",
+      "name": "Vladislav Gorshkov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 12,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/ad/Nafany_at_ESL_Pro_League_S24.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "271672",
+      "source_url": "https://liquipedia.net/counterstrike/Nafany",
+      "source_collected_at": "2026-11-05T22:19:03.444Z",
+      "created_at": "2026-11-05T22:43:19.071Z",
+      "updated_at": "2026-11-06T00:12:36.319Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 267,
+    "fields": {
+      "nick": "sh1ro",
+      "name": "Dmitriy Eduardovich Sokolov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 25,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/26/Sh1ro_at_IEM_Rio_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "271678",
+      "source_url": "https://liquipedia.net/counterstrike/Sh1ro",
+      "source_collected_at": "2026-11-05T22:19:03.453Z",
+      "created_at": "2026-11-05T22:43:19.076Z",
+      "updated_at": "2026-11-06T00:12:36.323Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 268,
+    "fields": {
+      "nick": "HooXi",
+      "name": "Rasmus Pallisgaard Nielsen",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 26,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/4/4a/HooXi_at_IEM_Krakow_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "274599",
+      "source_url": "https://liquipedia.net/counterstrike/HooXi",
+      "source_collected_at": "2026-11-05T22:19:03.468Z",
+      "created_at": "2026-11-05T22:43:19.079Z",
+      "updated_at": "2026-11-06T00:12:36.326Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 269,
+    "fields": {
+      "nick": "zorte",
+      "name": "Aleksandr Zagodyrenko",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 6,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/4/40/Zorte_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "284219",
+      "source_url": "https://liquipedia.net/counterstrike/Zorte",
+      "source_collected_at": "2026-11-05T22:19:03.482Z",
+      "created_at": "2026-11-05T22:43:19.087Z",
+      "updated_at": "2026-11-06T00:12:36.330Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 270,
+    "fields": {
+      "nick": "TACO",
+      "name": "Epitácio Pessoa de Melo Filho",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2011 – 2025",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/6/62/TACO_at_SL_Budapest_Major_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "28447",
+      "source_url": "https://liquipedia.net/counterstrike/TACO",
+      "source_collected_at": "2026-11-05T22:18:47.464Z",
+      "created_at": "2026-11-05T22:43:19.094Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 271,
+    "fields": {
+      "nick": "torzsi",
+      "name": "Ádám Torzsás",
+      "nationalities": [
+        "HU"
+      ],
+      "career_status": "active",
+      "team": 27,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/f/f1/Torzsi_at_IEM_Rio_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "287514",
+      "source_url": "https://liquipedia.net/counterstrike/Torzsi",
+      "source_collected_at": "2026-11-05T22:19:03.486Z",
+      "created_at": "2026-11-05T22:43:19.100Z",
+      "updated_at": "2026-11-06T00:12:36.337Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 272,
+    "fields": {
+      "nick": "magixx",
+      "name": "Boris Vorobyev",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 25,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/e/e3/Magixx_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "290003",
+      "source_url": "https://liquipedia.net/counterstrike/Magixx",
+      "source_collected_at": "2026-11-05T22:19:03.498Z",
+      "created_at": "2026-11-05T22:43:19.104Z",
+      "updated_at": "2026-11-05T22:43:19.104Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 273,
+    "fields": {
+      "nick": "dumau",
+      "name": "Eduardo Araujo Wolkmer da Silva",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 9,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/61/Dumau_at_IEM_Krakow_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "294470",
+      "source_url": "https://liquipedia.net/counterstrike/Dumau",
+      "source_collected_at": "2026-11-05T22:19:03.511Z",
+      "created_at": "2026-11-05T22:43:19.108Z",
+      "updated_at": "2026-11-06T00:12:36.340Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 274,
+    "fields": {
+      "nick": "flameZ",
+      "name": "Shahar Shushan",
+      "nationalities": [
+        "IL"
+      ],
+      "career_status": "active",
+      "team": 1,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/29/FlameZ_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "298002",
+      "source_url": "https://liquipedia.net/counterstrike/FlameZ",
+      "source_collected_at": "2026-11-05T22:19:03.524Z",
+      "created_at": "2026-11-05T22:43:19.112Z",
+      "updated_at": "2026-11-06T00:12:36.343Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 275,
+    "fields": {
+      "nick": "phzy",
+      "name": "Nils Love Smidebrant",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 26,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/50/Phzy_at_IEM_Krak%C3%B3w_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "298184",
+      "source_url": "https://liquipedia.net/counterstrike/Phzy",
+      "source_collected_at": "2026-11-05T22:19:03.532Z",
+      "created_at": "2026-11-05T22:43:19.117Z",
+      "updated_at": "2026-11-06T00:12:36.346Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 276,
+    "fields": {
+      "nick": "westmelon",
+      "name": "Niu Zhe",
+      "nationalities": [
+        "CN"
+      ],
+      "career_status": "active",
+      "team": 28,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/2/21/Westmelon_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "298739",
+      "source_url": "https://liquipedia.net/counterstrike/Westmelon",
+      "source_collected_at": "2026-11-05T22:19:03.540Z",
+      "created_at": "2026-11-05T22:43:19.121Z",
+      "updated_at": "2026-11-06T00:12:36.349Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 277,
+    "fields": {
+      "nick": "z4kr",
+      "name": "Zhang Sike",
+      "nationalities": [
+        "CN"
+      ],
+      "career_status": "active",
+      "team": 28,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/ce/Z4kr_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "298740",
+      "source_url": "https://liquipedia.net/counterstrike/Z4kr",
+      "source_collected_at": "2026-11-05T22:19:03.559Z",
+      "created_at": "2026-11-05T22:43:19.125Z",
+      "updated_at": "2026-11-06T00:12:36.353Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 278,
+    "fields": {
+      "nick": "nin9",
+      "name": "Yesuntumur Gantulga",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 29,
+      "roles": [
+        "awp",
+        "igl"
+      ],
+      "years_active": "2017 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/8/84/Nin9_at_PGL_Astana_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "300844",
+      "source_url": "https://liquipedia.net/counterstrike/Nin9",
+      "source_collected_at": "2026-11-05T22:19:07.821Z",
+      "created_at": "2026-11-05T22:43:19.129Z",
+      "updated_at": "2026-11-06T00:12:36.356Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 279,
+    "fields": {
+      "nick": "latto",
+      "name": "Bruno Rebelatto",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 9,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/b6/Latto_at_IEM_Atlanta_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "301557",
+      "source_url": "https://liquipedia.net/counterstrike/Latto",
+      "source_collected_at": "2026-11-05T22:19:07.828Z",
+      "created_at": "2026-11-05T22:43:19.133Z",
+      "updated_at": "2026-11-06T00:12:36.360Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 280,
+    "fields": {
+      "nick": "try",
+      "name": "Santino Rigal Bruno",
+      "nationalities": [
+        "AR"
+      ],
+      "career_status": "active",
+      "team": 9,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/c8/Try_at_BLAST_Open_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "302232",
+      "source_url": "https://liquipedia.net/counterstrike/Try",
+      "source_collected_at": "2026-11-05T22:19:07.839Z",
+      "created_at": "2026-11-05T22:43:19.136Z",
+      "updated_at": "2026-11-06T00:12:36.364Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 281,
+    "fields": {
+      "nick": "mezii",
+      "name": "William Merriman",
+      "nationalities": [
+        "GB"
+      ],
+      "career_status": "active",
+      "team": 1,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2016 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/c/ca/Mezii_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "304114",
+      "source_url": "https://liquipedia.net/counterstrike/Mezii",
+      "source_collected_at": "2026-11-05T22:19:07.847Z",
+      "created_at": "2026-11-05T22:43:19.139Z",
+      "updated_at": "2026-11-06T00:12:36.367Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 282,
+    "fields": {
+      "nick": "iM",
+      "name": "Mihai Ivan",
+      "nationalities": [
+        "RO"
+      ],
+      "career_status": "active",
+      "team": 30,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/8/8b/IM_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "305033",
+      "source_url": "https://liquipedia.net/counterstrike/IM",
+      "source_collected_at": "2026-11-05T22:19:07.859Z",
+      "created_at": "2026-11-05T22:43:19.143Z",
+      "updated_at": "2026-11-06T00:12:36.371Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 283,
+    "fields": {
+      "nick": "LNZ",
+      "name": "Linus Oscar Holtäng",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 31,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/e2/LNZ_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "307072",
+      "source_url": "https://liquipedia.net/counterstrike/LNZ",
+      "source_collected_at": "2026-11-05T22:19:07.873Z",
+      "created_at": "2026-11-05T22:43:19.148Z",
+      "updated_at": "2026-11-05T22:43:19.148Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 284,
+    "fields": {
+      "nick": "xfl0ud",
+      "name": "Yasin Koç",
+      "nationalities": [
+        "TR"
+      ],
+      "career_status": "active",
+      "team": 32,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/7/79/Xfl0ud_at_Esports_World_Cup_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "308090",
+      "source_url": "https://liquipedia.net/counterstrike/Xfl0ud",
+      "source_collected_at": "2026-11-05T22:19:07.882Z",
+      "created_at": "2026-11-05T22:43:19.151Z",
+      "updated_at": "2026-11-06T00:12:36.375Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 285,
+    "fields": {
+      "nick": "Vexite",
+      "name": "Declan Portelli",
+      "nationalities": [
+        "AU"
+      ],
+      "career_status": "active",
+      "team": 2,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/ba/Vexite_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "308730",
+      "source_url": "https://liquipedia.net/counterstrike/Vexite",
+      "source_collected_at": "2026-11-05T22:19:07.890Z",
+      "created_at": "2026-11-05T22:43:19.155Z",
+      "updated_at": "2026-11-06T00:12:36.378Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 286,
+    "fields": {
+      "nick": "Krimbo",
+      "name": "Karim Moussa",
+      "nationalities": [
+        "DE"
+      ],
+      "career_status": "active",
+      "team": 3,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/7/7a/Krimbo_at_PGL_Cluj-Napoca_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "309494",
+      "source_url": "https://liquipedia.net/counterstrike/Krimbo",
+      "source_collected_at": "2026-11-05T22:19:07.894Z",
+      "created_at": "2026-11-05T22:43:19.159Z",
+      "updated_at": "2026-11-06T00:12:36.382Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 287,
+    "fields": {
+      "nick": "b1t",
+      "name": "Valerii Yevheniiovych Vakhovskyi",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 30,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/2e/B1t_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "309887",
+      "source_url": "https://liquipedia.net/counterstrike/B1t",
+      "source_collected_at": "2026-11-05T22:19:07.900Z",
+      "created_at": "2026-11-05T22:43:19.163Z",
+      "updated_at": "2026-11-06T00:12:36.385Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 288,
+    "fields": {
+      "nick": "nettik",
+      "name": "Corey Browne",
+      "nationalities": [
+        "NZ"
+      ],
+      "career_status": "active",
+      "team": 2,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/bd/Nettik_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "311656",
+      "source_url": "https://liquipedia.net/counterstrike/Nettik",
+      "source_collected_at": "2026-11-05T22:19:07.905Z",
+      "created_at": "2026-11-05T22:43:19.166Z",
+      "updated_at": "2026-11-06T00:12:36.389Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 289,
+    "fields": {
+      "nick": "Spinx",
+      "name": "Lotan Giladi",
+      "nationalities": [
+        "IL"
+      ],
+      "career_status": "active",
+      "team": 27,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/e/e3/Spinx_at_IEM_Rio_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "312049",
+      "source_url": "https://liquipedia.net/counterstrike/Spinx",
+      "source_collected_at": "2026-11-05T22:19:07.909Z",
+      "created_at": "2026-11-05T22:43:19.170Z",
+      "updated_at": "2026-11-06T00:12:36.394Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 290,
+    "fields": {
+      "nick": "jabbi",
+      "name": "Jakob Nygaard Sørensen",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 26,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/8/8f/Jabbi_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "314038",
+      "source_url": "https://liquipedia.net/counterstrike/Jabbi",
+      "source_collected_at": "2026-11-05T22:19:07.917Z",
+      "created_at": "2026-11-05T22:43:19.173Z",
+      "updated_at": "2026-11-06T00:12:36.399Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 291,
+    "fields": {
+      "nick": "sk0R",
+      "name": "Tengis Batjargal",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 33,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/ee/Sk0R_at_PGL_Astana_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "314750",
+      "source_url": "https://liquipedia.net/counterstrike/Sk0R",
+      "source_collected_at": "2026-11-05T22:19:07.922Z",
+      "created_at": "2026-11-05T22:43:19.177Z",
+      "updated_at": "2026-11-06T00:12:36.404Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 292,
+    "fields": {
+      "nick": "cool4st",
+      "name": "Sodbileg Batbaatar",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 33,
+      "roles": [
+        "awp",
+        "igl"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/2/23/Cool4st_at_BLAST_Austin_Major_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "314768",
+      "source_url": "https://liquipedia.net/counterstrike/Cool4st",
+      "source_collected_at": "2026-11-05T22:19:07.926Z",
+      "created_at": "2026-11-05T22:43:19.181Z",
+      "updated_at": "2026-11-06T00:12:36.408Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 293,
+    "fields": {
+      "nick": "m0NESY",
+      "name": "Ilya Osipov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 19,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/8/81/M0NESY_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "315862",
+      "source_url": "https://liquipedia.net/counterstrike/M0NESY",
+      "source_collected_at": "2026-11-05T22:19:07.931Z",
+      "created_at": "2026-11-05T22:43:19.184Z",
+      "updated_at": "2026-11-06T00:12:36.411Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 294,
+    "fields": {
+      "nick": "siuhy",
+      "name": "Kamil Tomasz Szkaradek",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "active",
+      "team": 26,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/9/93/Siuhy_at_Stake_Ranked_Episode_5.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "316971",
+      "source_url": "https://liquipedia.net/counterstrike/Siuhy",
+      "source_collected_at": "2026-11-05T22:19:07.949Z",
+      "created_at": "2026-11-05T22:43:19.187Z",
+      "updated_at": "2026-11-06T00:12:36.415Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 295,
+    "fields": {
+      "nick": "Jimpphat",
+      "name": "Jimi Joonas Salo",
+      "nationalities": [
+        "FI"
+      ],
+      "career_status": "active",
+      "team": 17,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/7/7d/Jimpphat_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "319891",
+      "source_url": "https://liquipedia.net/counterstrike/Jimpphat",
+      "source_collected_at": "2026-11-05T22:19:07.953Z",
+      "created_at": "2026-11-05T22:43:19.191Z",
+      "updated_at": "2026-11-06T00:12:36.420Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 296,
+    "fields": {
+      "nick": "w0nderful",
+      "name": "Ihor Zhdanov",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 30,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/9/9e/W0nderful_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "320209",
+      "source_url": "https://liquipedia.net/counterstrike/W0nderful",
+      "source_collected_at": "2026-11-05T22:19:07.960Z",
+      "created_at": "2026-11-05T22:43:19.194Z",
+      "updated_at": "2026-11-06T00:12:36.424Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 297,
+    "fields": {
+      "nick": "deko",
+      "name": "Denis Zhukov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2017 – 2026",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/3/32/Deko_at_Skyesports_Grand_Slam_2024.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "321220",
+      "source_url": "https://liquipedia.net/counterstrike/Deko",
+      "source_collected_at": "2026-11-05T22:19:07.965Z",
+      "created_at": "2026-11-05T22:43:19.198Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 298,
+    "fields": {
+      "nick": "fame",
+      "name": "Petr Bolyshev",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 12,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/c/c5/Fame_at_Esports_World_Cup_2026_LCQ.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "321222",
+      "source_url": "https://liquipedia.net/counterstrike/Fame",
+      "source_collected_at": "2026-11-05T22:19:12.330Z",
+      "created_at": "2026-11-05T22:43:19.202Z",
+      "updated_at": "2026-11-06T00:12:36.432Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 299,
+    "fields": {
+      "nick": "Starry",
+      "name": "Ye Lizhi",
+      "nationalities": [
+        "CN"
+      ],
+      "career_status": "active",
+      "team": 28,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/1/10/Starry_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "321317",
+      "source_url": "https://liquipedia.net/counterstrike/Starry",
+      "source_collected_at": "2026-11-05T22:19:12.338Z",
+      "created_at": "2026-11-05T22:43:19.205Z",
+      "updated_at": "2026-11-06T00:12:36.436Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 300,
+    "fields": {
+      "nick": "nilo",
+      "name": "Linus Bergman",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 8,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/a5/Nilo_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "321656",
+      "source_url": "https://liquipedia.net/counterstrike/Nilo",
+      "source_collected_at": "2026-11-05T22:19:12.343Z",
+      "created_at": "2026-11-05T22:43:19.209Z",
+      "updated_at": "2026-11-06T00:12:36.440Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 301,
+    "fields": {
+      "nick": "SunPayus",
+      "name": "Álvaro Fernández García",
+      "nationalities": [
+        "ES"
+      ],
+      "career_status": "active",
+      "team": 32,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/c6/SunPayus_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "322072",
+      "source_url": "https://liquipedia.net/counterstrike/SunPayus",
+      "source_collected_at": "2026-11-05T22:19:12.347Z",
+      "created_at": "2026-11-05T22:43:19.213Z",
+      "updated_at": "2026-11-06T00:12:36.444Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 302,
+    "fields": {
+      "nick": "bLitz",
+      "name": "Garidmagnai Byambasuren",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 29,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/9/96/BLitz_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "322317",
+      "source_url": "https://liquipedia.net/counterstrike/BLitz",
+      "source_collected_at": "2026-11-05T22:19:12.355Z",
+      "created_at": "2026-11-05T22:43:19.216Z",
+      "updated_at": "2026-11-06T00:12:36.448Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 303,
+    "fields": {
+      "nick": "Techno4K",
+      "name": "Sodbayar Munkhbold",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 29,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/d/d9/Techno4K_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "322320",
+      "source_url": "https://liquipedia.net/counterstrike/Techno4K",
+      "source_collected_at": "2026-11-05T22:19:12.360Z",
+      "created_at": "2026-11-05T22:43:19.219Z",
+      "updated_at": "2026-11-06T00:12:36.451Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 304,
+    "fields": {
+      "nick": "jL",
+      "name": "Justinas Lekavičius",
+      "nationalities": [
+        "LT"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – 2026",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/e/e1/JL_at_BLAST_Open_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "322374",
+      "source_url": "https://liquipedia.net/counterstrike/JL",
+      "source_collected_at": "2026-11-05T22:19:12.372Z",
+      "created_at": "2026-11-05T22:43:19.223Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 305,
+    "fields": {
+      "nick": "ROUX",
+      "name": "Undrakhbayar Zolbayar",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 33,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/6e/ROUX_at_BLAST_Austin_Major_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "322888",
+      "source_url": "https://liquipedia.net/counterstrike/ROUX",
+      "source_collected_at": "2026-11-05T22:19:12.387Z",
+      "created_at": "2026-11-05T22:43:19.226Z",
+      "updated_at": "2026-11-06T00:12:36.458Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 306,
+    "fields": {
+      "nick": "lauNX",
+      "name": "Laurențiu Țârlea",
+      "nationalities": [
+        "RO"
+      ],
+      "career_status": "active",
+      "team": 32,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/ae/LauNX_at_PGL_Bucharest_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "323059",
+      "source_url": "https://liquipedia.net/counterstrike/LauNX",
+      "source_collected_at": "2026-11-05T22:19:12.391Z",
+      "created_at": "2026-11-05T22:43:19.230Z",
+      "updated_at": "2026-11-06T00:12:36.462Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 307,
+    "fields": {
+      "nick": "matys",
+      "name": "Matúš Šimko",
+      "nationalities": [
+        "SK"
+      ],
+      "career_status": "active",
+      "team": 22,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/d/d0/Matys_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "324791",
+      "source_url": "https://liquipedia.net/counterstrike/Matys",
+      "source_collected_at": "2026-11-05T22:19:12.397Z",
+      "created_at": "2026-11-05T22:43:19.233Z",
+      "updated_at": "2026-11-06T00:12:36.466Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 308,
+    "fields": {
+      "nick": "xertioN",
+      "name": "Dorian Berman",
+      "nationalities": [
+        "IL"
+      ],
+      "career_status": "active",
+      "team": 27,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/b4/XertioN_at_IEM_Krakow_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "324954",
+      "source_url": "https://liquipedia.net/counterstrike/XertioN",
+      "source_collected_at": "2026-11-05T22:19:12.407Z",
+      "created_at": "2026-11-05T22:43:19.237Z",
+      "updated_at": "2026-11-06T00:12:36.470Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 309,
+    "fields": {
+      "nick": "HeavyGod",
+      "name": "Nikita Martynenko",
+      "nationalities": [
+        "IL",
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 22,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/e1/HeavyGod_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "325939",
+      "source_url": "https://liquipedia.net/counterstrike/HeavyGod",
+      "source_collected_at": "2026-11-05T22:19:12.412Z",
+      "created_at": "2026-11-05T22:43:19.240Z",
+      "updated_at": "2026-11-06T00:12:36.474Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 310,
+    "fields": {
+      "nick": "kyxsan",
+      "name": "Damjan Stoilkovski",
+      "nationalities": [
+        "MK"
+      ],
+      "career_status": "active",
+      "team": 17,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/58/Kyxsan_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "326495",
+      "source_url": "https://liquipedia.net/counterstrike/Kyxsan",
+      "source_collected_at": "2026-11-05T22:19:12.420Z",
+      "created_at": "2026-11-05T22:43:19.243Z",
+      "updated_at": "2026-11-06T00:12:36.477Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 311,
+    "fields": {
+      "nick": "r1nkle",
+      "name": "Artem Moroz",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 22,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/2/23/R1nkle_at_BLAST_Open_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "327185",
+      "source_url": "https://liquipedia.net/counterstrike/R1nkle",
+      "source_collected_at": "2026-11-05T22:19:12.425Z",
+      "created_at": "2026-11-05T22:43:19.246Z",
+      "updated_at": "2026-11-06T00:12:36.481Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 312,
+    "fields": {
+      "nick": "asap",
+      "name": "Tyson Paterson",
+      "nationalities": [
+        "AU"
+      ],
+      "career_status": "active",
+      "team": 16,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/c1/Asap_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "329667",
+      "source_url": "https://liquipedia.net/counterstrike/Asap",
+      "source_collected_at": "2026-11-05T22:19:12.430Z",
+      "created_at": "2026-11-05T22:43:19.249Z",
+      "updated_at": "2026-11-06T00:12:36.484Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 313,
+    "fields": {
+      "nick": "KaiR0N-",
+      "name": "Aleksandr Anashkin",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 34,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/f/f8/KaiR0N-_at_Stake_Ranked_Episode_4.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "329843",
+      "source_url": "https://liquipedia.net/counterstrike/KaiR0N-",
+      "source_collected_at": "2026-11-05T22:19:12.433Z",
+      "created_at": "2026-11-05T22:43:19.252Z",
+      "updated_at": "2026-11-06T00:12:36.489Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 314,
+    "fields": {
+      "nick": "Staehr",
+      "name": "Victor Staehr Hansen",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 26,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/3/36/Staehr_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "329862",
+      "source_url": "https://liquipedia.net/counterstrike/Staehr",
+      "source_collected_at": "2026-11-05T22:19:12.438Z",
+      "created_at": "2026-11-05T22:43:19.256Z",
+      "updated_at": "2026-11-06T00:12:36.492Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 315,
+    "fields": {
+      "nick": "luchov",
+      "name": "Luciano Valentin Herrera",
+      "nationalities": [
+        "AR"
+      ],
+      "career_status": "active",
+      "team": 11,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/f/f7/Luchov_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "331233",
+      "source_url": "https://liquipedia.net/counterstrike/Luchov",
+      "source_collected_at": "2026-11-05T22:19:12.441Z",
+      "created_at": "2026-11-05T22:43:19.260Z",
+      "updated_at": "2026-11-06T00:12:36.495Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 316,
+    "fields": {
+      "nick": "s1ren",
+      "name": "Pavel Ogloblin",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 6,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2018 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/0/0f/S1ren_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "331409",
+      "source_url": "https://liquipedia.net/counterstrike/S1ren",
+      "source_collected_at": "2026-11-05T22:19:12.445Z",
+      "created_at": "2026-11-05T22:43:19.265Z",
+      "updated_at": "2026-11-06T00:12:36.498Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 317,
+    "fields": {
+      "nick": "PR",
+      "name": "Oldřich Nový",
+      "nationalities": [
+        "CZ"
+      ],
+      "career_status": "active",
+      "team": 27,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2022 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/3/34/PR_at_BLAST_Bounty_Summer_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "333497",
+      "source_url": "https://liquipedia.net/counterstrike/PR",
+      "source_collected_at": "2026-11-05T22:19:12.449Z",
+      "created_at": "2026-11-05T22:43:19.270Z",
+      "updated_at": "2026-11-06T00:12:36.502Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 318,
+    "fields": {
+      "nick": "n1ssim",
+      "name": "Vinicius Pereira",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 9,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/0/01/N1ssim_at_IEM_Rio_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "334590",
+      "source_url": "https://liquipedia.net/counterstrike/N1ssim",
+      "source_collected_at": "2026-11-05T22:19:16.781Z",
+      "created_at": "2026-11-05T22:43:19.274Z",
+      "updated_at": "2026-11-06T00:12:36.505Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 319,
+    "fields": {
+      "nick": "adamb",
+      "name": "Adam Ångström",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 3,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/6b/Adamb_at_Roman_Imperium_Cup_VI.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "334595",
+      "source_url": "https://liquipedia.net/counterstrike/Adamb",
+      "source_collected_at": "2026-11-05T22:19:16.788Z",
+      "created_at": "2026-11-05T22:43:19.282Z",
+      "updated_at": "2026-11-06T00:12:36.509Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 320,
+    "fields": {
+      "nick": "susp",
+      "name": "Tim Sebastian Ångström",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "active",
+      "team": 8,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/e5/Susp_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "334597",
+      "source_url": "https://liquipedia.net/counterstrike/Susp",
+      "source_collected_at": "2026-11-05T22:19:16.791Z",
+      "created_at": "2026-11-05T22:43:19.287Z",
+      "updated_at": "2026-11-06T00:12:36.512Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 321,
+    "fields": {
+      "nick": "nqz",
+      "name": "Lucas Soares Assumpção e Silva",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 31,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/f/fb/Nqz_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "334767",
+      "source_url": "https://liquipedia.net/counterstrike/Nqz",
+      "source_collected_at": "2026-11-05T22:19:16.797Z",
+      "created_at": "2026-11-05T22:43:19.292Z",
+      "updated_at": "2026-11-06T00:12:36.515Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 322,
+    "fields": {
+      "nick": "Senzu",
+      "name": "Azbayar Munkhbold",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 16,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/8/8f/Senzu_at_IEM_Atlanta_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "335377",
+      "source_url": "https://liquipedia.net/counterstrike/Senzu",
+      "source_collected_at": "2026-11-05T22:19:16.805Z",
+      "created_at": "2026-11-05T22:43:19.297Z",
+      "updated_at": "2026-11-06T00:12:36.519Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 323,
+    "fields": {
+      "nick": "zont1x",
+      "name": "Myroslav Plakhotia",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 25,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/24/Zont1x_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "335923",
+      "source_url": "https://liquipedia.net/counterstrike/Zont1x",
+      "source_collected_at": "2026-11-05T22:19:16.812Z",
+      "created_at": "2026-11-05T22:43:19.301Z",
+      "updated_at": "2026-11-06T00:12:36.523Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 324,
+    "fields": {
+      "nick": "Martinez",
+      "name": "Antonio Martínez Sánchez",
+      "nationalities": [
+        "ES"
+      ],
+      "career_status": "active",
+      "team": 8,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/a8/Martinez_at_Stake_Ranked_Episode_3.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "336288",
+      "source_url": "https://liquipedia.net/counterstrike/Martinez",
+      "source_collected_at": "2026-11-05T22:19:16.816Z",
+      "created_at": "2026-11-05T22:43:19.305Z",
+      "updated_at": "2026-11-06T00:12:36.526Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 325,
+    "fields": {
+      "nick": "venomzera",
+      "name": "Carlos Eduardo Dias Junior",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 31,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/c0/Venomzera_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "338158",
+      "source_url": "https://liquipedia.net/counterstrike/Venomzera",
+      "source_collected_at": "2026-11-05T22:19:16.821Z",
+      "created_at": "2026-11-05T22:43:19.310Z",
+      "updated_at": "2026-11-06T00:12:36.530Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 326,
+    "fields": {
+      "nick": "BELCHONOKK",
+      "name": "Andrey Yasinskiy",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 12,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/e/ed/BELCHONOKK_at_ESL_Pro_League_S24.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "338636",
+      "source_url": "https://liquipedia.net/counterstrike/BELCHONOKK",
+      "source_collected_at": "2026-11-05T22:19:16.824Z",
+      "created_at": "2026-11-05T22:43:19.315Z",
+      "updated_at": "2026-11-06T00:12:36.534Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 327,
+    "fields": {
+      "nick": "ryu",
+      "name": "Gytis Glušauskas",
+      "nationalities": [
+        "LT"
+      ],
+      "career_status": "active",
+      "team": 26,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/ab/Ryu_at_IEM_Krak%C3%B3w_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "338668",
+      "source_url": "https://liquipedia.net/counterstrike/Ryu_%28Lithuanian_player%29",
+      "source_collected_at": "2026-11-05T22:19:16.829Z",
+      "created_at": "2026-11-05T22:43:19.321Z",
+      "updated_at": "2026-11-06T00:12:36.539Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 328,
+    "fields": {
+      "nick": "fury5k",
+      "name": "Davaasuren Ganbaatar",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 33,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://img-cdn.hltv.org/playerbodyshot/4cEugocrse4R1IoCO7jt_6.png?ixlib=java-2.1.0&s=96d34c119451d796ec1fd58b5d854efd&w=400",
+      "source": "liquipedia:counterstrike",
+      "source_id": "338894",
+      "source_url": "https://liquipedia.net/counterstrike/Fury5k",
+      "source_collected_at": "2026-11-05T22:19:16.833Z",
+      "created_at": "2026-11-05T22:43:19.326Z",
+      "updated_at": "2026-11-13T12:52:04.106Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 329,
+    "fields": {
+      "nick": "tN1R",
+      "name": "Andrey Tatarinovich",
+      "nationalities": [
+        "BY"
+      ],
+      "career_status": "active",
+      "team": 25,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/c8/TN1R_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "339066",
+      "source_url": "https://liquipedia.net/counterstrike/TN1R",
+      "source_collected_at": "2026-11-05T22:19:16.836Z",
+      "created_at": "2026-11-05T22:43:19.332Z",
+      "updated_at": "2026-11-06T00:12:36.546Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 330,
+    "fields": {
+      "nick": "d1Ledez",
+      "name": "Daniil Kustov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 6,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/1/12/D1Ledez_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "339180",
+      "source_url": "https://liquipedia.net/counterstrike/D1Ledez",
+      "source_collected_at": "2026-11-05T22:19:16.843Z",
+      "created_at": "2026-11-05T22:43:19.337Z",
+      "updated_at": "2026-11-06T00:12:36.549Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 331,
+    "fields": {
+      "nick": "HUASOPEEK",
+      "name": "Matías Ibañez Hernandez",
+      "nationalities": [
+        "CL"
+      ],
+      "career_status": "active",
+      "team": 11,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/1/1e/HUASOPEEK_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "339679",
+      "source_url": "https://liquipedia.net/counterstrike/HUASOPEEK",
+      "source_collected_at": "2026-11-05T22:19:16.847Z",
+      "created_at": "2026-11-05T22:43:19.343Z",
+      "updated_at": "2026-11-06T00:12:36.554Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 332,
+    "fields": {
+      "nick": "dem0n",
+      "name": "Dmytro Myroshnychenko",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 32,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/3/3a/Dem0n_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "339995",
+      "source_url": "https://liquipedia.net/counterstrike/Dem0n",
+      "source_collected_at": "2026-11-05T22:19:16.852Z",
+      "created_at": "2026-11-05T22:43:19.347Z",
+      "updated_at": "2026-11-06T00:12:36.558Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 333,
+    "fields": {
+      "nick": "ArtFr0st",
+      "name": "Artem Kharitonov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 12,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/8/8d/ArtFr0st_at_Esports_World_Cup_2026_LCQ.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340001",
+      "source_url": "https://liquipedia.net/counterstrike/ArtFr0st",
+      "source_collected_at": "2026-11-05T22:19:16.857Z",
+      "created_at": "2026-11-05T22:43:19.353Z",
+      "updated_at": "2026-11-06T00:12:36.562Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 334,
+    "fields": {
+      "nick": "donk",
+      "name": "Danil Kryshkovets",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 25,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/a/a5/Donk_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340003",
+      "source_url": "https://liquipedia.net/counterstrike/Donk",
+      "source_collected_at": "2026-11-05T22:19:16.861Z",
+      "created_at": "2026-11-05T22:43:19.360Z",
+      "updated_at": "2026-11-06T00:12:36.567Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 335,
+    "fields": {
+      "nick": "Magnojez",
+      "name": "Kirill Rodnov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 6,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/a9/Magnojez_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340006",
+      "source_url": "https://liquipedia.net/counterstrike/Magnojez",
+      "source_collected_at": "2026-11-05T22:19:16.887Z",
+      "created_at": "2026-11-05T22:43:19.367Z",
+      "updated_at": "2026-11-06T00:12:36.572Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 336,
+    "fields": {
+      "nick": "Chr1zN",
+      "name": "Christoffer Jung Storgaard",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 8,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/a2/Chr1zN_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340217",
+      "source_url": "https://liquipedia.net/counterstrike/Chr1zN",
+      "source_collected_at": "2026-11-05T22:19:16.891Z",
+      "created_at": "2026-11-05T22:43:19.373Z",
+      "updated_at": "2026-11-06T00:12:36.577Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 337,
+    "fields": {
+      "nick": "Krabeni",
+      "name": "Aulon Fazlija",
+      "nationalities": [
+        "XK"
+      ],
+      "career_status": "active",
+      "team": 32,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/b6/Krabeni_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340294",
+      "source_url": "https://liquipedia.net/counterstrike/Krabeni",
+      "source_collected_at": "2026-11-05T22:19:16.897Z",
+      "created_at": "2026-11-05T22:43:19.379Z",
+      "updated_at": "2026-11-05T22:43:19.379Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 338,
+    "fields": {
+      "nick": "insani",
+      "name": "Felipe Yuji Tasaka Kuratani",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 31,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2019 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/58/Insani_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340321",
+      "source_url": "https://liquipedia.net/counterstrike/Insani",
+      "source_collected_at": "2026-11-05T22:19:21.441Z",
+      "created_at": "2026-11-05T22:43:19.384Z",
+      "updated_at": "2026-11-06T00:12:36.581Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 339,
+    "fields": {
+      "nick": "Neityu",
+      "name": "Ryan Aubry",
+      "nationalities": [
+        "FR"
+      ],
+      "career_status": "active",
+      "team": 24,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/53/Neityu_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340378",
+      "source_url": "https://liquipedia.net/counterstrike/Neityu",
+      "source_collected_at": "2026-11-05T22:19:21.450Z",
+      "created_at": "2026-11-05T22:43:19.388Z",
+      "updated_at": "2026-11-06T00:12:36.585Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 340,
+    "fields": {
+      "nick": "n0te",
+      "name": "Roman Hamze",
+      "nationalities": [
+        "BE"
+      ],
+      "career_status": "active",
+      "team": 3,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/4/4d/N0te_at_Stake_Ranked_Episode_3.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340410",
+      "source_url": "https://liquipedia.net/counterstrike/N0te",
+      "source_collected_at": "2026-11-05T22:19:21.455Z",
+      "created_at": "2026-11-05T22:43:19.392Z",
+      "updated_at": "2026-11-06T00:12:36.590Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 341,
+    "fields": {
+      "nick": "Wicadia",
+      "name": "Ali Haydar Yalçın",
+      "nationalities": [
+        "TR"
+      ],
+      "career_status": "active",
+      "team": 17,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/cf/Wicadia_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "340578",
+      "source_url": "https://liquipedia.net/counterstrike/Wicadia",
+      "source_collected_at": "2026-11-05T22:19:21.458Z",
+      "created_at": "2026-11-05T22:43:19.396Z",
+      "updated_at": "2026-11-06T00:12:36.594Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 342,
+    "fields": {
+      "nick": "JBOEN",
+      "name": "Jason Boe Nielsen",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 24,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/2/2c/JBOEN_at_BLAST_Bounty_Summer_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "342014",
+      "source_url": "https://liquipedia.net/counterstrike/JBOEN",
+      "source_collected_at": "2026-11-05T22:19:21.465Z",
+      "created_at": "2026-11-05T22:43:19.401Z",
+      "updated_at": "2026-11-06T00:12:36.599Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 343,
+    "fields": {
+      "nick": "xiELO",
+      "name": "Vladislav Lysov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 7,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/f/f2/XiELO_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "342729",
+      "source_url": "https://liquipedia.net/counterstrike/XiELO",
+      "source_collected_at": "2026-11-05T22:19:21.468Z",
+      "created_at": "2026-11-05T22:43:19.406Z",
+      "updated_at": "2026-11-06T00:12:36.604Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 344,
+    "fields": {
+      "nick": "tomaszin",
+      "name": "Martín Tomás Corna",
+      "nationalities": [
+        "AR"
+      ],
+      "career_status": "active",
+      "team": 31,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/7/7c/Tomaszin_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "344110",
+      "source_url": "https://liquipedia.net/counterstrike/Tomaszin",
+      "source_collected_at": "2026-11-05T22:19:21.471Z",
+      "created_at": "2026-11-05T22:43:19.412Z",
+      "updated_at": "2026-11-06T00:12:36.608Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 345,
+    "fields": {
+      "nick": "khaN",
+      "name": "Beksūltan Ospan",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": 34,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/f/f7/KhaN_at_Stake_Ranked_Episode_4.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "345095",
+      "source_url": "https://liquipedia.net/counterstrike/KhaN",
+      "source_collected_at": "2026-11-05T22:19:21.474Z",
+      "created_at": "2026-11-05T22:43:19.417Z",
+      "updated_at": "2026-11-06T00:12:36.611Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 346,
+    "fields": {
+      "nick": "910",
+      "name": "Usukhbayar Banzragch",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 29,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2022 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/7/7d/910_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "345415",
+      "source_url": "https://liquipedia.net/counterstrike/910",
+      "source_collected_at": "2026-11-05T22:19:21.478Z",
+      "created_at": "2026-11-05T22:43:19.422Z",
+      "updated_at": "2026-11-06T00:12:36.615Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 347,
+    "fields": {
+      "nick": "mzinho",
+      "name": "Ayush Batbold",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 16,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/d/d9/Mzinho_at_Esports_World_Cup_2026_LCQ.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "345418",
+      "source_url": "https://liquipedia.net/counterstrike/Mzinho",
+      "source_collected_at": "2026-11-05T22:19:21.481Z",
+      "created_at": "2026-11-05T22:43:19.427Z",
+      "updated_at": "2026-11-06T00:12:36.618Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 348,
+    "fields": {
+      "nick": "makazze",
+      "name": "Drin Shaqiri",
+      "nationalities": [
+        "XK"
+      ],
+      "career_status": "active",
+      "team": 30,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2022 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/7/7b/Makazze_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "345964",
+      "source_url": "https://liquipedia.net/counterstrike/Makazze",
+      "source_collected_at": "2026-11-05T22:19:21.486Z",
+      "created_at": "2026-11-05T22:43:19.431Z",
+      "updated_at": "2026-11-06T00:12:36.622Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 349,
+    "fields": {
+      "nick": "EmiliaQAQ",
+      "name": "Tang Junjie",
+      "nationalities": [
+        "CN"
+      ],
+      "career_status": "active",
+      "team": 28,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/a9/EmiliaQAQ_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "346199",
+      "source_url": "https://liquipedia.net/counterstrike/EmiliaQAQ",
+      "source_collected_at": "2026-11-05T22:19:21.492Z",
+      "created_at": "2026-11-05T22:43:19.436Z",
+      "updated_at": "2026-11-06T00:12:36.625Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 350,
+    "fields": {
+      "nick": "Xant3r",
+      "name": "Kirill Kononov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 34,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/2/28/Xant3r_at_Stake_Ranked_Episode_4.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "347047",
+      "source_url": "https://liquipedia.net/counterstrike/Xant3r",
+      "source_collected_at": "2026-11-05T22:19:21.497Z",
+      "created_at": "2026-11-05T22:43:19.441Z",
+      "updated_at": "2026-11-06T00:12:36.630Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 351,
+    "fields": {
+      "nick": "jcobbb",
+      "name": "Jakub Pietruszewski",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "active",
+      "team": 24,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/d/d0/Jcobbb_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "348749",
+      "source_url": "https://liquipedia.net/counterstrike/Jcobbb",
+      "source_collected_at": "2026-11-05T22:19:21.501Z",
+      "created_at": "2026-11-05T22:43:19.445Z",
+      "updated_at": "2026-11-06T00:12:36.635Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 352,
+    "fields": {
+      "nick": "cmtry",
+      "name": "Mykyta Samolotov",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "active",
+      "team": 26,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2023 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/9/93/Cmtry_at_Stake_Ranked_Episode_5.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "348814",
+      "source_url": "https://liquipedia.net/counterstrike/Cmtry",
+      "source_collected_at": "2026-11-05T22:19:21.503Z",
+      "created_at": "2026-11-05T22:43:19.449Z",
+      "updated_at": "2026-11-06T00:12:36.639Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 353,
+    "fields": {
+      "nick": "dziugss",
+      "name": "Džiugas Steponavičius",
+      "nationalities": [
+        "LT"
+      ],
+      "career_status": "active",
+      "team": 32,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2023 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/9/9a/Dziugss_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "350855",
+      "source_url": "https://liquipedia.net/counterstrike/Dziugss",
+      "source_collected_at": "2026-11-05T22:19:21.509Z",
+      "created_at": "2026-11-05T22:43:19.453Z",
+      "updated_at": "2026-11-06T00:12:36.644Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 354,
+    "fields": {
+      "nick": "xKacpersky",
+      "name": "Kacper Gabara",
+      "nationalities": [
+        "PL"
+      ],
+      "career_status": "active",
+      "team": 3,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2022 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/0/06/XKacpersky_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "350967",
+      "source_url": "https://liquipedia.net/counterstrike/XKacpersky",
+      "source_collected_at": "2026-11-05T22:19:21.513Z",
+      "created_at": "2026-11-05T22:43:19.456Z",
+      "updated_at": "2026-11-06T00:12:36.649Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 356,
+    "fields": {
+      "nick": "SYPH0",
+      "name": "Daniel Ageyev",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": 34,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2023 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/8/8d/SYPH0_at_Stake_Ranked_Episode_4.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "360187",
+      "source_url": "https://liquipedia.net/counterstrike/SYPH0",
+      "source_collected_at": "2026-11-05T22:19:21.520Z",
+      "created_at": "2026-11-05T22:43:19.462Z",
+      "updated_at": "2026-11-06T00:12:36.658Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 357,
+    "fields": {
+      "nick": "robo",
+      "name": "Nikita Dushin",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 34,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2022 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/6b/Robo_at_Stake_Ranked_Episode_4.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "360217",
+      "source_url": "https://liquipedia.net/counterstrike/Robo",
+      "source_collected_at": "2026-11-05T22:19:21.523Z",
+      "created_at": "2026-11-05T22:43:19.465Z",
+      "updated_at": "2026-11-06T00:12:36.662Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 358,
+    "fields": {
+      "nick": "Jorko",
+      "name": "Georgi Mitev",
+      "nationalities": [
+        "BG",
+        "GB"
+      ],
+      "career_status": "active",
+      "team": 5,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2022 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/b8/Jorko_at_BLAST_Bounty_Summer_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "361579",
+      "source_url": "https://liquipedia.net/counterstrike/Jorko",
+      "source_collected_at": "2026-11-05T22:19:25.893Z",
+      "created_at": "2026-11-05T22:43:19.468Z",
+      "updated_at": "2026-11-06T00:12:36.666Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 359,
+    "fields": {
+      "nick": "ksloks",
+      "name": "Italo Meinberg Couto",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": 9,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2021 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/9/9d/Ksloks_at_PGL_Astana_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "361830",
+      "source_url": "https://liquipedia.net/counterstrike/Ksloks",
+      "source_collected_at": "2026-11-05T22:19:25.898Z",
+      "created_at": "2026-11-05T22:43:19.471Z",
+      "updated_at": "2026-11-06T00:12:36.670Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 360,
+    "fields": {
+      "nick": "zweih",
+      "name": "Ivan Gogin",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 7,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2023 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/9/95/Zweih_at_BLAST_Bounty_Winter_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "362741",
+      "source_url": "https://liquipedia.net/counterstrike/Zweih",
+      "source_collected_at": "2026-11-05T22:19:25.902Z",
+      "created_at": "2026-11-05T22:43:19.474Z",
+      "updated_at": "2026-11-06T00:12:36.674Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 361,
+    "fields": {
+      "nick": "molodoy",
+      "name": "Danil Golubenko",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": 10,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2020 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/4/48/Molodoy_at_IEM_Krak%C3%B3w_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "363109",
+      "source_url": "https://liquipedia.net/counterstrike/Molodoy",
+      "source_collected_at": "2026-11-05T22:19:25.907Z",
+      "created_at": "2026-11-05T22:43:19.477Z",
+      "updated_at": "2026-11-06T00:12:36.679Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 362,
+    "fields": {
+      "nick": "Alkaren",
+      "name": "Älımjan Bıtımbai",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": 8,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2023 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/a/aa/Alkaren_at_Esports_World_Cup_2025.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "363263",
+      "source_url": "https://liquipedia.net/counterstrike/Alkaren",
+      "source_collected_at": "2026-11-05T22:19:25.919Z",
+      "created_at": "2026-11-05T22:43:19.480Z",
+      "updated_at": "2026-11-06T00:12:36.683Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 363,
+    "fields": {
+      "nick": "xelex",
+      "name": "Adrian Vincze",
+      "nationalities": [
+        "HU"
+      ],
+      "career_status": "active",
+      "team": 27,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2023 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/60/Xelex_at_PGL_Astana_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "363756",
+      "source_url": "https://liquipedia.net/counterstrike/Xelex",
+      "source_collected_at": "2026-11-05T22:19:25.923Z",
+      "created_at": "2026-11-05T22:43:19.483Z",
+      "updated_at": "2026-11-06T00:12:36.688Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 364,
+    "fields": {
+      "nick": "cobrazera",
+      "name": "Anarbileg Uuganbayar",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 29,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2023 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/6/67/Cobrazera_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "365114",
+      "source_url": "https://liquipedia.net/counterstrike/Cobrazera",
+      "source_collected_at": "2026-11-05T22:19:25.927Z",
+      "created_at": "2026-11-05T22:43:19.486Z",
+      "updated_at": "2026-11-06T00:12:36.693Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 365,
+    "fields": {
+      "nick": "kyousuke",
+      "name": "Maksim Lukin",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 19,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2024 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/6/6d/Kyousuke_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "365529",
+      "source_url": "https://liquipedia.net/counterstrike/Kyousuke",
+      "source_collected_at": "2026-11-05T22:19:25.930Z",
+      "created_at": "2026-11-05T22:43:19.488Z",
+      "updated_at": "2026-11-06T00:12:36.697Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 366,
+    "fields": {
+      "nick": "C4LLM3SU3",
+      "name": "Su Qihao",
+      "nationalities": [
+        "CN"
+      ],
+      "career_status": "active",
+      "team": 28,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2022 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/9/9f/C4LLM3SU3_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "366927",
+      "source_url": "https://liquipedia.net/counterstrike/C4LLM3SU3",
+      "source_collected_at": "2026-11-05T22:19:25.937Z",
+      "created_at": "2026-11-05T22:43:19.492Z",
+      "updated_at": "2026-11-06T00:12:36.701Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 367,
+    "fields": {
+      "nick": "Zeus",
+      "name": "Danylo Ihorovych Teslenko",
+      "nationalities": [
+        "UA"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2002 – 2019",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/9/95/Zeus_at_BLAST_Pro_Series_Moscow_2019.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "3690",
+      "source_url": "https://liquipedia.net/counterstrike/Zeus_%28Ukrainian_player%29",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:19.495Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 368,
+    "fields": {
+      "nick": "slaxejezzz",
+      "name": "Vyacheslav Vinokurov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 7,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2024 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/c/cf/Slaxejezzz_at_Esports_World_Cup_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "370811",
+      "source_url": "https://liquipedia.net/counterstrike/Slaxejezzz",
+      "source_collected_at": "2026-11-05T22:19:25.943Z",
+      "created_at": "2026-11-05T22:43:19.498Z",
+      "updated_at": "2026-11-06T00:12:36.710Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 369,
+    "fields": {
+      "nick": "tikuak",
+      "name": "Zolbayar Chimedtseren",
+      "nationalities": [
+        "MN"
+      ],
+      "career_status": "active",
+      "team": 33,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2025 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/3/39/Tikuak_at_BLAST_Bounty_Summer_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "375584",
+      "source_url": "https://liquipedia.net/counterstrike/Tikuak",
+      "source_collected_at": "2026-11-05T22:19:25.958Z",
+      "created_at": "2026-11-05T22:43:19.501Z",
+      "updated_at": "2026-11-06T00:12:36.713Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 371,
+    "fields": {
+      "nick": "huNter-",
+      "name": "Nemanja Kovač",
+      "nationalities": [
+        "BA",
+        "RS"
+      ],
+      "career_status": "active",
+      "team": 22,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/52/HuNter-_at_Stake_Ranked_Episode_1.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "39409",
+      "source_url": "https://liquipedia.net/counterstrike/HuNter-",
+      "source_collected_at": "2026-11-05T22:18:47.475Z",
+      "created_at": "2026-11-05T22:43:19.505Z",
+      "updated_at": "2026-11-06T00:12:36.721Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 372,
+    "fields": {
+      "nick": "coldzera",
+      "name": "Marcelo Augusto David",
+      "nationalities": [
+        "BR"
+      ],
+      "career_status": "active",
+      "team": null,
+      "roles": [
+        "rifle",
+        "awp"
+      ],
+      "years_active": "2012 – 2026",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/1/16/Coldzera_at_IEM_Cologne_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "45441",
+      "source_url": "https://liquipedia.net/counterstrike/Coldzera",
+      "source_collected_at": "2026-11-05T22:18:47.487Z",
+      "created_at": "2026-11-05T22:43:19.509Z",
+      "updated_at": "2026-11-06T12:20:32.208Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 373,
+    "fields": {
+      "nick": "Stewie2K",
+      "name": "Jacky Yip",
+      "nationalities": [
+        "US"
+      ],
+      "career_status": "active",
+      "team": 13,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/3/3a/Stewie2K_at_IEM_Dallas_2024.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "45451",
+      "source_url": "https://liquipedia.net/counterstrike/Stewie2K",
+      "source_collected_at": "2026-11-05T22:18:47.514Z",
+      "created_at": "2026-11-05T22:43:19.511Z",
+      "updated_at": "2026-11-06T00:39:28.283Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 374,
+    "fields": {
+      "nick": "Magisk",
+      "name": "Emil Hoffmann Reif",
+      "nationalities": [
+        "DK"
+      ],
+      "career_status": "active",
+      "team": 16,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/1/16/Magisk_at_Esports_World_Cup_2026_LCQ.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "47785",
+      "source_url": "https://liquipedia.net/counterstrike/Magisk",
+      "source_collected_at": "2026-11-05T22:18:47.531Z",
+      "created_at": "2026-11-05T22:43:19.514Z",
+      "updated_at": "2026-11-06T00:12:36.732Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 375,
+    "fields": {
+      "nick": "MAJ3R",
+      "name": "Engin Küpeli",
+      "nationalities": [
+        "TR",
+        "FR"
+      ],
+      "career_status": "active",
+      "team": 17,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2006 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/b/b5/MAJ3R_at_IEM_Krakow_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "53616",
+      "source_url": "https://liquipedia.net/counterstrike/MAJ3R",
+      "source_collected_at": "2026-11-05T22:18:47.546Z",
+      "created_at": "2026-11-05T22:43:19.517Z",
+      "updated_at": "2026-11-06T00:12:36.735Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 376,
+    "fields": {
+      "nick": "Twistzz",
+      "name": "Russel David Kevin Van Dulken",
+      "nationalities": [
+        "CA"
+      ],
+      "career_status": "active",
+      "team": 24,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/25/Twistzz_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "55440",
+      "source_url": "https://liquipedia.net/counterstrike/Twistzz",
+      "source_collected_at": "2026-11-05T22:18:47.566Z",
+      "created_at": "2026-11-05T22:43:19.520Z",
+      "updated_at": "2026-11-06T00:12:36.739Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 377,
+    "fields": {
+      "nick": "electroNic",
+      "name": "Denis Railevich Sharipov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "active",
+      "team": 16,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/b/b3/ElectroNic_at_IEM_Krakow_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "58378",
+      "source_url": "https://liquipedia.net/counterstrike/ElectroNic",
+      "source_collected_at": "2026-11-05T22:18:47.605Z",
+      "created_at": "2026-11-05T22:43:19.523Z",
+      "updated_at": "2026-11-06T00:12:36.742Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 378,
+    "fields": {
+      "nick": "frozen",
+      "name": "David Čerňanský",
+      "nationalities": [
+        "SK"
+      ],
+      "career_status": "active",
+      "team": 24,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/5/56/Frozen_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "66332",
+      "source_url": "https://liquipedia.net/counterstrike/Frozen",
+      "source_collected_at": "2026-11-05T22:18:47.619Z",
+      "created_at": "2026-11-05T22:43:19.527Z",
+      "updated_at": "2026-11-06T00:12:36.745Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 379,
+    "fields": {
+      "nick": "woxic",
+      "name": "Özgür Eker",
+      "nationalities": [
+        "TR"
+      ],
+      "career_status": "active",
+      "team": 17,
+      "roles": [
+        "awp"
+      ],
+      "years_active": "2012 – Present",
+      "is_major_winner": false,
+      "photo_url": "https://liquipedia.net/commons/images/4/49/Woxic_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "70745",
+      "source_url": "https://liquipedia.net/counterstrike/Woxic",
+      "source_collected_at": "2026-11-05T22:18:47.630Z",
+      "created_at": "2026-11-05T22:43:19.532Z",
+      "updated_at": "2026-11-06T00:12:36.748Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 380,
+    "fields": {
+      "nick": "chopper",
+      "name": "Leonid Vishnyakov",
+      "nationalities": [
+        "RU"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle",
+        "igl"
+      ],
+      "years_active": "2013 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/c/ca/Chopper_at_BLAST_Rivals_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "77297",
+      "source_url": "https://liquipedia.net/counterstrike/Chopper",
+      "source_collected_at": "2026-11-05T22:18:47.643Z",
+      "created_at": "2026-11-05T22:43:19.536Z",
+      "updated_at": "2026-11-13T12:52:04.087Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 381,
+    "fields": {
+      "nick": "Aleksib",
+      "name": "Aleksi Antti Kaarlo Virolainen",
+      "nationalities": [
+        "FI"
+      ],
+      "career_status": "active",
+      "team": 30,
+      "roles": [
+        "igl"
+      ],
+      "years_active": "2015 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/26/Aleksib_at_BLAST_Open_Spring_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "85848",
+      "source_url": "https://liquipedia.net/counterstrike/Aleksib",
+      "source_collected_at": "2026-11-05T22:18:55.219Z",
+      "created_at": "2026-11-05T22:43:19.541Z",
+      "updated_at": "2026-11-05T22:43:19.541Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 382,
+    "fields": {
+      "nick": "HObbit",
+      "name": "Abay Khassenov",
+      "nationalities": [
+        "KZ"
+      ],
+      "career_status": "active",
+      "team": 7,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2014 – Present",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/2/28/HObbit_at_ESL_Pro_League_S24.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "88240",
+      "source_url": "https://liquipedia.net/counterstrike/HObbit",
+      "source_collected_at": "2026-11-05T22:18:55.243Z",
+      "created_at": "2026-11-05T22:43:19.545Z",
+      "updated_at": "2026-11-06T00:12:36.757Z"
+    }
+  },
+  {
+    "model": "game.player",
+    "pk": 383,
+    "fields": {
+      "nick": "Devilwalk",
+      "name": "Jonatan Lundberg",
+      "nationalities": [
+        "SE"
+      ],
+      "career_status": "retired",
+      "team": null,
+      "roles": [
+        "rifle"
+      ],
+      "years_active": "2012 – 2018",
+      "is_major_winner": true,
+      "photo_url": "https://liquipedia.net/commons/images/6/62/Devilwalk_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "source": "liquipedia:counterstrike",
+      "source_id": "997",
+      "source_url": "https://liquipedia.net/counterstrike/Devilwalk",
+      "source_collected_at": "2026-11-05T23:54:07.995Z",
+      "created_at": "2026-11-05T22:43:19.548Z",
+      "updated_at": "2026-11-13T12:52:04.091Z"
+    }
+  }
+]

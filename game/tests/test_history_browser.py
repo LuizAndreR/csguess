@@ -11,9 +11,9 @@ from django.contrib.staticfiles.testing import StaticLiveServerTestCase
 from django.core import serializers
 from django.test import override_settings
 
-from .history import ensure_history_challenge
-from .models import Player, PlayerTeamHistory, Team
-from .services import local_date
+from ..history import ensure_history_challenge
+from ..models import Player, PlayerTeamHistory, Team
+from ..services import local_date
 
 
 @skipUnless(os.getenv("CSGUESS_HISTORY_BROWSER_TESTS") == "1", "Chrome/Playwright e fixture real opcionais")
@@ -27,8 +27,8 @@ class HistoryBrowserTests(StaticLiveServerTestCase):
         self.secret = next(p for p in candidates if p.team_history.exclude(team__photo_url="").exists())
         with patch("game.history.secrets.choice", return_value=self.secret.pk):
             self.challenge = ensure_history_challenge()
-        from .services import ensure_daily_challenge
-        from .logo import ensure_logo_challenge
+        from ..services import ensure_daily_challenge
+        from ..logo import ensure_logo_challenge
         logo_settings = override_settings(TEAM_LOGO_DIR=Path(os.environ["CSGUESS_HISTORY_LOGOS"]))
         logo_settings.enable()
         self.addCleanup(logo_settings.disable)

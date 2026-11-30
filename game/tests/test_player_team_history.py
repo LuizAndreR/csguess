@@ -5,7 +5,7 @@ from django.db import DataError, IntegrityError, transaction
 from django.db.models.deletion import Collector, ProtectedError
 from django.test import RequestFactory, TestCase
 
-from .models import Player, PlayerTeamHistory, Team
+from ..models import Player, PlayerTeamHistory, Team
 
 
 class PlayerTeamHistoryTests(TestCase):

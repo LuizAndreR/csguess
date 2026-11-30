@@ -3,10 +3,10 @@ import json
 from django.test import TestCase
 from django.urls import reverse
 
-from .logo import logo_path
-from .models import DailyChallenge
-from .services import local_date, player_snapshot
-from .tests import LogoSettingsMixin, make_player
+from ..logo import logo_path
+from ..models import DailyChallenge
+from ..services import local_date, player_snapshot
+from .test_core import LogoSettingsMixin, make_player
 
 
 class ClassicTeamLogoTests(LogoSettingsMixin, TestCase):

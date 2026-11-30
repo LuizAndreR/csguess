@@ -44,6 +44,8 @@ docker compose exec web python manage.py createsuperuser
 
 ## Carregar os dados
 
+Os cadastros tratados estão em [data/](data/README.md), separados por tabela, com instruções para restaurar um banco vazio. Para importar uma nova exportação do coletor, use o procedimento abaixo.
+
 Com o JSON v2 do coletor disponível, valide e importe os jogadores:
 
 ```bash
@@ -59,6 +61,8 @@ O importador cria ou reutiliza os times e associa os jogadores a eles. O downloa
 Para criar os desafios dos próximos dias sem reiniciar o container, adicione ao `crontab -e` a entrada de [deploy/csguess-docker.cron](deploy/csguess-docker.cron), ajustando os caminhos. O comando é seguro para repetir: desafios existentes são preservados.
 
 ## Comandos frequentes
+
+Os testes ficam reunidos em [game/tests/](game/tests/). O Django descobre todos com o comando abaixo.
 
 ```bash
 # Acompanhar logs

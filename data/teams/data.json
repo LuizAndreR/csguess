@@ -1,0 +1,5312 @@
+[
+  {
+    "model": "game.team",
+    "pk": 1,
+    "fields": {
+      "name": "Team Vitality",
+      "photo_url": "https://files.bo3.gg/uploads/team/667/image/webp-292c1f6c6dcfca35c7a52da7e02cef0a.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 2,
+    "fields": {
+      "name": "FlyQuest",
+      "photo_url": "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 3,
+    "fields": {
+      "name": "Ninjas in Pyjamas",
+      "photo_url": "https://files.bo3.gg/uploads/team/785/image/webp-d03dcb2f765afe8ad74a619984e5adcd.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 4,
+    "fields": {
+      "name": "NOVAQ",
+      "photo_url": "https://files.bo3.gg/uploads/team/20024/image/webp-3b9d65f29b1068343a52b4d22b9c6f53.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 5,
+    "fields": {
+      "name": "Team Liquid",
+      "photo_url": "https://files.bo3.gg/uploads/team/790/image/webp-01cca8d35079cb4b21bc25268ac75bae.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 6,
+    "fields": {
+      "name": "BetBoom Team",
+      "photo_url": "https://files.bo3.gg/uploads/team/7498/image/webp-0ea46f32f16140a97fa47ed839e5bb69.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 7,
+    "fields": {
+      "name": "PARIVISION",
+      "photo_url": "https://files.bo3.gg/uploads/team/8171/image/webp-735594256ca5670882480debe25ffb69.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 8,
+    "fields": {
+      "name": "HEROIC",
+      "photo_url": "https://files.bo3.gg/uploads/team/759/image/webp-1bfbd1b3d4fd35e75a874b7d032a0353.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 9,
+    "fields": {
+      "name": "Legacy",
+      "photo_url": "https://files.bo3.gg/uploads/team/8118/image/webp-e4a3b023443f1f3ba4ef588164e73111.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 10,
+    "fields": {
+      "name": "FURIA",
+      "photo_url": "https://files.bo3.gg/uploads/team/648/image/webp-e1c203706e78b4167ad6fd6f70eb55bb.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 11,
+    "fields": {
+      "name": "9z Team",
+      "photo_url": "https://files.bo3.gg/uploads/team/324/image/webp-0c639374c5bbd039126737081088a5fc.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 12,
+    "fields": {
+      "name": "1w Team",
+      "photo_url": "https://files.bo3.gg/uploads/team/238/image/webp-6095482923ef3047986cef1e26fe80fa.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 13,
+    "fields": {
+      "name": "Without a Roof",
+      "photo_url": "https://files.bo3.gg/uploads/team/4077/image/webp-1e6b8183acf330b3f25a737b9f4125f9.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 14,
+    "fields": {
+      "name": "Teletubisie",
+      "photo_url": "https://files.bo3.gg/uploads/team/24977/image/webp-d34c2ad648737d1781e56edf0920a995.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 15,
+    "fields": {
+      "name": "100 Thieves",
+      "photo_url": "https://files.bo3.gg/uploads/team/464/image/webp-bd818cfc7eab50ef00569e5874b817fe.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 16,
+    "fields": {
+      "name": "BC.Game Esports",
+      "photo_url": "https://files.bo3.gg/uploads/team/10844/image/webp-af00945fca6e79b15d240acc1d1e3148.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 17,
+    "fields": {
+      "name": "Aurora Gaming",
+      "photo_url": "https://files.bo3.gg/uploads/team/3598/image/webp-49b8df76b0d121cc89c760c1ec16ebea.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 18,
+    "fields": {
+      "name": "EYEBALLERS",
+      "photo_url": "https://files.bo3.gg/uploads/team/3254/image/webp-0cb971f64329d464365ebe3bdeaacea9.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 19,
+    "fields": {
+      "name": "Team Falcons",
+      "photo_url": "https://files.bo3.gg/uploads/team/2713/image/webp-86fd5a0653183a19cf750d195963ea10.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 20,
+    "fields": {
+      "name": "JiJieHao",
+      "photo_url": "https://files.bo3.gg/uploads/team/3869/image/webp-812abeff13fafa120347d9d5de3770dd.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 21,
+    "fields": {
+      "name": "GamerLegion",
+      "photo_url": "https://files.bo3.gg/uploads/team/594/image/webp-bcc947826ef96f444af02ed0ee79c537.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 22,
+    "fields": {
+      "name": "G2 Esports",
+      "photo_url": "https://files.bo3.gg/uploads/team/793/image/webp-8f844f6a25c797dfe74b411d147983ff.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 23,
+    "fields": {
+      "name": "HOTU",
+      "photo_url": "https://files.bo3.gg/uploads/team/2720/image/f958862f2e46f042058744c797bd9b8c.png",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 24,
+    "fields": {
+      "name": "FaZe Clan",
+      "photo_url": "https://files.bo3.gg/uploads/team/791/image/webp-cdbadd061dbbc67c745592dcac6c71eb.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 25,
+    "fields": {
+      "name": "Team Spirit",
+      "photo_url": "https://files.bo3.gg/uploads/team/654/image/webp-41b22d18a871d982f8ff87652bbb0fe6.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 26,
+    "fields": {
+      "name": "Astralis",
+      "photo_url": "https://files.bo3.gg/uploads/team/794/image/webp-3c221c1ccd05db6a010e09d9f9f0e367.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 27,
+    "fields": {
+      "name": "MOUZ",
+      "photo_url": "https://files.bo3.gg/uploads/team/765/image/bcbdcf50fb2c79b6ab45b0014300b9e0.png",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 28,
+    "fields": {
+      "name": "Lynn Vision Gaming",
+      "photo_url": "https://files.bo3.gg/uploads/team/476/image/webp-dc07b6696fe9fa7c009eea7649fe1985.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 29,
+    "fields": {
+      "name": "The MongolZ",
+      "photo_url": "https://files.bo3.gg/uploads/team/2748/image/webp-239db0ffbacf601d9c88cf9b29615ed3.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 30,
+    "fields": {
+      "name": "Natus Vincere",
+      "photo_url": "https://files.bo3.gg/uploads/team/787/image/webp-ea9885f81f1572c7a6c9fb6cbf747c99.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 31,
+    "fields": {
+      "name": "MIBR",
+      "photo_url": "https://files.bo3.gg/uploads/team/755/image/webp-09b2efa76c36256f1084539ae6638f45.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 32,
+    "fields": {
+      "name": "FUT Esports",
+      "photo_url": "https://files.bo3.gg/uploads/team/20832/image/webp-3c31da5dd03e58f5041420c56c14ed52.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 33,
+    "fields": {
+      "name": "Chinggis Warriors",
+      "photo_url": "https://files.bo3.gg/uploads/team/9974/image/webp-13470ab4ee340469f4a8784168a5e295.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 34,
+    "fields": {
+      "name": "Nemiga Gaming",
+      "photo_url": "https://files.bo3.gg/uploads/team/655/image/webp-998a59d1bbae3fd5e32b1e46a3f6204e.webp",
+      "eligible_for_logo_mode": true
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 35,
+    "fields": {
+      "name": "Cloud9",
+      "photo_url": "https://files.bo3.gg/uploads/team/780/image/webp-a869f0111780e4bbda13645ffc52c42e.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 36,
+    "fields": {
+      "name": "Team Heretics",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 37,
+    "fields": {
+      "name": "xGame.kz",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 38,
+    "fields": {
+      "name": "Syman Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 39,
+    "fields": {
+      "name": "HS.GG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 40,
+    "fields": {
+      "name": "Gambit Esports",
+      "photo_url": "https://files.bo3.gg/uploads/team/789/image/b35d647c2465598e3b74d1159e99b8d4.png",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 41,
+    "fields": {
+      "name": "K23",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 42,
+    "fields": {
+      "name": "Forward Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 43,
+    "fields": {
+      "name": "OneThree.TSG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 44,
+    "fields": {
+      "name": "HellRaisers",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 45,
+    "fields": {
+      "name": "Team SoloMid",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 46,
+    "fields": {
+      "name": "Denial eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 47,
+    "fields": {
+      "name": "LunatiK eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 48,
+    "fields": {
+      "name": "compLexity Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 49,
+    "fields": {
+      "name": "Maximum Effort",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 50,
+    "fields": {
+      "name": "NRG",
+      "photo_url": "https://files.bo3.gg/uploads/team/751/image/webp-87de7c373cc69c650e0011c626ba0709.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 51,
+    "fields": {
+      "name": "Tempo Storm",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 52,
+    "fields": {
+      "name": "Evil Geniuses",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 53,
+    "fields": {
+      "name": "Gen.G Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 54,
+    "fields": {
+      "name": "Nihilum Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 55,
+    "fields": {
+      "name": "AzerbejdzanPL",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 56,
+    "fields": {
+      "name": "AGAiN",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 57,
+    "fields": {
+      "name": "Izako Boars",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 58,
+    "fields": {
+      "name": "GF-Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 59,
+    "fields": {
+      "name": "ex-Izako Boars",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 60,
+    "fields": {
+      "name": "Virtus.pro",
+      "photo_url": "https://files.bo3.gg/uploads/team/720/image/webp-7525554b927e72c3a4a5bea3ced72310.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 61,
+    "fields": {
+      "name": "AVEZ",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 62,
+    "fields": {
+      "name": "Ungentium",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 63,
+    "fields": {
+      "name": "MONKEsports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 64,
+    "fields": {
+      "name": "adwokacik",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 65,
+    "fields": {
+      "name": "Universal Soldiers",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 66,
+    "fields": {
+      "name": "Let Us Cook",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 67,
+    "fields": {
+      "name": "? (Danish team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 68,
+    "fields": {
+      "name": "Copenhagen Wolves",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 69,
+    "fields": {
+      "name": "über G33KZ",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 70,
+    "fields": {
+      "name": "Team Dignitas",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 71,
+    "fields": {
+      "name": "Free TON",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 72,
+    "fields": {
+      "name": "Mustang Crew",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 73,
+    "fields": {
+      "name": "RuSh3D",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 74,
+    "fields": {
+      "name": "Astana Dragons",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 75,
+    "fields": {
+      "name": "Nouns Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 76,
+    "fields": {
+      "name": "Monomaniac eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 77,
+    "fields": {
+      "name": "Party Astronauts",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 78,
+    "fields": {
+      "name": "Sponsorless",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 79,
+    "fields": {
+      "name": "OpTic Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 80,
+    "fields": {
+      "name": "eLevate",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 81,
+    "fields": {
+      "name": "RONIN5 Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 82,
+    "fields": {
+      "name": "Conquest",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 83,
+    "fields": {
+      "name": "Evil Geniuses Black",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 84,
+    "fields": {
+      "name": "Homeless",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 85,
+    "fields": {
+      "name": "Area 51 Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 86,
+    "fields": {
+      "name": "Team Ancient",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 87,
+    "fields": {
+      "name": "FlipSid3 Tactics",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 88,
+    "fields": {
+      "name": "Lemondogs",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 89,
+    "fields": {
+      "name": "EURONICS Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 90,
+    "fields": {
+      "name": "Epsilon eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 91,
+    "fields": {
+      "name": "SY_b",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 92,
+    "fields": {
+      "name": "Fnatic",
+      "photo_url": "https://files.bo3.gg/uploads/team/786/image/ad89f7dc89e3fa6517672637f67cefb5.png",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 93,
+    "fields": {
+      "name": "Absolute Legends",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 94,
+    "fields": {
+      "name": "Team Property",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 95,
+    "fields": {
+      "name": "1337",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 96,
+    "fields": {
+      "name": "GODSENT",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 97,
+    "fields": {
+      "name": "Western Wolves",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 98,
+    "fields": {
+      "name": "CPLAY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 99,
+    "fields": {
+      "name": "Ildal Lions",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 100,
+    "fields": {
+      "name": "Astralis Talent",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 101,
+    "fields": {
+      "name": "Dignitas",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 102,
+    "fields": {
+      "name": "Space Soldiers",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 103,
+    "fields": {
+      "name": "BIG",
+      "photo_url": "https://files.bo3.gg/uploads/team/756/image/webp-4ced024b49ca43268e30797f61272016.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 104,
+    "fields": {
+      "name": "Eternal Fire",
+      "photo_url": "https://files.bo3.gg/uploads/team/1527/image/webp-528d013ccb8d81fc2f4725b95ee04516.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 105,
+    "fields": {
+      "name": "Counter Logic Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 106,
+    "fields": {
+      "name": "NetcodeGuides.com",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 107,
+    "fields": {
+      "name": "NRG Esports",
+      "photo_url": "https://files.bo3.gg/uploads/team/751/image/webp-87de7c373cc69c650e0011c626ba0709.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 108,
+    "fields": {
+      "name": "mouseSpaz",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 109,
+    "fields": {
+      "name": "ARCY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 110,
+    "fields": {
+      "name": "HONORIS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 111,
+    "fields": {
+      "name": "Team Kinguin",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 112,
+    "fields": {
+      "name": "ex-devils.one",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 113,
+    "fields": {
+      "name": "Aristocracy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 114,
+    "fields": {
+      "name": "ESC Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 115,
+    "fields": {
+      "name": "devils.one",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 116,
+    "fields": {
+      "name": "VYE Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 117,
+    "fields": {
+      "name": "TEAMGLOBAL",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 118,
+    "fields": {
+      "name": "LGB eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 119,
+    "fields": {
+      "name": "Team Refuse",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 120,
+    "fields": {
+      "name": "hatersg0nnahate",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 121,
+    "fields": {
+      "name": "mousesports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 122,
+    "fields": {
+      "name": "LeftoverZ",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 123,
+    "fields": {
+      "name": "Reason Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 124,
+    "fields": {
+      "name": "n!faculty",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 125,
+    "fields": {
+      "name": "Team Envy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 126,
+    "fields": {
+      "name": "Playing Ducks",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 127,
+    "fields": {
+      "name": "WARMAKER",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 128,
+    "fields": {
+      "name": "Clan-Mystik",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 129,
+    "fields": {
+      "name": "Titan",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 130,
+    "fields": {
+      "name": "Team LDLC.com",
+      "photo_url": "https://files.bo3.gg/uploads/team/774/image/9dbc6baef6a1959ce2113118e626187a.png",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 131,
+    "fields": {
+      "name": "Team EnVyUs",
+      "photo_url": "https://liquipedia.net/commons/images/archive/5/5e/20160207122248%21Team_EnVyUs_allmode.png",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 132,
+    "fields": {
+      "name": "WE GOT GAME",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 133,
+    "fields": {
+      "name": "VeryGames",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 134,
+    "fields": {
+      "name": "Recursive eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 135,
+    "fields": {
+      "name": "Isak-eSport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 136,
+    "fields": {
+      "name": "Endpoint",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 137,
+    "fields": {
+      "name": "North",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 138,
+    "fields": {
+      "name": "NO SIR!",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 139,
+    "fields": {
+      "name": "myRevenge e.V. DK",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 140,
+    "fields": {
+      "name": "HYENAS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 141,
+    "fields": {
+      "name": "GenOne",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 142,
+    "fields": {
+      "name": "Revenant Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 143,
+    "fields": {
+      "name": "OG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 144,
+    "fields": {
+      "name": "Titan eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 145,
+    "fields": {
+      "name": "Mercenaires",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 146,
+    "fields": {
+      "name": "Mercenary",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 147,
+    "fields": {
+      "name": "H2k",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 148,
+    "fields": {
+      "name": "ROCKSTAR",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 149,
+    "fields": {
+      "name": "unu.AiN",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 150,
+    "fields": {
+      "name": "ENCE",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 151,
+    "fields": {
+      "name": "Anexis eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 152,
+    "fields": {
+      "name": "Tt.Dragons",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 153,
+    "fields": {
+      "name": "Team X (Danish team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 154,
+    "fields": {
+      "name": "undefined",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 155,
+    "fields": {
+      "name": "3DMAX",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 156,
+    "fields": {
+      "name": "Reason Gaming.dk",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 157,
+    "fields": {
+      "name": "Team X (Swedish team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 158,
+    "fields": {
+      "name": "Five Crowns",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 159,
+    "fields": {
+      "name": "Digital Chaos",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 160,
+    "fields": {
+      "name": "Publiclir.se",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 161,
+    "fields": {
+      "name": "Enyoy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 162,
+    "fields": {
+      "name": "Chaos Esports Club",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 163,
+    "fields": {
+      "name": "Nakama Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 164,
+    "fields": {
+      "name": "ex-Titan",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 165,
+    "fields": {
+      "name": "Millenium",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 166,
+    "fields": {
+      "name": "TCM-Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 167,
+    "fields": {
+      "name": "JAS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 168,
+    "fields": {
+      "name": "Apeks",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 169,
+    "fields": {
+      "name": "Imaginary Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 170,
+    "fields": {
+      "name": "Anonymo Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 171,
+    "fields": {
+      "name": "Pompa Team",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 172,
+    "fields": {
+      "name": "Illuminar Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 173,
+    "fields": {
+      "name": "SK Gaming",
+      "photo_url": "https://files.bo3.gg/uploads/team/795/image/webp-dc8da91e25283bea35ebde771d201e56.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 174,
+    "fields": {
+      "name": "PlayArt",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 175,
+    "fields": {
+      "name": "Last Dance",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 176,
+    "fields": {
+      "name": "ex-Keyd Stars",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 177,
+    "fields": {
+      "name": "Gaimin Gladiators",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 178,
+    "fields": {
+      "name": "Imperial Esports",
+      "photo_url": "https://files.bo3.gg/uploads/team/1430/image/webp-c1f2d155d75d6d7f397fb61abb1ce1ad.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 179,
+    "fields": {
+      "name": "ProGaming.TD",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 180,
+    "fields": {
+      "name": "Games Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 181,
+    "fields": {
+      "name": "Luminosity Gaming",
+      "photo_url": "https://files.bo3.gg/uploads/team/776/image/webp-cbd52d555c1c6b561d750d202b661049.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 182,
+    "fields": {
+      "name": "KaBuM! e-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 183,
+    "fields": {
+      "name": "KaBuM.TD",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 184,
+    "fields": {
+      "name": "Keyd Stars",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 185,
+    "fields": {
+      "name": "00 Nation",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 186,
+    "fields": {
+      "name": "Old Guys Club",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 187,
+    "fields": {
+      "name": "GORILLAZ",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 188,
+    "fields": {
+      "name": "Immortals",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 189,
+    "fields": {
+      "name": "Não Tem Como",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 190,
+    "fields": {
+      "name": "Dexterity Team",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 191,
+    "fields": {
+      "name": "Yakuz4 e-SPORTS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 192,
+    "fields": {
+      "name": "Paquetá Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 193,
+    "fields": {
+      "name": "Afterall Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 194,
+    "fields": {
+      "name": "RED Canids",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 195,
+    "fields": {
+      "name": "MasterMind",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 196,
+    "fields": {
+      "name": "Adaptation",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 197,
+    "fields": {
+      "name": "NOM-Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 198,
+    "fields": {
+      "name": "Team Finest",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 199,
+    "fields": {
+      "name": "uniquestars",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 200,
+    "fields": {
+      "name": "gosu.se",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 201,
+    "fields": {
+      "name": "Ambush E-Sport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 202,
+    "fields": {
+      "name": "MAD Lions",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 203,
+    "fields": {
+      "name": "Squared Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 204,
+    "fields": {
+      "name": "Tricked Esport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 205,
+    "fields": {
+      "name": "GoldenGitte",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 206,
+    "fields": {
+      "name": "Quantum Bellator Fire",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 207,
+    "fields": {
+      "name": "forZe",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 208,
+    "fields": {
+      "name": "Winstrike Team",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 209,
+    "fields": {
+      "name": "dAT Team",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 210,
+    "fields": {
+      "name": "WINSIDE eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 211,
+    "fields": {
+      "name": "Infinity Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 212,
+    "fields": {
+      "name": "M80",
+      "photo_url": "https://files.bo3.gg/uploads/team/7430/image/webp-962834dcfa8bef22f2c4cbdbf777bfbf.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 213,
+    "fields": {
+      "name": "Team Jaguar",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 214,
+    "fields": {
+      "name": "LOS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 215,
+    "fields": {
+      "name": "Team oNe eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 216,
+    "fields": {
+      "name": "Geostorm",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 217,
+    "fields": {
+      "name": "Forty Six and 2",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 218,
+    "fields": {
+      "name": "FULL SEND",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 219,
+    "fields": {
+      "name": "paiN Gaming",
+      "photo_url": "https://files.bo3.gg/uploads/team/637/image/bbca8149e4329579128f8ace16cc729c.png",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 220,
+    "fields": {
+      "name": "Sinisters eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 221,
+    "fields": {
+      "name": "Malvinas Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 222,
+    "fields": {
+      "name": "Spect White",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 223,
+    "fields": {
+      "name": "S2N Esports Club",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 224,
+    "fields": {
+      "name": "Furious Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 225,
+    "fields": {
+      "name": "Atlants Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 226,
+    "fields": {
+      "name": "London Conspiracy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 227,
+    "fields": {
+      "name": "partyastronauts",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 228,
+    "fields": {
+      "name": "clutchIT.org",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 229,
+    "fields": {
+      "name": ".no",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 230,
+    "fields": {
+      "name": "Undone",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 231,
+    "fields": {
+      "name": "Team Curse",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 232,
+    "fields": {
+      "name": "GX",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 233,
+    "fields": {
+      "name": "iBUYPOWER",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 234,
+    "fields": {
+      "name": "ex-Epsilon Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 235,
+    "fields": {
+      "name": "High Rollers Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 236,
+    "fields": {
+      "name": "Renegades",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 237,
+    "fields": {
+      "name": "Chill guys",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 238,
+    "fields": {
+      "name": "OpTic",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 239,
+    "fields": {
+      "name": "Copenhagen Flames",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 240,
+    "fields": {
+      "name": "Legion",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 241,
+    "fields": {
+      "name": "Complexity",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 242,
+    "fields": {
+      "name": "Vox Eminor",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 243,
+    "fields": {
+      "name": "AMKAL ESPORTS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 244,
+    "fields": {
+      "name": "Gambit Youngsters",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 245,
+    "fields": {
+      "name": "FLuffy Gangsters",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 246,
+    "fields": {
+      "name": "TDK",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 247,
+    "fields": {
+      "name": "Vyalie Pitoni",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 248,
+    "fields": {
+      "name": "team7",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 249,
+    "fields": {
+      "name": "Ambush Esport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 250,
+    "fields": {
+      "name": "AGF Esport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 251,
+    "fields": {
+      "name": "myXMG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 252,
+    "fields": {
+      "name": "Clan eSpuma",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 253,
+    "fields": {
+      "name": "Top100",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 254,
+    "fields": {
+      "name": "x6tence",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 255,
+    "fields": {
+      "name": "TOXIC",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 256,
+    "fields": {
+      "name": "Underdogs (Russian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 257,
+    "fields": {
+      "name": "FORZE Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 258,
+    "fields": {
+      "name": "Ethereal (Russian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 259,
+    "fields": {
+      "name": "ex-Ethereal",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 260,
+    "fields": {
+      "name": "Team Unique",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 261,
+    "fields": {
+      "name": "Fake Natty",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 262,
+    "fields": {
+      "name": "HoP eSport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 263,
+    "fields": {
+      "name": "HyperioN e-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 264,
+    "fields": {
+      "name": "GAMERZONE.gg",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 265,
+    "fields": {
+      "name": "Salamander",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 266,
+    "fields": {
+      "name": "MOUZ NXT",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 267,
+    "fields": {
+      "name": "Budapest Five",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 268,
+    "fields": {
+      "name": "ESPADA",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 269,
+    "fields": {
+      "name": "Yeah Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 270,
+    "fields": {
+      "name": "NO ORG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 271,
+    "fields": {
+      "name": "Evidence e-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 272,
+    "fields": {
+      "name": "exDT",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 273,
+    "fields": {
+      "name": "coREA",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 274,
+    "fields": {
+      "name": "Young Ninjas",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 275,
+    "fields": {
+      "name": "9INE",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 276,
+    "fields": {
+      "name": "Wildcard",
+      "photo_url": "https://files.bo3.gg/uploads/team/6062/image/webp-e27c53242a4d463cf7dc9f32fc597462.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 277,
+    "fields": {
+      "name": "Rare Atom",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 278,
+    "fields": {
+      "name": "Sangal Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 279,
+    "fields": {
+      "name": "Team Divine",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 280,
+    "fields": {
+      "name": "Team Down2Earth",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 281,
+    "fields": {
+      "name": "8EASY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 282,
+    "fields": {
+      "name": "IHC Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 283,
+    "fields": {
+      "name": "Team NKT",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 284,
+    "fields": {
+      "name": "AUGUST",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 285,
+    "fields": {
+      "name": "Checkmate (Mongolian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 286,
+    "fields": {
+      "name": "TIGER",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 287,
+    "fields": {
+      "name": "Storm Rider",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 288,
+    "fields": {
+      "name": "Born in Mongolia",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 289,
+    "fields": {
+      "name": "The Huns Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 290,
+    "fields": {
+      "name": "Team Renewal",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 291,
+    "fields": {
+      "name": "ex-Storm Rider",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 292,
+    "fields": {
+      "name": "Mazaalai",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 293,
+    "fields": {
+      "name": "segura o bone",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 294,
+    "fields": {
+      "name": "Falkol e-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 295,
+    "fields": {
+      "name": "Maycam Evolve Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 296,
+    "fields": {
+      "name": "Passion UA",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 297,
+    "fields": {
+      "name": "9z Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 298,
+    "fields": {
+      "name": "London Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 299,
+    "fields": {
+      "name": "Team XENEX",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 300,
+    "fields": {
+      "name": "Vexed Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 301,
+    "fields": {
+      "name": "Nexus Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 302,
+    "fields": {
+      "name": "SinnerS Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 303,
+    "fields": {
+      "name": "CeX",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 304,
+    "fields": {
+      "name": "Chetz Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 305,
+    "fields": {
+      "name": "nerdRage",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 306,
+    "fields": {
+      "name": "Wind and Rain",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 307,
+    "fields": {
+      "name": "Prima eSport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 308,
+    "fields": {
+      "name": "BocaBoston",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 309,
+    "fields": {
+      "name": "Project G",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 310,
+    "fields": {
+      "name": "Arena Bulls",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 311,
+    "fields": {
+      "name": "Chiefs Esports Club",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 312,
+    "fields": {
+      "name": "Jeeves",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 313,
+    "fields": {
+      "name": "ORDER",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 314,
+    "fields": {
+      "name": "4 and a half men",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 315,
+    "fields": {
+      "name": "VERTEX Esports Club",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 316,
+    "fields": {
+      "name": "ex-Fighting 4 Freedom",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 317,
+    "fields": {
+      "name": "Buckets",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 318,
+    "fields": {
+      "name": "DINQ",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 319,
+    "fields": {
+      "name": "Exsto Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 320,
+    "fields": {
+      "name": "Team Skyfire",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 321,
+    "fields": {
+      "name": "Dynasty Esports Club.Arising",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 322,
+    "fields": {
+      "name": "ex-Team Skyfire",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 323,
+    "fields": {
+      "name": "Summit Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 324,
+    "fields": {
+      "name": "Grayhound Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 325,
+    "fields": {
+      "name": "Paradox Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 326,
+    "fields": {
+      "name": "LF 4 ORG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 327,
+    "fields": {
+      "name": "Planetkey Dynamics",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 328,
+    "fields": {
+      "name": "BIG Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 329,
+    "fields": {
+      "name": "ALTERNATE aTTaX",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 330,
+    "fields": {
+      "name": "cowana Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 331,
+    "fields": {
+      "name": "Natus Vincere Junior",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 332,
+    "fields": {
+      "name": "Rooster",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 333,
+    "fields": {
+      "name": "TALON",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 334,
+    "fields": {
+      "name": "madlikewizards",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 335,
+    "fields": {
+      "name": "Jade (Australian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 336,
+    "fields": {
+      "name": "Paradox Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 337,
+    "fields": {
+      "name": "Incept eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 338,
+    "fields": {
+      "name": "c0ntact Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 339,
+    "fields": {
+      "name": "Tikitakan",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 340,
+    "fields": {
+      "name": "Team Singularity.dk",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 341,
+    "fields": {
+      "name": "Team Singularity",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 342,
+    "fields": {
+      "name": "Team Sigma",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 343,
+    "fields": {
+      "name": "D13",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 344,
+    "fields": {
+      "name": "TYLOO",
+      "photo_url": "https://files.bo3.gg/uploads/team/757/image/17873415da0f03df35299283b43408d7.png",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 345,
+    "fields": {
+      "name": "Eruption",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 346,
+    "fields": {
+      "name": "2990 Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 347,
+    "fields": {
+      "name": "ATOX Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 348,
+    "fields": {
+      "name": "Aravt",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 349,
+    "fields": {
+      "name": "The Black Company",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 350,
+    "fields": {
+      "name": "AZ Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 351,
+    "fields": {
+      "name": "NewBALLS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 352,
+    "fields": {
+      "name": "S-Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 353,
+    "fields": {
+      "name": "Natus Vincere Youth",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 354,
+    "fields": {
+      "name": "NYYRIKKI Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 355,
+    "fields": {
+      "name": "IQUE.gg",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 356,
+    "fields": {
+      "name": "Conquer Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 357,
+    "fields": {
+      "name": "SJ",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 358,
+    "fields": {
+      "name": "Trasko Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 359,
+    "fields": {
+      "name": "Sprout",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 360,
+    "fields": {
+      "name": "MAJESTY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 361,
+    "fields": {
+      "name": "Project X",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 362,
+    "fields": {
+      "name": "1win",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 363,
+    "fields": {
+      "name": "WW TEAM",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 364,
+    "fields": {
+      "name": "EXTREMUM",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 365,
+    "fields": {
+      "name": "K27",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 366,
+    "fields": {
+      "name": "Invictus Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 367,
+    "fields": {
+      "name": "Metizport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 368,
+    "fields": {
+      "name": "GoBananas",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 369,
+    "fields": {
+      "name": "flowskola",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 370,
+    "fields": {
+      "name": "KPI Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 371,
+    "fields": {
+      "name": "Tenerife Titans",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 372,
+    "fields": {
+      "name": "Movistar Riders",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 373,
+    "fields": {
+      "name": "Caronte Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 374,
+    "fields": {
+      "name": "Iberian Family",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 375,
+    "fields": {
+      "name": "Wygers",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 376,
+    "fields": {
+      "name": "Myrtia Wolves Blue",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 377,
+    "fields": {
+      "name": "selectah!",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 378,
+    "fields": {
+      "name": "The Shine",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 379,
+    "fields": {
+      "name": "Team Xplosion",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 380,
+    "fields": {
+      "name": "UDP Romania",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 381,
+    "fields": {
+      "name": "GameAgents",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 382,
+    "fields": {
+      "name": "aimclub",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 383,
+    "fields": {
+      "name": "BLEED Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 384,
+    "fields": {
+      "name": "Infinite Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 385,
+    "fields": {
+      "name": "Team Sampi",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 386,
+    "fields": {
+      "name": "BRUTE",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 387,
+    "fields": {
+      "name": "Team Gravity",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 388,
+    "fields": {
+      "name": "DEFEATERS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 389,
+    "fields": {
+      "name": "ENTERPRISE esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 390,
+    "fields": {
+      "name": "OompaLoompa",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 391,
+    "fields": {
+      "name": "DREAM Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 392,
+    "fields": {
+      "name": "Websterz",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 393,
+    "fields": {
+      "name": "Tycoons",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 394,
+    "fields": {
+      "name": "MAESTRO",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 395,
+    "fields": {
+      "name": "Iron Branch",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 396,
+    "fields": {
+      "name": "BLUEJAYS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 397,
+    "fields": {
+      "name": "Good_Game (Macedonian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 398,
+    "fields": {
+      "name": "QSKE Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 399,
+    "fields": {
+      "name": "AIRLYA",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 400,
+    "fields": {
+      "name": "B8",
+      "photo_url": "https://files.bo3.gg/uploads/team/1539/image/webp-7f1f7b4413ceab164269700c71c0a186.webp",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 401,
+    "fields": {
+      "name": "Marlian eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 402,
+    "fields": {
+      "name": "ex-Marlian eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 403,
+    "fields": {
+      "name": "MC ESPORTS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 404,
+    "fields": {
+      "name": "Surge Esports Club",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 405,
+    "fields": {
+      "name": "THUNDERdOWNUNDER",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 406,
+    "fields": {
+      "name": "INDE IRAE",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 407,
+    "fields": {
+      "name": "CrowCrowd",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 408,
+    "fields": {
+      "name": "zxc",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 409,
+    "fields": {
+      "name": "P0RTUGAL",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 410,
+    "fields": {
+      "name": "eClub Brugge",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 411,
+    "fields": {
+      "name": "Wolsung",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 412,
+    "fields": {
+      "name": "ex-Quantum Bellator Fire",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 413,
+    "fields": {
+      "name": "Jyderup Enigma",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 414,
+    "fields": {
+      "name": "OPAA Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 415,
+    "fields": {
+      "name": "New Pampas",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 416,
+    "fields": {
+      "name": "BESTIA",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 417,
+    "fields": {
+      "name": "Undead Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 418,
+    "fields": {
+      "name": "Isurus",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 419,
+    "fields": {
+      "name": "Boca Juniors Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 420,
+    "fields": {
+      "name": "ex-Isurus",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 421,
+    "fields": {
+      "name": "Team Spirit Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 422,
+    "fields": {
+      "name": "HaMoPeDe",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 423,
+    "fields": {
+      "name": "Insilio",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 424,
+    "fields": {
+      "name": "Dark Tigers",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 425,
+    "fields": {
+      "name": "Cryptova",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 426,
+    "fields": {
+      "name": "Inside Games Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 427,
+    "fields": {
+      "name": "GLORE",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 428,
+    "fields": {
+      "name": "Sharks Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 429,
+    "fields": {
+      "name": "Flamengo Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 430,
+    "fields": {
+      "name": "Case Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 431,
+    "fields": {
+      "name": "FURIA Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 432,
+    "fields": {
+      "name": "SkullZ Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 433,
+    "fields": {
+      "name": "Los Grandes",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 434,
+    "fields": {
+      "name": "Fuz-Ion",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 435,
+    "fields": {
+      "name": "WANDERSTAR",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 436,
+    "fields": {
+      "name": "Juggernauts",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 437,
+    "fields": {
+      "name": "X-Gamer",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 438,
+    "fields": {
+      "name": "KTRL",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 439,
+    "fields": {
+      "name": "Soberano Team",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 440,
+    "fields": {
+      "name": "Alma Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 441,
+    "fields": {
+      "name": "DETONA Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 442,
+    "fields": {
+      "name": "E-Galo",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 443,
+    "fields": {
+      "name": "B4 Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 444,
+    "fields": {
+      "name": "Gentle Mates",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 445,
+    "fields": {
+      "name": "Iberian Soul",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 446,
+    "fields": {
+      "name": "VELOX (Spanish team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 447,
+    "fields": {
+      "name": "Young Gods",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 448,
+    "fields": {
+      "name": "Bears Concept",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 449,
+    "fields": {
+      "name": "Bears e-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 450,
+    "fields": {
+      "name": "Monte Gen",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 451,
+    "fields": {
+      "name": "KRC Genk Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 452,
+    "fields": {
+      "name": "Join The Force",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 453,
+    "fields": {
+      "name": "Monte",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 454,
+    "fields": {
+      "name": "LastWind",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 455,
+    "fields": {
+      "name": "LowLandLions",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 456,
+    "fields": {
+      "name": "BMZ",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 457,
+    "fields": {
+      "name": "Zorka",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 458,
+    "fields": {
+      "name": "GUN5 Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 459,
+    "fields": {
+      "name": "forZe School",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 460,
+    "fields": {
+      "name": "NEWBELARUS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 461,
+    "fields": {
+      "name": "GoodJob",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 462,
+    "fields": {
+      "name": "River Family",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 463,
+    "fields": {
+      "name": "PLATOON Alpha",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 464,
+    "fields": {
+      "name": "9Pandas",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 465,
+    "fields": {
+      "name": "BEZ ZP",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 466,
+    "fields": {
+      "name": "MORGENSHTERN",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 467,
+    "fields": {
+      "name": "Wild Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 468,
+    "fields": {
+      "name": "Chilotes",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 469,
+    "fields": {
+      "name": "Leviatán Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 470,
+    "fields": {
+      "name": "PbI6aJIka",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 471,
+    "fields": {
+      "name": "Meta4Pro",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 472,
+    "fields": {
+      "name": "Esimed Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 473,
+    "fields": {
+      "name": "Linx Legacy eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 474,
+    "fields": {
+      "name": "Reveal International",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 475,
+    "fields": {
+      "name": "KS-",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 476,
+    "fields": {
+      "name": "Team BLINK",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 477,
+    "fields": {
+      "name": "MIBR Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 478,
+    "fields": {
+      "name": "RUSH Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 479,
+    "fields": {
+      "name": "Blackhat Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 480,
+    "fields": {
+      "name": "Team LDLC",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 481,
+    "fields": {
+      "name": "PIGNOUF",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 482,
+    "fields": {
+      "name": "9INE Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 483,
+    "fields": {
+      "name": "Lazer Cats",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 484,
+    "fields": {
+      "name": "Team Nemesis",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 485,
+    "fields": {
+      "name": "Eternal Fire Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 486,
+    "fields": {
+      "name": "The Chosen Few",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 487,
+    "fields": {
+      "name": "Real Winner Company",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 488,
+    "fields": {
+      "name": "OtherSide Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 489,
+    "fields": {
+      "name": "SMOAD",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 490,
+    "fields": {
+      "name": "Team Atlantic",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 491,
+    "fields": {
+      "name": "VOLT (European team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 492,
+    "fields": {
+      "name": "Preasy Esport",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 493,
+    "fields": {
+      "name": "Huracan eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 494,
+    "fields": {
+      "name": "Hawks (Argentinian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 495,
+    "fields": {
+      "name": "APE GANG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 496,
+    "fields": {
+      "name": "ex-Holkattes",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 497,
+    "fields": {
+      "name": "JESTE",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 498,
+    "fields": {
+      "name": "Cube (Kazakh team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 499,
+    "fields": {
+      "name": "Clutch Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 500,
+    "fields": {
+      "name": "w2c",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 501,
+    "fields": {
+      "name": "Flaggers",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 502,
+    "fields": {
+      "name": "Captain Cook",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 503,
+    "fields": {
+      "name": "GORDEN",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 504,
+    "fields": {
+      "name": "IN.GAME",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 505,
+    "fields": {
+      "name": "GMT eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 506,
+    "fields": {
+      "name": "Trident Clan",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 507,
+    "fields": {
+      "name": "Betclic Apogee Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 508,
+    "fields": {
+      "name": "Grindas",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 509,
+    "fields": {
+      "name": "Born in Lithuania",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 510,
+    "fields": {
+      "name": "Illusion Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 511,
+    "fields": {
+      "name": "POLET",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 512,
+    "fields": {
+      "name": "ex-RUBY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 513,
+    "fields": {
+      "name": "Copenhagen Wolves (American organization)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 514,
+    "fields": {
+      "name": "Quixal",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 515,
+    "fields": {
+      "name": "FOKUS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 516,
+    "fields": {
+      "name": "Crep Xtreme",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 517,
+    "fields": {
+      "name": "ODDIK",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 518,
+    "fields": {
+      "name": "Sharks Youngsters",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 519,
+    "fields": {
+      "name": "ex-Pólux e-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 520,
+    "fields": {
+      "name": "ex-RUSH Youngsters",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 521,
+    "fields": {
+      "name": "RUSH Youngsters",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 522,
+    "fields": {
+      "name": "TBA (2024 Brazilian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 523,
+    "fields": {
+      "name": "Vikings KR",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 524,
+    "fields": {
+      "name": "Rehl Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 525,
+    "fields": {
+      "name": "Turma do Pagode",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 526,
+    "fields": {
+      "name": "Amazon Cripz",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 527,
+    "fields": {
+      "name": "VaselineWorms",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 528,
+    "fields": {
+      "name": "HOTU Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 529,
+    "fields": {
+      "name": "DMS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 530,
+    "fields": {
+      "name": "ALLINNERS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 531,
+    "fields": {
+      "name": "CYBERSHOKE Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 532,
+    "fields": {
+      "name": "The QUBE Esports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 533,
+    "fields": {
+      "name": "G3 (Asian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 534,
+    "fields": {
+      "name": "PsychoFace",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 535,
+    "fields": {
+      "name": "Hesta",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 536,
+    "fields": {
+      "name": "QWENTRY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 537,
+    "fields": {
+      "name": "The MongolZ Academy",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 538,
+    "fields": {
+      "name": "CR4ZY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 539,
+    "fields": {
+      "name": "Binary Dragons",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 540,
+    "fields": {
+      "name": "iNation",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 541,
+    "fields": {
+      "name": "GamePub",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 542,
+    "fields": {
+      "name": "Valiance",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 543,
+    "fields": {
+      "name": "semXorah",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 544,
+    "fields": {
+      "name": "Fake do Biru",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 545,
+    "fields": {
+      "name": "SapphireKelownaDotCom",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 546,
+    "fields": {
+      "name": "ex-eLevate",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 547,
+    "fields": {
+      "name": "Splyce",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 548,
+    "fields": {
+      "name": "FolloweSports.com",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 549,
+    "fields": {
+      "name": "stfuNerd",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 550,
+    "fields": {
+      "name": "team123",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 551,
+    "fields": {
+      "name": "Turkey5",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 552,
+    "fields": {
+      "name": "ex-Space Soldiers",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 553,
+    "fields": {
+      "name": "Team AGG",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 554,
+    "fields": {
+      "name": "KKona",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 555,
+    "fields": {
+      "name": "Misfits",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 556,
+    "fields": {
+      "name": "Tectonic",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 557,
+    "fields": {
+      "name": "Rebels",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 558,
+    "fields": {
+      "name": "ACES",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 559,
+    "fields": {
+      "name": "Team Empire",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 560,
+    "fields": {
+      "name": "Evolution (Belarusian team)",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 561,
+    "fields": {
+      "name": "NokSuKao",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 562,
+    "fields": {
+      "name": "GUNRUNNERS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 563,
+    "fields": {
+      "name": "NoChance",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 564,
+    "fields": {
+      "name": "nEophyte",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 565,
+    "fields": {
+      "name": "eXtatus",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 566,
+    "fields": {
+      "name": "Majestic Lions",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 567,
+    "fields": {
+      "name": "warmup",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 568,
+    "fields": {
+      "name": "Gux & Friends",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 569,
+    "fields": {
+      "name": "Death Trap e-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 570,
+    "fields": {
+      "name": "Dark Passage",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 571,
+    "fields": {
+      "name": "ex-Dark Passage",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 572,
+    "fields": {
+      "name": "ANOX",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 573,
+    "fields": {
+      "name": "ALL-IN",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 574,
+    "fields": {
+      "name": "Tempest E-Sports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 575,
+    "fields": {
+      "name": "Team Quest",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 576,
+    "fields": {
+      "name": "Enso",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 577,
+    "fields": {
+      "name": "Vega Squadron",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 578,
+    "fields": {
+      "name": "No.Identity",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 579,
+    "fields": {
+      "name": "HAVU Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 580,
+    "fields": {
+      "name": "SkitLite Gaming",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 581,
+    "fields": {
+      "name": "ENCE eSports",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 582,
+    "fields": {
+      "name": "Findictus",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 583,
+    "fields": {
+      "name": "ENCORE",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 584,
+    "fields": {
+      "name": "Tengri",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 585,
+    "fields": {
+      "name": "1win Team",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 586,
+    "fields": {
+      "name": "PARTY",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 587,
+    "fields": {
+      "name": "Mythic",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 588,
+    "fields": {
+      "name": "Winterfox",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 589,
+    "fields": {
+      "name": "MAGICIANS",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  },
+  {
+    "model": "game.team",
+    "pk": 590,
+    "fields": {
+      "name": "passions",
+      "photo_url": "",
+      "eligible_for_logo_mode": false
+    }
+  }
+]

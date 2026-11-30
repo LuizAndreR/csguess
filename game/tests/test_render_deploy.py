@@ -5,9 +5,9 @@ from django.core.exceptions import ImproperlyConfigured
 from django.test import SimpleTestCase, override_settings
 
 from config.database import database_config
-from . import views, logo_views
-from .services import NoEligiblePlayers
-from .logo import NoEligibleTeams
+from .. import views, logo_views
+from ..services import NoEligiblePlayers
+from ..logo import NoEligibleTeams
 
 
 class DatabaseConfigTests(SimpleTestCase):

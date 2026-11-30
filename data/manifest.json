@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "format": "django-fixtures",
+  "exported_at": "2026-11-30T12:46:30.616143+00:00",
+  "tables": [
+    {
+      "model": "game.team",
+      "table": "game_team",
+      "file": "teams/data.json",
+      "count": 590,
+      "sha256": "47d5a800887b3368a8aa7705de4c9a6c840be62c0b70f9217844bb662b9f6724"
+    },
+    {
+      "model": "game.player",
+      "table": "game_player",
+      "file": "players/data.json",
+      "count": 189,
+      "sha256": "26495253f126d42bb0785b406c4c2cd382038bc1f6e043221ee3358ba58c96ef"
+    },
+    {
+      "model": "game.playerteamhistory",
+      "table": "game_playerteamhistory",
+      "file": "player_team_history/data.json",
+      "count": 1521,
+      "sha256": "eb662c35cf0cc0a2732fb34188bd28a4344b6456e02c6637fc9bde9581a595cf"
+    }
+  ]
+}

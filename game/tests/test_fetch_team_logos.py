@@ -9,8 +9,8 @@ from django.core.management import call_command, CommandError
 from django.test import TestCase, override_settings
 from PIL import Image
 
-from .logo import logo_path
-from .models import Team
+from ..logo import logo_path
+from ..models import Team
 
 
 class FetchTeamLogosTests(TestCase):

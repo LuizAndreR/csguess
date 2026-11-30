@@ -6,7 +6,7 @@ from io import StringIO
 from django.core.management import call_command, CommandError
 from django.test import TransactionTestCase
 
-from .models import Player, PlayerTeamHistory, Team
+from ..models import Player, PlayerTeamHistory, Team
 
 
 class ImportTeamHistoryTests(TransactionTestCase):

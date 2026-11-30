@@ -4,7 +4,7 @@ from django.test import SimpleTestCase, TestCase
 from django.urls import reverse
 from django.utils import timezone
 
-from .models import Player, Team
+from ..models import Player, Team
 
 
 def player(**kwargs):
@@ -133,9 +133,9 @@ import json
 
 from django.core.management import call_command
 
-from .models import DailyChallenge
-from .normalization import parse_activity, search_key
-from .services import (
+from ..models import DailyChallenge
+from ..normalization import parse_activity, search_key
+from ..services import (
     NoEligiblePlayers, compare, compare_sets, compare_year,
     ensure_daily_challenge, local_date,
 )
@@ -476,19 +476,19 @@ class TeamTests(TestCase):
         player(career_status="retired", source_id="r").save()
 
     def test_snapshot_exposes_team_name(self):
-        from .services import player_snapshot
+        from ..services import player_snapshot
         self.assertEqual(player_snapshot(make_player(1, team_name="FURIA"))["current_team"], "FURIA")
         self.assertEqual(player_snapshot(make_player(2, team_name=None))["current_team"], "No team")
 
     def test_renaming_team_updates_all_players(self):
-        from .services import eligible_players
+        from ..services import eligible_players
         a, b = make_player(1, team_name="Old"), make_player(2, team_name="Old")
         Team.objects.filter(name="Old").update(name="New")
         names = {data["current_team"] for _, data in eligible_players(Player.objects.filter(pk__in=[a.pk, b.pk]))}
         self.assertEqual(names, {"New"})
 
     def test_eligible_players_does_not_query_team_per_player(self):
-        from .services import eligible_players
+        from ..services import eligible_players
         for n in range(5):
             make_player(n, team_name=f"T{n}")
         with self.assertNumQueries(1):
@@ -556,11 +556,11 @@ from urllib.parse import quote
 
 from django.test import override_settings
 
-from .logo import (
+from ..logo import (
     BLUR_RADII, BLUR_STEP, NoEligibleTeams, attempts_to_next_level, blur_index,
     ensure_logo_challenge, eligible_teams, logo_path, render_logo,
 )
-from .models import TeamChallenge
+from ..models import TeamChallenge
 
 
 class LogoSettingsMixin:
@@ -691,14 +691,14 @@ class LogoChallengeTests(LogoSettingsMixin, TestCase):
     def test_command_creates_all_three_challenges(self):
         player = make_player(1)
         team = self.make_team("FURIA")
-        from .models import PlayerTeamHistory
+        from ..models import PlayerTeamHistory
         PlayerTeamHistory.objects.create(
             player=player, team=team, start_year=2020, start_month=1,
             is_current=True, source="test", source_entry_id="daily-command",
         )
         call_command("ensure_daily_challenge")
         self.assertEqual((DailyChallenge.objects.count(), TeamChallenge.objects.count()), (1, 1))
-        from .models import HistoryChallenge
+        from ..models import HistoryChallenge
         self.assertEqual(HistoryChallenge.objects.count(), 1)
 
     def test_command_creates_classic_even_if_logo_fails_but_exits_with_error(self):
