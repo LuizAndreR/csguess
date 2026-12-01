@@ -228,3 +228,6 @@ game_player_*.csv
 # Logos baixados por fetch_team_logos (gerados, de terceiros)
 game/team_logos/
 backups/
+
+# Script local para sortear o desafio de novo
+reroll.py
