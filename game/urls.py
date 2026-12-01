@@ -23,6 +23,7 @@ urlpatterns = [
     path("game/logo/image/", logo_views.image, name="logo-image"),
     path("game/logo/guesses/", logo_views.guesses, name="logo-guesses"),
     path("game/teams/search/", logo_views.team_search, name="team-search"),
+    path("game/teams/<int:team_id>/logo/", logo_views.team_logo, name="team-logo"),
     # Histórico: sem página HTML nesta etapa.
     path("game/history/", history_views.state, name="history"),
     path("game/history/players/search/", history_views.player_search, name="history-player-search"),

@@ -61,6 +61,28 @@
     }
   }
 
+  // Miniatura do logo ao lado do nome; some se o arquivo não carregar.
+  function teamMark(team) {
+    const mark = element("span", "team-mark");
+    const img = document.createElement("img");
+    img.alt = "";
+    img.loading = "lazy";
+    img.src = team.logo_url;
+    img.addEventListener("error", () => img.remove());
+    mark.append(img);
+    return mark;
+  }
+
+  // Preto e branco e espelhamento começam sempre ligados; não ficam salvas entre visitas.
+  for (const [id, cls] of [["toggle-color", "no-bw"], ["toggle-invert", "no-invert"]]) {
+    const button = $(id);
+    button.addEventListener("click", () => {
+      const on = button.getAttribute("aria-checked") !== "true";
+      button.setAttribute("aria-checked", String(on));
+      image.classList.toggle(cls, !on);
+    });
+  }
+
   // Tentativas, da mais recente para a mais antiga: errada em vermelho, certa em verde.
   function renderGuesses(guesses) {
     const items = [...guesses].sort((a, b) => b.number - a.number).map(guess => {
@@ -69,6 +91,7 @@
       const verdict = guess.correct ? "Correta" : "Errada";
       item.append(
         element("span", "number", `#${guess.number}`),
+        teamMark(guess.team),
         element("strong", null, guess.team.name),
         element("span", "verdict", verdict)
       );
@@ -101,8 +124,11 @@
 
   function showVictory(summary) {
     $("victory").hidden = !summary;
-    if (summary) $("victory-summary").textContent =
-      `Você acertou: ${summary.team.name}, em ${summary.attempts} ${summary.attempts === 1 ? "tentativa" : "tentativas"}. Volte no próximo desafio!`;
+    if (!summary) return;
+    $("victory-logo").replaceChildren(teamMark(summary.team));
+    $("victory-name").textContent = summary.team.name;
+    $("victory-summary").textContent =
+      `Você acertou em ${summary.attempts} ${summary.attempts === 1 ? "tentativa" : "tentativas"}. Volte no próximo desafio!`;
   }
 
   function setControls() {
@@ -169,7 +195,8 @@
       options = data.teams.slice(0, 10);
       list.replaceChildren();
       options.forEach((team, index) => {
-        const option = element("li", null, team.name);
+        const option = element("li");
+        option.append(teamMark(team), element("span", "team-name", team.name));
         option.id = `suggestion-${index}`;
         option.setAttribute("role", "option");
         option.setAttribute("aria-selected", "false");

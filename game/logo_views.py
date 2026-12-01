@@ -1,12 +1,12 @@
 """API e página do modo Logo. O progresso fica em cookie assinado próprio."""
-from django.http import HttpResponse, JsonResponse
+from django.http import FileResponse, HttpResponse, JsonResponse
 from django.conf import settings
 from django.shortcuts import render
 from django.views.decorators.csrf import ensure_csrf_cookie
 
 from .logo import (
     COOKIE_NAME, COOKIE_SALT, NoEligibleTeams, attempts_to_next_level, blur_index,
-    eligible_teams, ensure_logo_challenge, render_logo,
+    eligible_teams, ensure_logo_challenge, logo_path, render_logo,
 )
 from .models import TeamChallenge
 from .normalization import search_key
@@ -46,7 +46,7 @@ def save(response, request, challenge, teams):
 
 def public_team(team):
     # Nunca inclui a foto: o logo só sai embaçado pelo endpoint de imagem.
-    return {"id": team.pk, "name": team.name}
+    return {"id": team.pk, "name": team.name, "logo_url": f"/game/teams/{team.pk}/logo/"}
 
 
 def image_state(challenge, teams):
@@ -133,6 +133,20 @@ def team_search(request):
 
     results.sort(key=lambda item: item[0])
     return JsonResponse({"teams": [data for _, data in results[:10]]})
+
+
+@endpoint("GET")
+def team_logo(request, team_id):
+    # Miniatura para a lista de sugestões; só equipes jogáveis, nunca a imagem embaçada do desafio.
+    team = next((team for team in eligible_teams() if team.pk == team_id), None)
+    if team is None:
+        raise APIError("logo_unavailable", "Logo indisponível.", 404)
+    try:
+        response = FileResponse(logo_path(team).open("rb"), content_type="image/png")
+    except OSError:
+        raise APIError("logo_unavailable", "Logo indisponível.", 404)
+    response["Cache-Control"] = "public, max-age=86400"
+    return response
 
 
 @endpoint("POST")

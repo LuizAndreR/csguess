@@ -789,7 +789,7 @@ class LogoAPITests(LogoSettingsMixin, TestCase):
         body = response.json()
         self.assertEqual(response.status_code, 201)
         self.assertEqual((body["correct"], body["number"], body["state"]), (False, 1, "in_progress"))
-        self.assertEqual(body["team"], {"id": self.others[0].pk, "name": "Time 00"})
+        self.assertEqual(body["team"], {"id": self.others[0].pk, "name": "Time 00", "logo_url": f"/game/teams/{self.others[0].pk}/logo/"})
         self.assertNotIn(self.SECRET, response.content.decode())
 
     def test_blur_gets_lighter_every_ten_attempts(self):
@@ -809,7 +809,7 @@ class LogoAPITests(LogoSettingsMixin, TestCase):
         win = self.guess(self.secret.pk)
         body = win.json()
         self.assertEqual((win.status_code, body["correct"], body["state"]), (201, True, "completed"))
-        self.assertEqual(body["victory"], {"team": {"id": self.secret.pk, "name": self.SECRET}, "attempts": 2})
+        self.assertEqual(body["victory"], {"team": {"id": self.secret.pk, "name": self.SECRET, "logo_url": f"/game/teams/{self.secret.pk}/logo/"}, "attempts": 2})
         self.assertEqual(self.image().content, render_logo(self.secret, len(BLUR_RADII) - 1))
         self.assertEqual(self.guess(self.others[1].pk).json()["error"]["code"], "match_completed")
 
@@ -845,7 +845,13 @@ class LogoAPITests(LogoSettingsMixin, TestCase):
         self.assertTrue(all(n.startswith("Time") for n in names("time")))
         self.assertEqual(self.client.get(url, {"q": "a"}).status_code, 400)
         self.assertEqual(self.client.get(url, {"q": "a" * 101}).status_code, 400)
-        self.assertEqual(set(self.client.get(url, {"q": "time"}).json()["teams"][0]), {"id", "name"})
+        self.assertEqual(set(self.client.get(url, {"q": "time"}).json()["teams"][0]), {"id", "name", "logo_url"})
+
+    def test_team_logo_thumbnail_only_for_playable_teams(self):
+        ghost = self.make_team("Fantasma", logo=False)
+        ok = self.client.get(reverse("game:team-logo", args=[self.others[0].pk]))
+        self.assertEqual((ok.status_code, ok["Content-Type"]), (200, "image/png"))
+        self.assertEqual(self.client.get(reverse("game:team-logo", args=[ghost.pk])).status_code, 404)
 
     def test_search_ignores_teams_without_local_logo(self):
         self.make_team("Fantasma", logo=False)

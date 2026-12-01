@@ -2,8 +2,8 @@
 {% load static %}
 {% block title %}CSGuess — Logo{% endblock %}
 {% block scripts %}
-<link rel="stylesheet" href="{% static 'game/css/logo.css' %}?v=2">
-<script src="{% static 'game/js/logo.js' %}?v=1" defer></script>
+<link rel="stylesheet" href="{% static 'game/css/logo.css' %}?v=5">
+<script src="{% static 'game/js/logo.js' %}?v=4" defer></script>
 {% endblock %}
 {% block content %}
 <main
@@ -23,6 +23,10 @@
   <figure class="logo-stage block">
     <img id="logo-image" width="480" height="300" alt="Logo da equipe do dia, desfocado" hidden>
     <p id="logo-loading" class="logo-loading">Carregando…</p>
+    <div class="logo-tools" role="group" aria-label="Ajustes da imagem">
+      <button type="button" id="toggle-color" class="switch" role="switch" aria-checked="true"><span class="track" aria-hidden="true"></span>Preto e branco</button>
+      <button type="button" id="toggle-invert" class="switch" role="switch" aria-checked="true"><span class="track" aria-hidden="true"></span>Espelhar</button>
+    </div>
     <figcaption id="blur-note" class="blur-note" role="status" aria-live="polite"></figcaption>
   </figure>
 
@@ -50,14 +54,15 @@
   </section>
 
   <p id="game-message" class="game-message block" role="status" aria-live="polite">Carregando o desafio…</p>
-  <section id="victory" class="victory block" aria-labelledby="victory-title" hidden>
-    <h2 id="victory-title">Na mira, em cheio!</h2>
-    <p id="victory-summary"></p>
-  </section>
-
   <section class="block" aria-label="Tentativas">
     <ol id="guesses" class="guess-list" reversed></ol>
     <p id="empty-board" class="empty-board">Escolha uma equipe para começar.</p>
+  </section>
+
+  <section id="victory" class="victory block" aria-labelledby="victory-title" hidden>
+    <h2 id="victory-title">Na mira, em cheio!</h2>
+    <div class="victory-team"><span id="victory-logo"></span><strong id="victory-name"></strong></div>
+    <p id="victory-summary"></p>
   </section>
 
   <section class="legend block" aria-label="Legenda das tentativas">
