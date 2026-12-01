@@ -4,17 +4,22 @@ from django.test import SimpleTestCase, TestCase
 from django.urls import reverse
 from django.utils import timezone
 
-from ..models import Player, Team
+from ..models import Player, PlayerPhoto, Team
 
 
 def player(**kwargs):
+    url = kwargs.pop("photo_url", "")
     data = {"nick": "teste", "name": "João 测试", "source": "liquipedia:counterstrike", "source_id": "Jogador", "is_major_winner": False}
     data.update(kwargs)
+    if url:
+        data["photo"] = PlayerPhoto(source_url=url)
     return Player(**data)
 
 
 class PlayerValidationTests(SimpleTestCase):
     def validate(self, instance):
+        if instance.photo is not None:
+            instance.photo.full_clean(validate_unique=False, validate_constraints=False)
         instance.full_clean(validate_unique=False, validate_constraints=False)
 
     def test_nationalities_normalized(self):
@@ -48,7 +53,7 @@ class PlayerValidationTests(SimpleTestCase):
         self.assertEqual(second.nationalities, [])
         self.assertEqual(second.roles, [])
         self.assertEqual(second.career_status, Player.CareerStatus.UNKNOWN)
-        for field in ("years_active", "photo_url", "source_url"):
+        for field in ("years_active", "source_url"):
             self.assertEqual(getattr(second, field), "")
         self.assertIsNone(second.source_collected_at)
 
@@ -67,7 +72,7 @@ class PlayerValidationTests(SimpleTestCase):
             self.validate(player(career_status="benched"))
 
     def test_optional_text_uses_empty_string_not_null(self):
-        for field in ("years_active", "photo_url", "source_url"):
+        for field in ("years_active", "source_url"):
             with self.subTest(field=field), self.assertRaises(ValidationError):
                 self.validate(player(**{field: None}))
 
@@ -219,6 +224,10 @@ def make_player(n, **kwargs):
     if team_name and "team" not in data:
         data["team"] = Team.objects.get_or_create(name=team_name)[0]
     p = player(**data)
+    if p.photo is not None and p.photo.pk is None:
+        photo = p.photo
+        photo.save()
+        p.photo = photo
     p.save()
     return p
 

@@ -76,7 +76,10 @@ class Player(models.Model):
         blank=True
     )
     is_major_winner = models.BooleanField("campeão de Major como jogador")
-    photo_url = models.URLField("URL da foto", max_length=4096, blank=True)
+    photo = models.OneToOneField(
+        "PlayerPhoto", verbose_name="foto", null=True, blank=True,
+        on_delete=models.PROTECT, related_name="owner",
+    )
 
     source = models.CharField("fonte", max_length=150)
     source_id = models.TextField("identificador na fonte")
@@ -111,7 +114,7 @@ class Player(models.Model):
         super().clean()
         errors = {}
 
-        for field in ("years_active", "photo_url", "source_url"):
+        for field in ("years_active", "source_url"):
             if getattr(self, field) is None:
                 errors[field] = ["Use uma string vazia para informação ausente."]
 
@@ -143,6 +146,19 @@ class Player(models.Model):
     def save(self, *args, **kwargs):
         self.full_clean()
         return super().save(*args, **kwargs)
+
+
+class PlayerPhoto(models.Model):
+    image = models.BinaryField("foto WebP", null=True, blank=True)
+    source_url = models.URLField("URL usada no download", max_length=4096)
+    sha256 = models.CharField(max_length=64, blank=True)
+    width = models.PositiveSmallIntegerField(null=True, blank=True)
+    height = models.PositiveSmallIntegerField(null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        verbose_name = "foto do jogador"
+        verbose_name_plural = "fotos dos jogadores"
 
 
 class PlayerTeamHistory(models.Model):

@@ -10,6 +10,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from .models import DailyChallenge, Player
+from .player_photos import photo_url
 from .normalization import normalize_team, parse_activity
 from .validators import validate_nationalities, validate_roles
 
@@ -70,7 +71,7 @@ def player_snapshot(player):
         "nick": player.nick,
         "name": player.name,
         "display_name": " ".join(player.name.split()[:2]),
-        "photo_url": player.photo_url,
+        "photo_url": photo_url(player.pk) if player.photo_id else "",
         "nationalities": sorted(code.upper() for code in player.nationalities),
         "career_status": player.career_status,
         "current_team": team,

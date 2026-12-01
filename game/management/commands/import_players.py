@@ -6,11 +6,12 @@ from pathlib import Path
 import tempfile
 
 from django.core.exceptions import ValidationError
+from django.core.validators import URLValidator
 from django.core.management.base import BaseCommand, CommandError
 from django.db import connection, transaction
 from django.utils import timezone
 
-from game.models import Player, Team
+from game.models import Player, PlayerPhoto, Team
 from game.normalization import NO_TEAM, normalize_team
 
 
@@ -56,6 +57,13 @@ def parse_document(document):
         if any(any(staff in role.casefold() for staff in STAFF_ROLES) for role in row["roles"]):
             raise CommandError(f"{prefix}: cargo de staff não pode ser importado como função de jogador")
         values = dict(row)
+        if not isinstance(values["photo_url"], str):
+            raise CommandError(f"{prefix}: photo_url deve ser texto, vazio quando ausente")
+        if values["photo_url"]:
+            try:
+                URLValidator()(values["photo_url"])
+            except ValidationError:
+                raise CommandError(f"{prefix}: photo_url inválida") from None
         if values["source_collected_at"] is not None:
             try:
                 date = datetime.fromisoformat(values["source_collected_at"])
@@ -111,11 +119,19 @@ class Command(BaseCommand):
                     cursor.execute("SET TRANSACTION READ ONLY")
             before = Player.objects.count()
             for values in records:
-                query = Player.objects if options["dry_run"] else Player.objects.select_for_update()
+                query = Player.objects.select_related("photo").defer("photo__image")
+                if not options["dry_run"]:
+                    query = query.select_for_update(of=("self",))
                 existing = query.filter(source=values["source"], source_id=values["source_id"]).first()
                 instance = existing or Player()
                 values = dict(values)
                 team_name = values.pop("current_team")
+                incoming_url = values.pop("photo_url")
+                current_photo = instance.photo if instance.photo_id else None
+                current_url = current_photo.source_url if current_photo else ""
+                photo = current_photo if incoming_url == current_url else (
+                    PlayerPhoto(source_url=incoming_url) if incoming_url else None
+                )
                 team = None
                 if team_name != NO_TEAM:
                     team = Team.objects.filter(name=team_name).first()
@@ -123,14 +139,22 @@ class Command(BaseCommand):
                         team = Team(name=team_name)
                         if not options["dry_run"]:
                             team.save()
-                changed = (instance.current_team != team_name
+                changed = (instance.current_team != team_name or current_url != incoming_url
                            or any(getattr(instance, field) != value for field, value in values.items()))
                 for field, value in values.items():
                     setattr(instance, field, value)
                 instance.team = team
+                instance.photo = photo
                 try:
                     # Na simulação a equipe nova não existe no banco; ela é validada ao criar.
-                    instance.full_clean(exclude=["team"] if team is not None and team.pk is None else None)
+                    excluded = []
+                    if team is not None and team.pk is None:
+                        excluded.append("team")
+                    if photo is not None:
+                        photo.full_clean()
+                        if photo.pk is None:
+                            excluded.append("photo")
+                    instance.full_clean(exclude=excluded)
                 except ValidationError as exc:
                     raise CommandError(f"{values['source']} / {values['source_id']}: {exc.message_dict}") from exc
                 action = "created" if existing is None else "updated" if changed else "unchanged"
@@ -138,6 +162,10 @@ class Command(BaseCommand):
             # Todos os registros são validados antes da primeira gravação.
             for instance, action in changes:
                 if not options["dry_run"] and action != "unchanged":
+                    photo = instance.photo
+                    if photo is not None and photo.pk is None:
+                        photo.save()
+                        instance.photo = photo
                     instance.save()
             after = Player.objects.count()
         report = {"schema_version": 2, "input": str(path), "dry_run": options["dry_run"],

@@ -1,6 +1,6 @@
 from django.urls import path
 
-from . import history_views, logo_views, views
+from . import history_views, logo_views, player_photos, views
 
 app_name = "game"
 urlpatterns = [
@@ -17,6 +17,7 @@ urlpatterns = [
     path("game/classic/guesses/", views.guesses, name="guesses"),
     path("game/classic/players/<int:player_id>/team-logo/", views.classic_team_logo, name="classic-team-logo"),
     path("game/players/search/", views.player_search, name="player-search"),
+    path("game/players/<int:player_id>/photo/", player_photos.serve_photo, name="player-photo"),
 
     # Modo Logo.
     path("game/logo/", logo_views.state, name="logo"),

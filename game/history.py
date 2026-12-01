@@ -9,6 +9,7 @@ from django.db import connection, transaction
 
 from .models import HistoryChallenge, Player, PlayerTeamHistory
 from .services import local_date
+from .player_photos import photo_url
 
 logger = logging.getLogger(__name__)
 CHALLENGE_LOCK = 731946218
@@ -59,7 +60,7 @@ def public_passage(passage):
 
 def public_player(player):
     return {"id": player.pk, "nick": player.nick, "name": " ".join(player.name.split()[:2]),
-            "photo_url": player.photo_url}
+            "photo_url": photo_url(player.pk) if player.photo_id else ""}
 
 
 @transaction.atomic

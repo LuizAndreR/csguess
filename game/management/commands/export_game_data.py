@@ -8,14 +8,14 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import connection, transaction
 from django.utils import timezone
 
-from game.models import Team, Player, PlayerTeamHistory
+from game.models import Team, Player, PlayerTeamHistory, PlayerPhoto
 from .import_players import atomic_report
 
-TABLES = ((Team, "teams"), (Player, "players"), (PlayerTeamHistory, "player_team_history"))
+TABLES = ((Team, "teams"), (PlayerPhoto, "player_photos"), (Player, "players"), (PlayerTeamHistory, "player_team_history"))
 
 
 class Command(BaseCommand):
-    help = "Exporta Team, Player e PlayerTeamHistory do PostgreSQL local, sem alterar o banco."
+    help = "Exporta os cadastros e fotos do PostgreSQL local, sem alterar o banco."
 
     def add_arguments(self, parser):
         parser.add_argument("--output", type=Path, default=Path("data"))

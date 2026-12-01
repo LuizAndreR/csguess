@@ -12,7 +12,7 @@ from django.urls import reverse
 
 from ..history import (COOKIE_NAME, NoHistoryCandidates, ensure_history_challenge,
                       public_passage, team_abbreviation, valid_passages)
-from ..models import DailyChallenge, HistoryChallenge, Player, PlayerTeamHistory, Team
+from ..models import DailyChallenge, HistoryChallenge, Player, PlayerPhoto, PlayerTeamHistory, Team
 from ..services import ensure_daily_challenge, local_date
 
 
@@ -20,7 +20,7 @@ def player(n=1, **values):
     return Player.objects.create(**{
         "nick": f"Player{n}", "name": f"Nome Sobrenome Completo{n}", "source": "test", "source_id": str(n),
         "nationalities": ["BR"], "roles": ["rifle"], "career_status": "active",
-        "years_active": "2010 – Present", "photo_url": f"https://example.com/p{n}.png", "is_major_winner": False,
+        "years_active": "2010 – Present", "photo": PlayerPhoto.objects.create(source_url=f"https://example.com/p{n}.png"), "is_major_winner": False,
         **values,
     })
 
@@ -152,7 +152,7 @@ class HistoryAPITests(TestCase):
         self.assertEqual(data["attempts"], 0)
         self.assertEqual(data["history"][0]["team"]["abbreviation"], "SK")
         self.assertEqual(set(data["history"][0]), {"team", "start_year", "start_month", "end_year", "end_month", "is_current", "condition"})
-        for value in (self.secret.nick, self.secret.name, self.secret.photo_url, '"JP"', '"secret_player"', '"source_id"'):
+        for value in (self.secret.nick, self.secret.name, self.secret.photo.source_url, '"JP"', '"secret_player"', '"source_id"'):
             self.assertNotIn(value, response.content.decode())
         self.assertNotIn("victory", data)
         self.assertNotIn("value", data["hints"]["nationalities"])

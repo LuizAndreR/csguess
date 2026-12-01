@@ -9,6 +9,7 @@ from django.views.decorators.csrf import ensure_csrf_cookie
 from .history import (COOKIE_NAME, COOKIE_SALT, HINT_LIMITS, NoHistoryCandidates,
                       ensure_history_challenge, public_passage, public_player, valid_passages)
 from .models import Player, PlayerTeamHistory
+from .player_photos import stored_player_data
 from .normalization import search_key
 from .progress import read_progress, read_revealed_hints, write_progress
 from .services import local_date, next_rollover
@@ -62,7 +63,7 @@ def state_data(challenge, players, hints):
             "next_rollover": next_rollover(challenge.date), "attempts": len(players),
             "state": "completed" if solved else "in_progress", "hints": hint_state(challenge, players, hints)}
     if solved:
-        data["victory"] = {"player": {k: challenge.secret_snapshot[k] for k in ("id", "nick", "name", "photo_url")},
+        data["victory"] = {"player": stored_player_data({k: challenge.secret_snapshot[k] for k in ("id", "nick", "name", "photo_url")}),
                            "attempts": len(players)}
     return data
 

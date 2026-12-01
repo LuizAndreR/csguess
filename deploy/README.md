@@ -8,7 +8,7 @@ No [Neon](https://console.neon.tech/), crie um projeto PostgreSQL 17. Escolha um
 
 ## 2. Levar os dados locais para o Neon
 
-O banco novo começa vazio. Migrations criam tabelas, mas não cadastram jogadores. Os dados tratados estão em `data/`, separados por tabela. Para atualizar o snapshot a partir do PostgreSQL local, com Docker Desktop ligado e sem `DATABASE_URL` exportada no terminal:
+O banco novo começa vazio. Migrations criam tabelas, mas não cadastram jogadores. Os dados tratados estão em `data/`, separados por tabela, incluindo as fotos dos jogadores. Para atualizar o snapshot a partir do PostgreSQL local, com Docker Desktop ligado e sem `DATABASE_URL` exportada no terminal:
 
 ```bash
 .venv/bin/python manage.py export_game_data --output data
@@ -32,7 +32,7 @@ if not connection.settings_dict['HOST'].endswith('.neon.tech'):
 with transaction.atomic():
     if any(model.objects.exists() for model in (Team, Player, PlayerTeamHistory)):
         raise RuntimeError('Banco já contém dados; importação interrompida.')
-    call_command('loaddata', 'data/teams/data.json', 'data/players/data.json', 'data/player_team_history/data.json')
+    call_command('loaddata', 'data/teams/data.json', 'data/player_photos/data.json', 'data/players/data.json', 'data/player_team_history/data.json')
 print('Dados importados:', Team.objects.count(), Player.objects.count(), PlayerTeamHistory.objects.count())
 PY
   [ "$?" -eq 0 ] || exit 1
@@ -41,6 +41,8 @@ PY
 ```
 
 Isso preserva IDs, relacionamentos, URLs e flags do snapshot. Não transfere desafios de teste, sessões ou usuários do Admin. Os JSONs de `data/` podem ser versionados; credenciais e backups completos ficam fora do Git. Para importar futuramente em banco preenchido, faça backup e planeje a atualização separadamente.
+
+O jogador guarda `photo_id`, uma referência única à tabela de fotos, onde ficam a imagem e sua URL de origem; o Django entrega os bytes pelo site com cache HTTP. A exportação inclui as imagens em Base64. Não dependem do disco temporário do Render nem de downloads na inicialização. As logos dos times continuam no mecanismo anterior. Se já aplicou migrations no Neon, aplique novamente a nova migrations `0017_playerphoto` e `0018_player_photo_reference` antes de importar as quatro fixtures.
 
 ## 3. Criar o serviço no Render
 

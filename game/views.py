@@ -13,6 +13,7 @@ from django.utils.cache import patch_vary_headers
 
 from .models import DailyChallenge, Player
 from .progress import read_progress, write_progress
+from .player_photos import stored_player_data
 from .normalization import search_key
 from .services import (NoEligiblePlayers, available_hints, compare, eligible_players,
                        ensure_daily_challenge, local_date, next_rollover)
@@ -111,7 +112,7 @@ def guess_result(chosen, challenge, number):
 
 def victory(challenge, players):
     if challenge.secret_player_id in players:
-        return {"player": challenge.secret_snapshot, "attempts": len(players)}
+        return {"player": stored_player_data(challenge.secret_snapshot), "attempts": len(players)}
     return None
 
 
