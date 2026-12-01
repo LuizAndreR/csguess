@@ -16,6 +16,7 @@ staticfiles
 *.log
 node_modules
 attachments
-game/team_logos
+game/team_logos/*
+!game/team_logos/58ccff81d8e08c8efcba.png
 backups
 reports

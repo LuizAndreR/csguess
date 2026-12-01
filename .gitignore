@@ -226,7 +226,9 @@ __marimo__/
 game_player_*.csv
 
 # Logos baixados por fetch_team_logos (gerados, de terceiros)
-game/team_logos/
+game/team_logos/*
+# Exceção: logo corrigido à mão (The MongolZ), versionado no repositório
+!game/team_logos/58ccff81d8e08c8efcba.png
 backups/
 
 # Script local para sortear o desafio de novo

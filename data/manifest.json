@@ -8,7 +8,7 @@
       "table": "game_team",
       "file": "teams/data.json",
       "count": 590,
-      "sha256": "47d5a800887b3368a8aa7705de4c9a6c840be62c0b70f9217844bb662b9f6724"
+      "sha256": "e38026e186163c6c2973787fa13927748933e4032064360c4af2c0aa4a60fe03"
     },
     {
       "model": "game.player",
