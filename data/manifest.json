@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "format": "django-fixtures",
-  "exported_at": "2026-12-01T14:13:07.803750+00:00",
+  "exported_at": "2026-12-02T11:21:00.260856+00:00",
   "tables": [
     {
       "model": "game.team",
@@ -22,14 +22,14 @@
       "table": "game_player",
       "file": "players/data.json",
       "count": 189,
-      "sha256": "2eee932a24334c0ffe41da9ec0edd2ffe26d33f94a7b7e04c4b91507aba13532"
+      "sha256": "ea6f5bc85c2dc069e53f6eecb9f70d89081b4ae5f8492792c5b934c136605853"
     },
     {
       "model": "game.playerteamhistory",
       "table": "game_playerteamhistory",
       "file": "player_team_history/data.json",
       "count": 1521,
-      "sha256": "eb662c35cf0cc0a2732fb34188bd28a4344b6456e02c6637fc9bde9581a595cf"
+      "sha256": "bfb0200374c430cc0b7218c5858f9078c0b753ad343737bd39b53208201bfad1"
     }
   ]
 }

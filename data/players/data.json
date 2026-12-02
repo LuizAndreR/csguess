@@ -876,7 +876,7 @@
         "SE"
       ],
       "career_status": "active",
-      "team": null,
+      "team": 3,
       "roles": [
         "igl"
       ],
@@ -2044,8 +2044,7 @@
       "career_status": "active",
       "team": 9,
       "roles": [
-        "rifle",
-        "awp"
+        "rifle"
       ],
       "years_active": "2018 – Present",
       "is_major_winner": false,
@@ -2198,8 +2197,7 @@
       "career_status": "active",
       "team": 9,
       "roles": [
-        "rifle",
-        "awp"
+        "rifle"
       ],
       "years_active": "2018 – Present",
       "is_major_winner": false,

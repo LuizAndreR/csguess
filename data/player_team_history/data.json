@@ -20551,9 +20551,9 @@
       "team": 421,
       "start_year": 2026,
       "start_month": 1,
-      "end_year": null,
-      "end_month": null,
-      "is_current": true,
+      "end_year": 2026,
+      "end_month": 1,
+      "is_current": false,
       "condition_original": "Inactive",
       "source": "csguess-collector:team-history",
       "source_entry_id": "da8ca44e-6645-4efe-b7f3-7061a96dca81"
