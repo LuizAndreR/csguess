@@ -394,8 +394,8 @@
     $("game-hints").hidden = !playing;
 
     for (const [key, field, threshold] of [
-      ["nationality", "nationalities", 10],
-      ["team", "current_team", 15]
+      ["nationality", "nationalities", 5],
+      ["team", "current_team", 10]
     ]) {
       const unlocked = playing && Object.hasOwn(hints, field);
       const revealed = unlocked && revealedHints.has(key);

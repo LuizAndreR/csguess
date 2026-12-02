@@ -2,7 +2,7 @@
 
 Jogo diário de adivinhação sobre Counter-Strike, com três modos:
 
-- **Clássico:** descubra o jogador comparando nacionalidade, time, funções e outras características. Dicas opcionais são liberadas após 10 e 15 erros.
+- **Clássico:** descubra o jogador comparando nacionalidade, time, funções e outras características. Dicas opcionais são liberadas após 5 e 10 erros.
 - **Logo:** descubra a equipe pelo escudo desfocado, que fica mais nítido a cada 10 tentativas.
 - **Histórico:** descubra o jogador pelas equipes em que passou.
 

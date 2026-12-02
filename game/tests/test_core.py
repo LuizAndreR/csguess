@@ -315,6 +315,31 @@ class ClassicAPITests(TestCase):
         self.assertEqual(response.status_code, 503)
         self.assertEqual(response.json()["error"]["code"], "challenge_unavailable")
 
+    def test_hints_unlock_after_five_and_ten_errors_and_disappear_after_winning(self):
+        self.client.get(reverse("game:classic"))
+        for number in range(1, 11):
+            wrong = make_player(number + 2)
+            response = self.guess(wrong.pk)
+            self.assertEqual(response.status_code, 201)
+            expected = set()
+            if number >= 5:
+                expected.add("nationalities")
+            if number >= 10:
+                expected.add("current_team")
+            self.assertEqual(set(response.json().get("hints", {})), expected)
+            restored = self.client.get(reverse("game:classic")).json()
+            self.assertEqual(set(restored.get("hints", {})), expected)
+            if number == 4:
+                self.assertEqual(self.guess(wrong.pk).status_code, 409)
+                self.assertEqual(self.guess(999999).status_code, 400)
+                restored = self.client.get(reverse("game:classic")).json()
+                self.assertEqual(len(restored["guesses"]), 4)
+                self.assertNotIn("hints", restored)
+        self.assertEqual(restored["hints"]["nationalities"], self.secret.nationalities)
+        self.assertEqual(restored["hints"]["current_team"], self.secret.current_team)
+        self.assertNotIn("hints", self.guess(self.secret.pk).json())
+        self.assertNotIn("hints", self.client.get(reverse("game:classic")).json())
+
     def test_method_not_allowed(self):
         self.assertEqual(self.client.post(reverse("game:classic")).status_code, 405)
         self.assertEqual(self.client.get(reverse("game:guesses")).status_code, 405)

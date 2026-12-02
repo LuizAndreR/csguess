@@ -39,9 +39,9 @@ def available_hints(challenge, players):
         return {}
 
     hints = {}
-    if len(players) >= 10:
+    if len(players) >= 5:
         hints["nationalities"] = challenge.secret_snapshot["nationalities"]
-    if len(players) >= 15:
+    if len(players) >= 10:
         hints["current_team"] = normalize_team(challenge.secret_snapshot["current_team"])
 
     return hints
