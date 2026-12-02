@@ -8,41 +8,27 @@ No [Neon](https://console.neon.tech/), crie um projeto PostgreSQL 17. Escolha um
 
 ## 2. Levar os dados locais para o Neon
 
-O banco novo começa vazio. Migrations criam tabelas, mas não cadastram jogadores. Os dados tratados estão em `data/`, separados por tabela, incluindo as fotos dos jogadores. Para atualizar o snapshot a partir do PostgreSQL local, com Docker Desktop ligado e sem `DATABASE_URL` exportada no terminal:
+Os JSONs revisados de `data/` são a carga inicial (fixtures). Use os arquivos já versionados; não é necessário exportar novamente o banco local para publicar essas correções.
+
+No terminal, na raiz do projeto, confira a importação sem gravar:
 
 ```bash
-.venv/bin/python manage.py export_game_data --output data
+.venv/bin/python deploy/seed_neon.py --dry-run
 ```
 
-Em um subshell, informe a conexão **direta** sem colocá-la no histórico do terminal. O processo cria as tabelas e só importa se as três tabelas do jogo estiverem vazias. Não use este procedimento para atualizar um banco já em uso.
+Quando solicitado, cole somente a URL PostgreSQL **direta** do Neon (Connection pooling desligado) e pressione Enter. O texto fica invisível. O script confere o destino, os hashes/contagens das fixtures, se as tabelas estão vazias e se há migrations pendentes. O dry-run não aplica migrations nem importa dados.
+
+Se o dry-run concluir sem erros, aplique:
 
 ```bash
-(
-  read -r -s -p 'URL direta do Neon: ' DATABASE_URL
-  printf '\n'
-  [ -n "$DATABASE_URL" ] || exit 1
-  export DATABASE_URL
-  .venv/bin/python manage.py migrate --noinput || exit 1
-  .venv/bin/python manage.py shell <<'PY'
-from django.core.management import call_command
-from django.db import connection, transaction
-from game.models import Team, Player, PlayerTeamHistory
-if not connection.settings_dict['HOST'].endswith('.neon.tech'):
-    raise RuntimeError('Destino não é Neon; importação interrompida.')
-with transaction.atomic():
-    if any(model.objects.exists() for model in (Team, Player, PlayerTeamHistory)):
-        raise RuntimeError('Banco já contém dados; importação interrompida.')
-    call_command('loaddata', 'data/teams/data.json', 'data/player_photos/data.json', 'data/players/data.json', 'data/player_team_history/data.json')
-print('Dados importados:', Team.objects.count(), Player.objects.count(), PlayerTeamHistory.objects.count())
-PY
-  [ "$?" -eq 0 ] || exit 1
-  .venv/bin/python manage.py createsuperuser
-)
+.venv/bin/python deploy/seed_neon.py --apply
 ```
 
-Isso preserva IDs, relacionamentos, URLs e flags do snapshot. Não transfere desafios de teste, sessões ou usuários do Admin. Os JSONs de `data/` podem ser versionados; credenciais e backups completos ficam fora do Git. Para importar futuramente em banco preenchido, faça backup e planeje a atualização separadamente.
+O script pede a conexão novamente, aplica migrations pendentes (incluindo as das fotos), carrega as quatro fixtures em uma transação e confere contagens e integridade das imagens. Se a carga falhar, os registros dessa carga são revertidos; migrations já concluídas permanecem aplicadas. IDs, fotos e relacionamentos são preservados. Se qualquer tabela de cadastro já tiver dados, o script interrompe a operação e não sobrescreve registros. Não há opção de limpar o banco automaticamente.
 
-O jogador guarda `photo_id`, uma referência única à tabela de fotos, onde ficam a imagem e sua URL de origem; o Django entrega os bytes pelo site com cache HTTP. A exportação inclui as imagens em Base64. Não dependem do disco temporário do Render nem de downloads na inicialização. As logos dos times continuam no mecanismo anterior. Se já aplicou migrations no Neon, aplique novamente a nova migrations `0017_playerphoto` e `0018_player_photo_reference` antes de importar as quatro fixtures.
+A URL vale somente durante esse processo; não é escrita no `.env` nem em arquivos do repositório. O PostgreSQL local não é usado como destino desse comando. Não rode a carga inicial automaticamente em cada deploy. Usuários do Admin e desafios diários não fazem parte das fixtures; o usuário Admin será criado separadamente, e o site gera os desafios.
+
+O jogador guarda `photo_id`, uma referência única à tabela de fotos, onde ficam a imagem e sua URL de origem; o Django entrega os bytes pelo site com cache HTTP. A exportação inclui as imagens em Base64. Não dependem do disco temporário do Render nem de downloads na inicialização. As logos dos times continuam no mecanismo anterior. O comando `seed_neon.py --apply` aplica automaticamente as migrations `0017_playerphoto` e `0018_player_photo_reference`, quando ainda estiverem pendentes.
 
 ## 3. Criar o serviço no Render
 

@@ -17,7 +17,9 @@ Para atualizar, com o PostgreSQL local ligado e configurado:
 .venv/bin/python manage.py export_game_data --output data
 ```
 
-Para restaurar em um **banco novo e vazio**, configurado no ambiente de destino:
+Para a carga inicial no **Neon**, use `.venv/bin/python deploy/seed_neon.py --dry-run` e depois `--apply`; o script pede a URL direta e impede sobrescrita de cadastros existentes.
+
+Para restaurar manualmente em um **banco novo e vazio**, configurado no ambiente de destino:
 
 ```bash
 .venv/bin/python manage.py migrate --noinput
