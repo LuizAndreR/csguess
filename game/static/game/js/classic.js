@@ -22,10 +22,10 @@
     unknown: "Desconhecido"
   };
   const directions = {
-    up: ["↑", "O ano secreto é posterior"],
-    down: ["↓", "O ano secreto é anterior"],
-    ongoing: ["∞", "O período secreto segue em andamento"],
-    ended: ["■", "O período secreto tem fim definido"]
+    up: ["dateUpIcon", "O ano secreto é posterior"],
+    down: ["dateDownIcon", "O ano secreto é anterior"],
+    ongoing: ["dateEndedIcon", "O período secreto segue em andamento"],
+    ended: ["dateEndedIcon", "O período secreto tem fim definido"]
   };
   const regionNames = typeof Intl.DisplayNames === "function" ? new Intl.DisplayNames(["pt-BR"], {
     type: "region"
@@ -136,21 +136,17 @@
 
   function roles(values) {
     const container = element("div", "role-list");
+    const labels = { rifle: "Rifle", awp: "AWP", igl: "IGL" };
     for (const value of values) {
-      if (value === "rifle") {
-        const icon = element("img", "role-icon");
-        icon.src = root.dataset.rifleIcon;
-        icon.alt = "Rifle";
-        icon.width = 20;
-        icon.height = 20;
-        container.append(icon);
-      } else {
-        const name = value === "awp" ? "AWP" : "IGL";
-        const icon = element("span", "role-emoji", value === "awp" ? "🎯" : "🧠");
-        icon.setAttribute("role", "img");
-        icon.setAttribute("aria-label", name);
-        container.append(icon);
-      }
+      const name = labels[value];
+      if (!name) continue;
+      const icon = element("img", "role-icon");
+      icon.src = root.dataset[`${value}Icon`];
+      icon.alt = name;
+      icon.title = name;
+      icon.width = 20;
+      icon.height = 20;
+      container.append(icon);
     }
     return container;
   }
@@ -165,9 +161,17 @@
       const segment = element("span",
         `activity-year ${statuses[result.status] ? result.status : ""}`);
       segment.append(element("span", null, parts[index]));
-      const [symbol, description] = result.status === "correct" ? ["✓", "Correto"] : (
+      const [iconKey, description] = result.status === "correct" ? ["dateCorrectIcon", "Correto"] : (
         directions[result.direction] || ["", "Diferente"]);
-      const indicator = element("span", "activity-indicator", symbol);
+      const indicator = iconKey
+        ? element("img", "activity-indicator activity-icon")
+        : element("span", "activity-indicator");
+      if (iconKey) {
+        indicator.src = root.dataset[iconKey];
+        indicator.alt = "";
+        indicator.width = 14;
+        indicator.height = 14;
+      }
       indicator.setAttribute("aria-hidden", "true");
       segment.append(indicator, accessible(
         `${index === 0 ? "Início" : "Fim"}: ${description}.`));

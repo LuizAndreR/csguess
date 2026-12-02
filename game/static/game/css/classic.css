@@ -354,11 +354,6 @@ h1 {
   vertical-align: middle
 }
 
-.role-emoji {
-  font-size: 20px;
-  line-height: 24px
-}
-
 .nationalities {
   display: flex;
   gap: 6px;
@@ -392,6 +387,13 @@ h1 {
 .activity-indicator {
   font-size: 12px;
   line-height: 14px
+}
+
+.activity-icon {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  vertical-align: middle
 }
 
 .empty-board {

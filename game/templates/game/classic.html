@@ -1,7 +1,7 @@
 {% extends "game/base.html" %}
 {% load static %}
 {% block scripts %}
-<script src="{% static 'game/js/classic.js' %}?v=classic-hints-5-10-1" defer></script>
+<script src="{% static 'game/js/classic.js' %}?v=classic-date-icons-2" defer></script>
 {% endblock %}
 {% block content %}
 <main
@@ -12,6 +12,12 @@
   data-guess-url="{% url 'game:guesses' %}"
   data-fallback="{% static 'game/img/player-silhouette.svg' %}"
   data-rifle-icon="{% static 'game/img/ak47.svg' %}"
+  data-awp-icon="{% static 'game/img/awp.svg' %}?v=phosphor-crosshair-simple-1"
+  data-igl-icon="{% static 'game/img/igl.svg' %}?v=phosphor-brain-1"
+  data-date-correct-icon="{% static 'game/img/check-fat.svg' %}"
+  data-date-up-icon="{% static 'game/img/arrow-fat-line-up.svg' %}"
+  data-date-down-icon="{% static 'game/img/arrow-fat-line-down.svg' %}"
+  data-date-ended-icon="{% static 'game/img/prohibit-inset.svg' %}"
 >
   <section class="hero block" aria-labelledby="game-title">
     <span class="eyebrow" id="challenge-label">DESAFIO DIÁRIO</span>
@@ -133,7 +139,7 @@
 {% block dialogs %}
 <dialog id="help-dialog" aria-labelledby="help-title">
   <div class="dialog-heading"><h2 id="help-title">Como jogar</h2><button id="help-close" type="button" aria-label="Fechar ajuda">×</button></div>
-  <p>Acerte o profissional de Counter-Strike do dia. O desafio é o mesmo para todos e muda à meia-noite de <strong>America/Fortaleza</strong>. Você tem tentativas ilimitadas.</p>
+  <p>Acerte o profissional de Counter-Strike do dia. O desafio é o mesmo para todos e muda à meia-noite de <strong>Brasília (America/Sao_Paulo)</strong>. Você tem tentativas ilimitadas.</p>
   <p>Busque por nick ou nome, selecione uma sugestão e envie. Use ↑ e ↓ para navegar nas sugestões, Enter para selecionar e Escape para fechar.</p>
   <p>Após 5 tentativas erradas, você desbloqueia a dica de nacionalidade. Após mais 5 erros (10 tentativas no total), desbloqueia a dica de time atual. Clique no botão liberado para ver a dica abaixo dele.</p>
   <dl>
@@ -150,13 +156,13 @@
     <dd>Compara o nome da equipe. Sem equipe aparece como “No team”. Dois jogadores sem equipe correspondem.</dd>
 
     <dt>Funções</dt>
-    <dd><img class="role-icon" src="{% static 'game/img/ak47.svg' %}" alt=""> Rifle · 🎯 AWP · 🧠 IGL. Um jogador pode ter mais de uma função.</dd>
+    <dd><img class="role-icon" src="{% static 'game/img/ak47.svg' %}" alt=""> Rifle · <img class="role-icon" src="{% static 'game/img/awp.svg' %}?v=phosphor-crosshair-simple-1" alt=""> AWP · <img class="role-icon" src="{% static 'game/img/igl.svg' %}?v=phosphor-brain-1" alt=""> IGL. Um jogador pode ter mais de uma função.</dd>
 
     <dt>Campeão de Major</dt>
     <dd>Compara Sim ou Não. Dois jogadores que não venceram também correspondem.</dd>
 
     <dt>Atividade</dt>
-    <dd>Início e fim são comparados separadamente. ↑ indica ano secreto posterior; ↓, anterior. “Present” significa em andamento, sem substituir pelo ano atual. ∞ indica que o período secreto segue em andamento; ■, que tem fim definido. ✓ indica correspondência.</dd>
+    <dd>Início e fim são comparados separadamente. <img class="activity-icon" src="{% static 'game/img/arrow-fat-line-up.svg' %}" width="14" height="14" alt=""> indica ano secreto posterior; <img class="activity-icon" src="{% static 'game/img/arrow-fat-line-down.svg' %}" width="14" height="14" alt="">, anterior. “Present” significa em andamento, sem substituir pelo ano atual. <img class="activity-icon" src="{% static 'game/img/prohibit-inset.svg' %}" width="14" height="14" alt=""> indica diferença entre um período em andamento e outro com fim definido. <img class="activity-icon" src="{% static 'game/img/check-fat.svg' %}" width="14" height="14" alt=""> indica correspondência.</dd>
 
   </dl>
   <p>As cores seguem a legenda abaixo da tabela. As pistas não mostram os anos secretos. Suas tentativas ficam somente neste navegador. Limpar os cookies apaga seu progresso.</p>

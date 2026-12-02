@@ -1,8 +1,8 @@
 [Unit]
-Description=CSGuess: meia-noite de Fortaleza e recuperação a cada minuto
+Description=CSGuess: meia-noite de Brasília e recuperação a cada minuto
 
 [Timer]
-OnCalendar=*-*-* *:*:00 America/Fortaleza
+OnCalendar=*-*-* *:*:00 America/Sao_Paulo
 Persistent=true
 AccuracySec=1s
 Unit=csguess-daily.service

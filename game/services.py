@@ -15,7 +15,7 @@ from .normalization import normalize_team, parse_activity
 from .validators import validate_nationalities, validate_roles
 
 logger = logging.getLogger(__name__)
-GAME_TZ = ZoneInfo("America/Fortaleza")
+GAME_TZ = ZoneInfo("America/Sao_Paulo")
 
 # Todos os criadores de desafios devem adquirir este mesmo lock, antes de ler o histórico.
 CHALLENGE_LOCK = 731946215

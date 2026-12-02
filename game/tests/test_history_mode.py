@@ -94,7 +94,7 @@ class HistoryChallengeTests(TestCase):
             ensure_history_challenge()
         self.assertEqual(HistoryChallenge.objects.count(), 0)
 
-    def test_midnight_uses_fortaleza(self):
+    def test_midnight_uses_brasilia(self):
         p = player()
         passage(p)
         passage(player(2))

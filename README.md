@@ -6,7 +6,7 @@ Jogo diário de adivinhação sobre Counter-Strike, com três modos:
 - **Logo:** descubra a equipe pelo escudo desfocado, que fica mais nítido a cada 10 tentativas.
 - **Histórico:** descubra o jogador pelas equipes em que passou.
 
-Os desafios mudam à meia-noite de **America/Fortaleza**. O progresso de cada modo fica em cookies assinados no navegador; limpar os cookies apaga suas tentativas.
+Os desafios mudam à meia-noite de **America/Sao_Paulo**. O progresso de cada modo fica em cookies assinados no navegador; limpar os cookies apaga suas tentativas.
 
 ## Como executar
 
@@ -93,4 +93,5 @@ Python 3.12, Django 5.2, PostgreSQL 17, Gunicorn e WhiteNoise. Interface em temp
 ## Créditos
 
 - Ícone AK-47 por [Skoll / Game-icons.net](https://game-icons.net/1x1/skoll/ak47.html), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), com cor adaptada.
+- Ícones de funções (AWP e IGL) e indicadores de datas por [Phosphor Icons](https://phosphoricons.com/), licença MIT incluída nos SVGs, com cor adaptada.
 - Logos e marcas pertencem às equipes. O catálogo usa imagens do [BO3](https://bo3.gg/teams); as páginas de origem estão em [game/data/team_logos.json](game/data/team_logos.json).
