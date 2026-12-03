@@ -184,22 +184,55 @@ class HistoryAPITests(TestCase):
         for index, p in enumerate(self.others[:10], 1):
             data = self.guess(p.pk).json()
             self.assertNotIn("value", data["hints"]["nationalities"])
-            self.assertNotIn("value", data["hints"]["current_team"])
+            self.assertNotIn("value", data["hints"]["roles"])
             self.assertEqual(data["hints"]["nationalities"]["available"], index >= 5)
-            self.assertEqual(data["hints"]["current_team"]["available"], index >= 10)
+            self.assertEqual(data["hints"]["roles"]["available"], index >= 10)
             if index == 4:
                 self.assertEqual(self.hint("nationalities").json()["error"]["code"], "hint_locked")
             if index == 9:
-                self.assertEqual(self.hint("current_team").json()["error"]["code"], "hint_locked")
+                self.assertEqual(self.hint("roles").json()["error"]["code"], "hint_locked")
         revealed = self.hint("nationalities").json()
         self.assertEqual(revealed["hints"]["nationalities"]["value"], ["JP"])
-        self.assertEqual(self.hint("current_team").json()["hints"]["current_team"]["value"], "No team")
+        self.assertEqual(self.hint("roles").json()["hints"]["roles"]["value"], ["rifle"])
         self.assertTrue(self.state().json()["hints"]["nationalities"]["revealed"])
+        self.assertEqual(self.state().json()["hints"]["roles"]["value"], ["rifle"])
+        self.assertEqual(self.hint("current_team").json()["error"]["code"], "invalid_hint")
         self.assertEqual(self.state().json()["attempts"], 10)
         other = Client()
         other.get(self.state_url)
         self.assertEqual(self.hint("nationalities", other).json()["error"]["code"], "hint_locked")
         self.assertNotIn("value", other.get(self.state_url).json()["hints"]["nationalities"])
+
+    def test_roles_hint_uses_snapshot_and_preserves_multiple_roles(self):
+        self.secret.roles = ["rifle", "igl"]
+        self.secret.save(update_fields=["roles"])
+        self.state()
+        for p in self.others[:10]:
+            self.guess(p.pk)
+        self.secret.roles = ["awp"]
+        self.secret.save(update_fields=["roles"])
+        self.assertEqual(self.hint("roles").json()["hints"]["roles"]["value"], ["rifle", "igl"])
+
+    def test_roles_hint_works_with_existing_challenge_and_old_hint_cookie(self):
+        from django.core import signing
+        from ..history import COOKIE_SALT
+
+        state = self.state().json()
+        challenge = HistoryChallenge.objects.get()
+        challenge.secret_snapshot.pop("roles")
+        challenge.secret_snapshot["current_team"] = "No team"
+        challenge.save(update_fields=["secret_snapshot"])
+        self.client.cookies[COOKIE_NAME] = signing.dumps(
+            {"challenge": state["challenge_id"], "players": [p.pk for p in self.others[:10]],
+             "revealed_hints": ["nationalities", "current_team"]}, salt=COOKIE_SALT,
+        )
+        data = self.state().json()
+        self.assertEqual(data["attempts"], 10)
+        self.assertTrue(data["hints"]["nationalities"]["revealed"])
+        self.assertFalse(data["hints"]["roles"]["revealed"])
+        self.assertNotIn("current_team", data["hints"])
+        self.assertEqual(self.hint("roles").json()["hints"]["roles"]["value"], ["rifle"])
+        self.assertTrue(self.state().json()["hints"]["roles"]["revealed"])
 
     def test_invalid_and_duplicate_guesses_do_not_unlock_hints(self):
         self.state()

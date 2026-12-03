@@ -3,8 +3,8 @@
 {% block title %}CSGuess — Histórico{% endblock %}
 {% block body_class %}history-page{% endblock %}
 {% block scripts %}
-<link rel="stylesheet" href="{% static 'game/css/history.css' %}?v=1">
-<script src="{% static 'game/js/history.js' %}?v=2" defer></script>
+<link rel="stylesheet" href="{% static 'game/css/history.css' %}?v=hint-buttons-4">
+<script src="{% static 'game/js/history.js' %}?v=hint-toggle-5" defer></script>
 {% endblock %}
 {% block content %}
 <main class="parts history-mode" id="main"
@@ -24,16 +24,18 @@
 
   <section class="history-hints block" aria-label="Dicas opcionais">
     <div class="hint-cards">
-      <button type="button" class="history-hint" id="nationalities-button" aria-describedby="nationalities-status" aria-controls="nationalities-value" aria-expanded="false" disabled>
-        <strong>Nacionalidade</strong><span id="nationalities-status">Desbloqueia após 5 erros</span>
-      </button>
-      <button type="button" class="history-hint" id="current_team-button" aria-describedby="current_team-status" aria-controls="current_team-value" aria-expanded="false" disabled>
-        <strong>Time atual</strong><span id="current_team-status">Desbloqueia após 10 erros</span>
-      </button>
-    </div>
-    <div class="hint-values" aria-live="polite">
-      <p id="nationalities-value" hidden></p>
-      <p id="current_team-value" hidden></p>
+      <div class="history-hint" id="nationalities-card">
+        <button type="button" class="hint-button history-hint-toggle" id="nationalities-button" aria-describedby="nationalities-status" aria-controls="nationalities-value" aria-expanded="false" disabled>
+          <strong>Nacionalidade</strong><span id="nationalities-status">Desbloqueia após 5 erros</span>
+        </button>
+        <div class="history-hint-value" id="nationalities-value" aria-live="polite" hidden></div>
+      </div>
+      <div class="history-hint" id="roles-card">
+        <button type="button" class="hint-button history-hint-toggle" id="roles-button" aria-describedby="roles-status" aria-controls="roles-value" aria-expanded="false" disabled>
+          <strong>Função</strong><span id="roles-status">Desbloqueia após 10 erros</span>
+        </button>
+        <div class="history-hint-value" id="roles-value" aria-live="polite" hidden></div>
+      </div>
     </div>
   </section>
 
@@ -80,7 +82,7 @@
   <div class="dialog-heading"><h2 id="help-title">Como jogar</h2><button id="help-close" type="button" aria-label="Fechar ajuda">×</button></div>
   <p>Descubra o jogador pelos times de sua carreira. Cada card representa uma passagem, incluindo períodos no banco e empréstimos.</p>
   <p>Busque por nick ou nome, use ↑ e ↓ para navegar nas sugestões e Enter para selecionar. Envie a tentativa com o botão Enviar ou Enter. Escape fecha as sugestões.</p>
-  <p>Após 5 erros, você pode solicitar a nacionalidade; após 10, o time atual. Clique na dica para revelar. As tentativas e dicas reveladas ficam neste navegador.</p>
+  <p>Após 5 erros, você pode solicitar a nacionalidade; após 10, a função do jogador. Clique no card para revelar a dica abaixo do título. Clique novamente para ocultar ou reabrir. As tentativas e dicas reveladas ficam neste navegador.</p>
   <p>O desafio muda à meia-noite de Brasília (America/Sao_Paulo). Você tem tentativas ilimitadas.</p>
   <p class="credits">Logos e marcas pertencem às respectivas equipes. Bandeiras de flag-icons, licença MIT.</p>
 </dialog>

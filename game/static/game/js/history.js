@@ -10,6 +10,9 @@
     options = [], active = -1, searchVersion = 0, searchController = null,
     debounce = null, loadVersion = 0, retryTimer = null, retryDelay = 5000,
     clockOffset = 0, rolloverRequested = null;
+  // O cookie lembra a revelação; só um clique nesta página abre o card.
+  const openHints = new Set();
+  const roleLabels = { rifle: "Rifle", awp: "AWP", igl: "IGL" };
   const regionNames = typeof Intl.DisplayNames === "function" ? new Intl.DisplayNames(["pt-BR"], { type: "region" }) : null;
 
   // Todo conteúdo da API é texto; nenhuma resposta é inserida como HTML.
@@ -104,18 +107,22 @@
     return group;
   }
   function renderHints() {
-    for (const key of ["nationalities", "current_team"]) {
+    for (const key of ["nationalities", "roles"]) {
       const hint = challenge?.hints?.[key];
       const button = $(`${key}-button`), value = $(`${key}-value`);
-      button.disabled = !ready || sending || revealing || !hint?.available || hint.revealed;
-      button.setAttribute("aria-expanded", String(Boolean(hint?.revealed)));
-      $(`${key}-status`).textContent = hint?.revealed ? "Dica revelada" : hint?.available ? "Clique para revelar" :
+      const open = Boolean(hint?.revealed && openHints.has(key));
+      button.disabled = !ready || sending || revealing || !hint?.available;
+      button.setAttribute("aria-expanded", String(open));
+      $(`${key}-card`).classList.toggle("is-available", Boolean(hint?.available));
+      $(`${key}-card`).classList.toggle("is-open", open);
+      $(`${key}-status`).textContent = hint?.revealed ? (open ? "Clique para ocultar" : "Clique para mostrar") : hint?.available ? "Clique para revelar" :
         `Faltam ${hint?.attempts_remaining ?? (key === "nationalities" ? 5 : 10)} erros válidos`;
       value.replaceChildren();
-      value.hidden = !hint?.revealed;
+      value.hidden = !open;
       if (hint?.revealed) {
-        value.append(element("span", "sr-only", `${key === "nationalities" ? "Nacionalidade" : "Time atual"}: `));
-        value.append(key === "nationalities" ? countries(hint.value) : element("span", null, hint.value || "No team"));
+        value.append(element("span", "sr-only", `${key === "nationalities" ? "Nacionalidade" : "Função"}: `));
+        value.append(key === "nationalities" ? countries(hint.value) : element("span", null,
+          (hint.value || []).map(role => roleLabels[role] || role).join(" · ") || "Não informada"));
       }
     }
   }
@@ -257,6 +264,7 @@
       if (version !== loadVersion) return;
       const serverTime = Date.parse(response.headers.get("Date"));
       if (Number.isFinite(serverTime)) clockOffset = serverTime - (started + Date.now()) / 2;
+      if (challenge?.challenge_id !== data.challenge_id) openHints.clear();
       challenge = data;
       ready = true;
       retryDelay = 5000;
@@ -297,9 +305,8 @@
       message.textContent = error.message + (error.code === "csrf_failed" ? " Recarregue esta página." : "");
     }
   }
-  function scrollToFirstAttempt() {
-    // Mantém a busca no topo e abre espaço para o primeiro resultado abaixo.
-    const top = window.scrollY + document.querySelector(".searchblock").getBoundingClientRect().top - 24;
+  function scrollToSection(selector) {
+    const top = window.scrollY + document.querySelector(selector).getBoundingClientRect().top - 24;
     window.scrollTo({
       top: Math.max(0, top),
       behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
@@ -310,7 +317,9 @@
     tick();
     if (!selected || !ready || sending || revealing || challenge?.state === "completed") return;
     const player = selected, currentDate = challenge.challenge_date, version = loadVersion,
-      firstAttempt = challenge.attempts === 0;
+      firstAttempt = challenge.attempts === 0,
+      challengeId = challenge.challenge_id,
+      availableHints = new Set(Object.keys(challenge.hints).filter(key => challenge.hints[key].available));
     sending = true;
     cancelSearch();
     setControls();
@@ -322,8 +331,11 @@
       if (ready) {
         message.classList.add("sr-only");
         message.textContent = data.correct ? "Partida concluída!" : `Tentativa ${data.number} registrada.`;
-        if (firstAttempt && data.number === 1 && challenge.challenge_date === currentDate) {
-          requestAnimationFrame(scrollToFirstAttempt);
+        if (challenge.challenge_id === challengeId) {
+          const hintUnlocked = Object.keys(challenge.hints).some(key =>
+            challenge.hints[key].available && !availableHints.has(key));
+          if (hintUnlocked) requestAnimationFrame(() => scrollToSection(".history-hints"));
+          else if (firstAttempt && data.number === 1) requestAnimationFrame(() => scrollToSection(".searchblock"));
         }
       }
     } catch (error) {
@@ -334,10 +346,17 @@
       if (!input.disabled) input.focus({ preventScroll: true });
     }
   });
-  for (const key of ["nationalities", "current_team"]) {
+  for (const key of ["nationalities", "roles"]) {
     $(`${key}-button`).addEventListener("click", async () => {
       tick();
-      if (!ready || sending || revealing || !challenge.hints[key].available || challenge.hints[key].revealed) return;
+      const hint = challenge?.hints?.[key];
+      if (!ready || sending || revealing || !hint?.available) return;
+      if (hint.revealed) {
+        if (openHints.has(key)) openHints.delete(key);
+        else openHints.add(key);
+        renderHints();
+        return;
+      }
       const version = loadVersion, currentDate = challenge.challenge_date;
       revealing = true;
       cancelSearch();
@@ -346,6 +365,7 @@
         const { data } = await post(root.dataset.hintUrl, { hint: key, challenge_date: currentDate });
         if (version !== loadVersion) return;
         challenge.hints = data.hints;
+        openHints.add(key);
       } catch (error) {
         if (version === loadVersion) await recover(error);
       } finally {
@@ -367,6 +387,7 @@
       renderGuesses([], 0);
       showVictory(null);
       challenge.hints = {};
+      openHints.clear();
       setControls();
       loadState("Um novo dia começou. Carregando o desafio…");
     }

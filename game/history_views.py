@@ -52,7 +52,10 @@ def hint_state(challenge, players, hints):
         item = {"available": available, "revealed": available and key in hints,
                 "attempts_remaining": max(0, limit - errors)}
         if item["revealed"]:
-            item["value"] = challenge.secret_snapshot[key]
+            # Desafios anteriores à dica de função não possuem roles no snapshot.
+            item["value"] = (challenge.secret_player.roles
+                             if key == "roles" and key not in challenge.secret_snapshot
+                             else challenge.secret_snapshot[key])
         result[key] = item
     return result
 

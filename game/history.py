@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 CHALLENGE_LOCK = 731946218
 COOKIE_NAME = "csguess_history_progress"
 COOKIE_SALT = "game.history.progress.v1"
-HINT_LIMITS = {"nationalities": 5, "current_team": 10}
+HINT_LIMITS = {"nationalities": 5, "roles": 10}
 ABBREVIATIONS = {"sk gaming": "SK", "luminosity": "LG", "luminosity gaming": "LG"}
 
 
@@ -89,7 +89,7 @@ def ensure_history_challenge(date=None):
     
     player = Player.objects.select_related("team").get(pk=secrets.choice(candidates))
 
-    snapshot = {**public_player(player), "nationalities": player.nationalities, "current_team": player.current_team}
+    snapshot = {**public_player(player), "nationalities": player.nationalities, "roles": player.roles}
 
     return HistoryChallenge.objects.create(date=day, secret_player=player, secret_snapshot=snapshot)
 

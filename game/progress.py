@@ -36,7 +36,8 @@ def read_progress(request, challenge, cookie=COOKIE_NAME, salt=COOKIE_SALT):
 def read_revealed_hints(request, challenge, cookie, salt):
     data = _read_data(request, challenge, cookie, salt)
     hints = data.get("revealed_hints", []) if data else []
-    return hints if isinstance(hints, list) and all(h in ("nationalities", "current_team") for h in hints) else []
+    # Aceitar a chave antiga preserva a nacionalidade já revelada nos cookies existentes.
+    return hints if isinstance(hints, list) and all(h in ("nationalities", "roles", "current_team") for h in hints) else []
 
 
 def write_progress(response, request, challenge, players, cookie=COOKIE_NAME, salt=COOKIE_SALT, revealed_hints=None):
